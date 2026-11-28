@@ -1,0 +1,626 @@
+token,cue,word,start_ms,end_ms,layer,say,syllables,stress,basis,uncertainty,model_ipa_candidates
+1,1,"emiliana,",425,1460,lead,eh-mih-lee-AH-nuh,5,wwwSw,curated reading,check name/initials,m e l eɪ a n
+2,1,it's,1460,1654,lead,IHTS,1,S,dictionary estimate,estimated,
+3,1,been,1654,1847,lead,BIHN,1,S,dictionary estimate,estimated,s b ɪ
+4,1,so,1847,2156,lead,SOH,1,S,dictionary estimate,estimated,n s ɔ
+5,1,long,2156,2387,lead,LAWNG,1,S,dictionary estimate,estimated,l ɔ
+6,1,since,2387,2608,lead,SIHNS,1,S,dictionary estimate,estimated,s e n
+7,1,you,2608,2727,lead,yuh,1,w,probable weak form,estimated,tʃ i
+8,1,texted,2727,3313,lead,TEHKS-tihd,2,Sw,dictionary estimate,estimated,tʃ ɛ s i
+9,1,me,3313,3534,lead,MEE,1,S,dictionary estimate,estimated,m iː
+10,2,i,3534,3740,lead,EYE,1,S,dictionary estimate,estimated,
+11,2,finally,3740,4233,lead,FEYE-nuh-lee,3,Sww,dictionary estimate,estimated,f a n eɪ
+12,2,took,4233,4569,lead,TUK,1,S,dictionary estimate,estimated,n ts k
+13,2,a,4569,4694,lead,uh,1,w,probable weak form,estimated,ʌ p
+14,2,break,4694,5111,lead,BRAYK,1,S,dictionary estimate,estimated,k
+15,3,and,5111,5219,lead,uhn,1,w,probable weak form,estimated,e
+16,3,now,5219,5480,lead,NOW,1,S,dictionary estimate,estimated,n a
+17,3,i,5480,5653,lead,EYE,1,S,dictionary estimate,estimated,
+18,3,feel,5653,5980,lead,FEEL,1,S,dictionary estimate,estimated,f e
+19,3,like,5980,6232,lead,LEYEK,1,S,dictionary estimate,estimated,r a
+20,3,i'm,6232,6428,lead,EYEM,1,S,dictionary estimate,estimated,ɡ a m
+21,3,on,6428,6591,lead,AHN,1,S,dictionary estimate,estimated,ɔ n
+22,3,ecstasy,6591,7369,lead,EHKS-tuh-see,3,Sww,dictionary estimate,estimated,e t ɪ s iː
+23,4,you,7369,7564,lead,YOO,1,S,dictionary estimate,estimated,
+24,4,say,7564,7872,lead,SAY,1,S,dictionary estimate,estimated,s e
+25,4,what,7872,8057,lead,WUHT,1,S,dictionary estimate,estimated,v
+26,4,my,8057,8236,lead,MEYE,1,S,dictionary estimate,estimated,m a
+27,4,work,8236,8553,lead,WERK,1,S,dictionary estimate,estimated,
+28,4,means,8553,8900,lead,MEENZ,1,S,dictionary estimate,estimated,m eɪ
+29,4,to,8900,9000,lead,tuh,1,w,probable weak form,estimated,s
+30,4,me,9000,9297,lead,MEE,1,S,dictionary estimate,estimated,i m eɪ
+31,5,will,9297,9537,lead,WIHL,1,S,dictionary estimate,estimated,
+32,5,one,9537,9767,lead,WUHN,1,S,dictionary estimate,estimated,
+33,5,day,9767,10005,lead,DAY,1,S,dictionary estimate,estimated,n d e
+34,5,be,10005,10195,lead,BEE,1,S,dictionary estimate,estimated,b i
+35,5,the,10195,10362,lead,thuh,1,w,probable weak form,estimated,r ə
+36,5,death,10362,10766,lead,DEHTH,1,S,dictionary estimate,estimated,d e
+37,5,of,10766,10945,lead,uhv,1,w,probable weak form,estimated,t ə
+38,5,me,10945,11164,lead,MEE,1,S,dictionary estimate,estimated,m e
+39,6,they,11164,11394,lead,THAY,1,S,dictionary estimate,estimated,r e
+40,6,tried,11394,11735,lead,TREYED,1,S,dictionary estimate,estimated,tʃ aː
+41,6,to,11735,11886,lead,tuh,1,w,probable weak form,estimated,ɾ i
+42,6,kill,11886,12189,lead,KIHL,1,S,dictionary estimate,estimated,k
+43,6,me,12189,12330,lead,MEE,1,S,dictionary estimate,estimated,m i
+44,6,"once,",12330,12654,lead,WUHNS,1,S,dictionary estimate,estimated,a z
+45,6,"but,",12654,12871,lead,BUHT,1,S,dictionary estimate,estimated,b ə
+46,6,darling,12871,13346,lead,DAHR-lihng,2,Sw,dictionary estimate,estimated,d a l e
+47,7,you,13346,13548,lead,YOO,1,S,dictionary estimate,estimated,
+48,7,just,13548,13799,lead,JUHST,1,S,dictionary estimate,estimated,dʒ z
+49,7,resurrected,13799,14722,lead,REH-zer-EHK-tihd,4,SwSw,dictionary estimate,estimated,b ɹ ɛ z ɛ t i
+50,7,me,14722,15188,lead,MEE,1,S,dictionary estimate,estimated,m i
+51,8,reach,15188,15711,lead,REECH,1,S,dictionary estimate,estimated,v i ʃ
+52,8,"me,",15711,16124,lead,MEE,1,S,dictionary estimate,estimated,m i i
+53,8,baby,16124,17382,lead,BAY-bee,2,Sw,dictionary estimate,estimated,t e v i
+54,9,call,17569,17843,lead,KAWL,1,S,dictionary estimate,estimated,k ɔ
+55,9,my,17843,18033,lead,MEYE,1,S,dictionary estimate,estimated,l a
+56,9,phone,18033,18390,lead,FOHN,1,S,dictionary estimate,estimated,f
+57,9,and,18390,18534,lead,uhn,1,w,probable weak form,estimated,n
+58,9,say,18534,18837,lead,SAY,1,S,dictionary estimate,estimated,s ʌ
+59,9,you,18837,19009,lead,yuh,1,w,probable weak form,estimated,
+60,9,need,19009,19470,lead,NEED,1,S,dictionary estimate,estimated,l e
+61,9,"me,",19470,19934,lead,MEE,1,S,dictionary estimate,estimated,ɹ i
+62,9,baby,19934,21059,lead,BAY-bee,2,Sw,dictionary estimate,estimated,p ɹ ʌ r y
+63,10,i'm,21347,21598,lead,EYEM,1,S,dictionary estimate,estimated,a l
+64,10,so,21598,21928,lead,SOH,1,S,dictionary estimate,estimated,s oː
+65,10,"green,",21928,22275,lead,GREEN,1,S,dictionary estimate,estimated,p ɹ ŋ
+66,10,you,22275,22427,lead,yuh,1,w,probable weak form,estimated,
+67,10,gotta,22427,22867,lead,GAH-duh,2,Sw,curated reading,estimated,ɡ a l
+68,10,teach,22867,23363,lead,TEECH,1,S,dictionary estimate,estimated,ts i ʃ
+69,10,"me,",23363,23726,lead,MEE,1,S,dictionary estimate,estimated,m
+70,10,baby,23726,24782,lead,BAY-bee,2,Sw,dictionary estimate,estimated,p ə r
+71,11,from,25202,25428,lead,FRUHM,1,S,dictionary estimate,estimated,f f a
+72,11,"vancouver,",25428,26184,lead,van-KOO-ver,3,wSw,dictionary estimate,estimated,l e k k l e
+73,11,you,26184,26481,lead,yuh,1,w,probable weak form,estimated,
+74,11,a,26481,26641,lead,uh,1,w,probable weak form,estimated,l o
+75,11,bc,26641,27582,lead,BEE-SEE,2,SS,curated reading,partly supported by model; not ear-verified,p i s e
+76,11,baby,27582,28744,lead,BAY-bee,2,Sw,dictionary estimate,estimated,p e v i
+77,12,pull,29020,29231,lead,PUL,1,S,dictionary estimate,estimated,p o
+78,12,up,29231,29415,lead,UHP,1,S,dictionary estimate,estimated,l o
+79,12,maybach,29415,30431,lead,MAY-bahk,2,Sw,curated reading,check name/initials,k p n b a
+80,13,"beep-beep,",30431,31372,lead,BEEP-BEEP,2,SS,curated reading,estimated,p
+81,13,baby,31372,32453,lead,BAY-bee,2,Sw,dictionary estimate,estimated,p ø b y
+82,14,and,32823,32972,lead,uhn,1,w,probable weak form,estimated,p r a
+83,14,my,32972,33168,lead,MEYE,1,S,dictionary estimate,estimated,m a
+84,14,shit,33168,33537,lead,SHIHT,1,S,dictionary estimate,estimated,n ʃ i
+85,14,came,33537,33834,lead,KAYM,1,S,dictionary estimate,estimated,k e
+86,14,with,33834,34001,lead,WIHTH,1,S,dictionary estimate,estimated,e
+87,14,the,34001,34188,lead,thuh,1,w,probable weak form,estimated,d e
+88,14,heat,34188,34578,lead,HEET,1,S,dictionary estimate,estimated,n
+89,14,"seats,",34578,35162,lead,SEETS,1,S,dictionary estimate,estimated,s i s
+90,14,baby,35162,36322,lead,BAY-bee,2,Sw,dictionary estimate,estimated,p e b i
+91,15,swear,36605,36866,lead,SWEHR,1,S,dictionary estimate,estimated,s w e
+92,15,my,36866,37074,lead,MEYE,1,S,dictionary estimate,estimated,m a
+93,15,label,37074,37618,lead,LAY-buhl,2,Sw,dictionary estimate,estimated,l d e b u
+94,15,gotta,37618,37997,lead,GAH-duh,2,Sw,curated reading,estimated,ɡ a r r
+95,15,free,37997,38509,lead,FREE,1,S,dictionary estimate,estimated,f
+96,15,"me,",38509,38978,lead,MEE,1,S,dictionary estimate,estimated,b i
+97,15,baby,38978,40214,lead,BAY-bee,2,Sw,dictionary estimate,estimated,e v i
+98,16,blow,40387,40684,lead,BLOH,1,S,dictionary estimate,estimated,r o
+99,16,on,40684,40922,lead,AHN,1,S,dictionary estimate,estimated,
+100,16,me,40922,41178,lead,MEE,1,S,dictionary estimate,estimated,m
+101,16,just,41178,41398,lead,JUHST,1,S,dictionary estimate,estimated,dʒ e s
+102,16,like,41398,41613,lead,LEYEK,1,S,dictionary estimate,estimated,t l aɪ
+103,16,some,41613,41904,lead,SUHM,1,S,dictionary estimate,estimated,s o
+104,16,green,41904,42358,lead,GREEN,1,S,dictionary estimate,estimated,ɡ eɪ
+105,16,"tea,",42358,42768,lead,TEE,1,S,dictionary estimate,estimated,ts i
+106,16,baby,42768,43937,lead,BAY-bee,2,Sw,dictionary estimate,estimated,p e v i
+107,17,"ayy,",44240,44773,lead,AY,1,S,curated reading,estimated,
+108,17,ayy,45152,45623,lead,AY,1,S,curated reading,estimated,e
+109,18,"ayy,",46002,46669,lead,AY,1,S,curated reading,estimated,e
+110,18,buried,47099,47467,lead,BEH-reed,2,Sw,dictionary estimate,estimated,p e
+111,18,alive,47467,48011,lead,uh-LEYEV,2,wS,dictionary estimate,estimated,d e l a
+112,19,someone,48011,48346,lead,SUHM-WUHN,2,SS,dictionary estimate,estimated,s a m a
+113,19,come,48346,48521,lead,KUHM,1,S,dictionary estimate,estimated,k ɔ
+114,19,dig,48521,48760,lead,DIHG,1,S,dictionary estimate,estimated,n d i
+115,19,me,48875,49028,lead,MEE,1,S,dictionary estimate,estimated,ɔ
+116,19,up,49028,49291,lead,UHP,1,S,dictionary estimate,estimated,e
+117,19,(ayy),49322,49502,ad-lib,AY,1,S,curated reading,estimated,
+118,20,if,50101,50256,lead,IHF,1,S,dictionary estimate,estimated,e
+119,20,i,50256,50375,lead,EYE,1,S,dictionary estimate,estimated,v a
+120,20,call,50375,50630,lead,KAWL,1,S,dictionary estimate,estimated,d k a
+121,20,up,50630,50738,lead,UHP,1,S,dictionary estimate,estimated,l a
+122,20,your,50738,50880,lead,yer,1,w,probable weak form,estimated,v j o
+123,20,shawty,50880,51208,lead,SHAW-tee,2,Sw,curated reading,estimated,ʃ a r
+124,20,right,51208,51406,lead,REYET,1,S,dictionary estimate,estimated,
+125,20,now,51406,51826,lead,NOW,1,S,dictionary estimate,estimated,n a
+126,21,she,52163,52406,lead,SHEE,1,S,dictionary estimate,estimated,tʃ ʃ i p
+127,21,pickin',52406,52638,lead,PIH-kihn,2,Sw,transcribed -in reduction,estimated,i ɡ i
+128,21,"up,",52638,52976,lead,UHP,1,S,dictionary estimate,estimated,n ɔ n
+129,21,yeah,53252,53679,lead,YEH,1,S,curated reading,estimated,
+130,21,(yeah),53662,53862,ad-lib,YEH,1,S,curated reading,estimated,e
+131,22,you,54054,54245,lead,YOO,1,S,dictionary estimate,estimated,
+132,22,boys,54245,54550,lead,BOYZ,1,S,dictionary estimate,estimated,b z
+133,22,got,54550,54755,lead,GAHT,1,S,dictionary estimate,estimated,ɡ a
+134,22,big,54755,54936,lead,BIHG,1,S,dictionary estimate,estimated,b i ɡ
+135,22,off,54936,55076,lead,AWF,1,S,dictionary estimate,estimated,ɔ m
+136,22,my,55076,55209,lead,MEYE,1,S,dictionary estimate,estimated,a
+137,22,name,55209,55654,lead,NAYM,1,S,dictionary estimate,estimated,n e
+138,23,that's,55976,56190,lead,THATS,1,S,dictionary estimate,estimated,b ɛ s
+139,23,big,56190,56388,lead,BIHG,1,S,dictionary estimate,estimated,b i ɡ
+140,23,enough,56388,56853,lead,ih-NUHF,2,wS,dictionary estimate,estimated,ə n ɔ h l e
+141,23,(yeah),56722,56982,ad-lib,YEH,1,S,curated reading,estimated,l e
+142,24,we,57439,57570,lead,WEE,1,S,dictionary estimate,estimated,i
+143,24,know,57570,57745,lead,NOH,1,S,dictionary estimate,estimated,n ɔ
+144,24,how,57939,58068,lead,HOW,1,S,dictionary estimate,estimated,uː
+145,24,you,58068,58195,lead,yuh,1,w,probable weak form,estimated,ɔ
+146,24,ogs,58038,58534,lead,OH-JEEZ,2,SS,curated reading,partly supported by model; not ear-verified,ɔ dʒ i z
+147,24,rockin',58534,58831,lead,RAH-kihn,2,Sw,dictionary estimate,estimated,v a t
+148,24,"already,",58831,59313,lead,awl-REH-dee,3,wSw,curated reading,estimated,n aː v ɾ i
+149,24,my,59313,59462,lead,MEYE,1,S,dictionary estimate,estimated,m a
+150,24,"nigga,",59462,59789,lead,NIH-guh,2,Sw,curated reading,estimated,n e ɡ e
+151,24,the,59789,59965,lead,thuh,1,w,probable weak form,estimated,ɾ e
+152,24,jig,59965,60158,lead,JIHG,1,S,dictionary estimate,estimated,dʒ ɡ
+153,24,is,60158,60282,lead,IHZ,1,S,dictionary estimate,estimated,
+154,24,up,60282,60617,lead,UHP,1,S,dictionary estimate,estimated,z ɔ
+155,25,they,60946,61133,lead,THAY,1,S,dictionary estimate,estimated,d e
+156,25,say,61133,61275,lead,SAY,1,S,dictionary estimate,estimated,s ɾ
+157,25,the,61275,61375,lead,thuh,1,w,probable weak form,estimated,e
+158,25,truth,61375,61732,lead,TROOTH,1,S,dictionary estimate,estimated,tʃ ʃ oː l f
+159,25,will,61732,61874,lead,WIHL,1,S,dictionary estimate,estimated,o
+160,25,set,61874,62111,lead,SEHT,1,S,dictionary estimate,estimated,s ɛ
+161,25,you,62111,62265,lead,yuh,1,w,probable weak form,estimated,tʃ i
+162,25,free,62265,62644,lead,FREE,1,S,dictionary estimate,estimated,f ɹ eɪ
+163,26,"well,",62644,62836,lead,WEHL,1,S,dictionary estimate,estimated,a
+164,26,mine,62836,63039,lead,MEYEN,1,S,dictionary estimate,estimated,m ɾ
+165,26,is,63039,63167,lead,IHZ,1,S,dictionary estimate,estimated,e s v
+166,26,gon',63167,63352,lead,GUN,1,S,curated reading,estimated,ɔ s
+167,26,stream,63352,63575,lead,STREEM,1,S,dictionary estimate,estimated,t ɹ i m
+168,26,while,63575,63694,lead,WEYEL,1,S,dictionary estimate,estimated,aɪ j
+169,26,you,63694,63794,lead,yuh,1,w,probable weak form,estimated,uː
+170,26,watch,63794,64012,lead,WAHCH,1,S,dictionary estimate,estimated,a tʃ
+171,26,in,64012,64130,lead,ihn,1,w,dictionary estimate,estimated,i n
+172,26,hd,64130,64582,lead,AYCH-DEE,2,SS,curated reading,partly supported by model; not ear-verified,eɪ z d iː
+173,27,they,64702,64901,lead,THAY,1,S,dictionary estimate,estimated,p
+174,27,say,64901,65057,lead,SAY,1,S,dictionary estimate,estimated,s e
+175,27,that,65057,65217,lead,thuht,1,w,probable weak form,estimated,ɾ e
+176,27,karma,65217,65504,lead,KAHR-muh,2,Sw,dictionary estimate,estimated,k a n
+177,27,could,65504,65659,lead,KUD,1,S,dictionary estimate,estimated,k
+178,27,take,65659,65873,lead,TAYK,1,S,dictionary estimate,estimated,ts
+179,27,an,65873,66020,lead,AN,1,S,dictionary estimate,estimated,t i l
+180,27,eternity,66020,66662,lead,ih-TER-nuh-tee,4,wSww,dictionary estimate,estimated,e t tʃ a k r l iː
+181,28,yours,66662,66900,lead,YURZ,1,S,dictionary estimate,estimated,j o
+182,28,is,66900,67067,lead,IHZ,1,S,dictionary estimate,estimated,z
+183,28,droppin',67067,67388,lead,DRAH-pihn,2,Sw,transcribed -in reduction,estimated,ʒ dʒ aː b
+184,28,the,67388,67522,lead,thuh,1,w,probable weak form,estimated,e n e
+185,28,same,67522,67757,lead,SAYM,1,S,dictionary estimate,estimated,s r
+186,28,night,67757,67922,lead,NEYET,1,S,dictionary estimate,estimated,n a
+187,28,as,67922,68077,lead,AZ,1,S,dictionary estimate,estimated,r e z
+188,28,me,68077,68332,lead,MEE,1,S,dictionary estimate,estimated,m iː
+189,29,funny,68516,68815,lead,FUH-nee,2,Sw,dictionary estimate,estimated,v a n i
+190,29,thing,68815,69029,lead,THIHNG,1,S,dictionary estimate,estimated,t e
+191,29,is,69029,69196,lead,IHZ,1,S,dictionary estimate,estimated,ɲ e
+192,29,that,69196,69355,lead,thuht,1,w,probable weak form,estimated,z e
+193,29,they,69355,69455,lead,THAY,1,S,dictionary estimate,estimated,d ɛ
+194,29,ain't,69455,69689,lead,AYNT,1,S,dictionary estimate,estimated,n i
+195,29,gon',69689,69872,lead,GUN,1,S,curated reading,partly supported by model; not ear-verified,ɡ o ŋ ɡ
+196,29,compete,69872,70257,lead,kuhm-PEET,2,wS,dictionary estimate,estimated,ə m p r iː
+197,30,you,70390,70595,lead,YOO,1,S,dictionary estimate,estimated,dʒ i
+198,30,gon',70595,70782,lead,GUN,1,S,curated reading,estimated,o m ɡ
+199,30,get,70782,70966,lead,GEHT,1,S,dictionary estimate,estimated,j tʃ
+200,30,yours,70966,71230,lead,YURZ,1,S,dictionary estimate,estimated,n a
+201,30,while,71230,71443,lead,WEYEL,1,S,dictionary estimate,estimated,z w a l
+202,30,i'm,71443,71587,lead,EYEM,1,S,dictionary estimate,estimated,a r o n
+203,30,doin',71587,71883,lead,DOO-ihn,2,Sw,dictionary estimate,estimated,d u e
+204,30,me,71883,72187,lead,MEE,1,S,dictionary estimate,estimated,m
+205,31,you,72371,72536,lead,YOO,1,S,dictionary estimate,estimated,r
+206,31,gon',72536,72671,lead,GUN,1,S,curated reading,estimated,oː
+207,31,get,72671,72876,lead,GEHT,1,S,dictionary estimate,estimated,i tʃ
+208,31,yours,72876,73153,lead,YURZ,1,S,dictionary estimate,estimated,
+209,31,while,73153,73342,lead,WEYEL,1,S,dictionary estimate,estimated,d
+210,31,i'm,73342,73497,lead,EYEM,1,S,dictionary estimate,estimated,h n
+211,31,doin',73497,73799,lead,DOO-ihn,2,Sw,dictionary estimate,estimated,d uː
+212,31,me,73799,74061,lead,MEE,1,S,dictionary estimate,estimated,m iː
+213,32,"(ayy,",74263,74510,lead,AY,1,S,curated reading,estimated,æ
+214,32,"janice,",74510,75135,lead,JAN-iss,2,Sw,curated reading,partly supported by model; not ear-verified,dʒ a ɪ n
+215,32,shut,75135,75620,lead,SHUHT,1,S,dictionary estimate,estimated,tʃ a
+216,32,the,75620,75918,lead,thuh,1,w,probable weak form,estimated,a l ɔ
+217,32,fuck,76022,76534,lead,FUHK,1,S,dictionary estimate,estimated,ɔ
+218,32,up),76534,76972,lead,UHP,1,S,dictionary estimate,estimated,m n ɪ
+219,33,reach,76189,76571,lead,REECH,1,S,dictionary estimate,estimated,ɔ
+220,33,"me,",76571,77015,lead,MEE,1,S,dictionary estimate,estimated,m n ɪ
+221,33,baby,77015,78338,lead,BAY-bee,2,Sw,dictionary estimate,estimated,b e b n
+222,33,(fuck,77031,77191,ad-lib,FUHK,1,S,dictionary estimate,estimated,
+223,33,"up,",77191,77351,ad-lib,UHP,1,S,dictionary estimate,estimated,b e
+224,33,fuck,77984,78144,ad-lib,FUHK,1,S,dictionary estimate,estimated,
+225,33,up),78144,78304,ad-lib,UHP,1,S,dictionary estimate,estimated,
+226,34,call,78517,78791,lead,KAWL,1,S,dictionary estimate,estimated,r oː
+227,34,my,78791,78981,lead,MEYE,1,S,dictionary estimate,estimated,ʌ
+228,34,phone,78981,79338,lead,FOHN,1,S,dictionary estimate,estimated,f ɔ
+229,34,and,79338,79482,lead,uhn,1,w,probable weak form,estimated,l ə
+230,34,say,79482,79785,lead,SAY,1,S,dictionary estimate,estimated,s ʉ
+231,34,you,79785,79957,lead,yuh,1,w,probable weak form,estimated,
+232,34,need,79957,80418,lead,NEED,1,S,dictionary estimate,estimated,m d e
+233,34,"me,",80418,80882,lead,MEE,1,S,dictionary estimate,estimated,b i
+234,34,baby,80882,81978,lead,BAY-bee,2,Sw,dictionary estimate,estimated,p ɚ r y
+235,35,thought,82333,82619,lead,THAWT,1,S,dictionary estimate,estimated,t ɔ l
+236,35,they,82619,82884,lead,THAY,1,S,dictionary estimate,estimated,d e
+237,35,had,82884,83188,lead,HAD,1,S,dictionary estimate,estimated,h
+238,35,me,83188,83380,lead,MEE,1,S,dictionary estimate,estimated,m i
+239,35,in,83199,83439,lead,ihn,1,w,dictionary estimate,estimated,m i
+240,35,a,83439,83591,lead,uh,1,w,probable weak form,estimated,e
+241,35,deep,83745,84183,lead,DEEP,1,S,dictionary estimate,estimated,t iː
+242,35,"sleep,",84183,84703,lead,SLEEP,1,S,dictionary estimate,estimated,s y
+243,35,baby,84703,85847,lead,BAY-bee,2,Sw,dictionary estimate,estimated,p ʌ r i
+244,36,i'm,86069,86390,lead,EYEM,1,S,dictionary estimate,estimated,a n
+245,36,still,86390,86664,lead,STIHL,1,S,dictionary estimate,estimated,s t u s
+246,36,scorchin',86664,87184,lead,SKAWR-chihn,2,Sw,transcribed -in reduction,estimated,k oː tʃ e
+247,36,hot,87184,87457,lead,HAHT,1,S,dictionary estimate,estimated,h a
+248,36,in,87457,87580,lead,ihn,1,w,dictionary estimate,estimated,r ɪ
+249,36,these,87580,87976,lead,THEEZ,1,S,dictionary estimate,estimated,n d
+250,36,"streets,",87976,88600,lead,STREETS,1,S,dictionary estimate,estimated,ʃ tʃ u s
+251,36,baby,88600,89651,lead,BAY-bee,2,Sw,dictionary estimate,estimated,p e v
+252,37,pull,89946,90157,lead,PUL,1,S,dictionary estimate,estimated,p o
+253,37,up,90157,90376,lead,UHP,1,S,dictionary estimate,estimated,l
+254,37,maybach,90376,91357,lead,MAY-bahk,2,Sw,curated reading,check name/initials,m e b a
+255,38,"beep-beep,",91357,92298,lead,BEEP-BEEP,2,SS,curated reading,estimated,p i p i
+256,38,baby,92298,93379,lead,BAY-bee,2,Sw,dictionary estimate,estimated,r e b i
+257,39,and,93748,93929,lead,uhn,1,w,probable weak form,estimated,r a
+258,39,my,93929,94125,lead,MEYE,1,S,dictionary estimate,estimated,m a
+259,39,shit,94125,94454,lead,SHIHT,1,S,dictionary estimate,estimated,n ʃ i
+260,39,came,94454,94759,lead,KAYM,1,S,dictionary estimate,estimated,k e
+261,39,with,94759,94926,lead,WIHTH,1,S,dictionary estimate,estimated,
+262,39,the,94926,95113,lead,thuh,1,w,probable weak form,estimated,d
+263,39,heat,95113,95503,lead,HEET,1,S,dictionary estimate,estimated,ɡ i
+264,39,"seats,",95503,96087,lead,SEETS,1,S,dictionary estimate,estimated,s i
+265,39,baby,96087,97247,lead,BAY-bee,2,Sw,dictionary estimate,estimated,s v eɪ b i
+266,40,see-through,97516,98016,lead,SEE-THROO,2,SS,curated reading,estimated,s t u
+267,40,"shirt,",98016,98426,lead,SHERT,1,S,dictionary estimate,estimated,ʃ ɔ
+268,40,i,98426,98574,lead,EYE,1,S,dictionary estimate,estimated,r a
+269,40,get,98574,98831,lead,GEHT,1,S,dictionary estimate,estimated,ɡ e
+270,40,a,98831,98932,lead,uh,1,w,probable weak form,estimated,r ə
+271,40,sneak,98932,99460,lead,SNEEK,1,S,dictionary estimate,estimated,ʃ n i
+272,40,"peek,",99460,99906,lead,PEEK,1,S,dictionary estimate,estimated,f y
+273,40,baby,99906,100965,lead,BAY-bee,2,Sw,dictionary estimate,estimated,v ɚ b y
+274,41,blow,101349,101645,lead,BLOH,1,S,dictionary estimate,estimated,b r oː
+275,41,on,101645,101877,lead,AHN,1,S,dictionary estimate,estimated,
+276,41,me,101877,102178,lead,MEE,1,S,dictionary estimate,estimated,n eɪ
+277,41,just,102178,102426,lead,JUHST,1,S,dictionary estimate,estimated,dʒ e s
+278,41,like,102426,102639,lead,LEYEK,1,S,dictionary estimate,estimated,l aɪ
+279,41,some,102639,102850,lead,SUHM,1,S,dictionary estimate,estimated,s ɔ
+280,41,green,102850,103290,lead,GREEN,1,S,dictionary estimate,estimated,k ɡ eɪ
+281,41,"tea,",103290,103711,lead,TEE,1,S,dictionary estimate,estimated,ts i
+282,41,baby,103711,104822,lead,BAY-bee,2,Sw,dictionary estimate,estimated,p e v
+283,42,"ayy,",105253,105688,lead,AY,1,S,curated reading,estimated,eɪ
+284,42,ayy,106104,106543,lead,AY,1,S,curated reading,estimated,
+285,43,tired,106587,106897,lead,TEYE-erd,2,Sw,dictionary estimate,estimated,ts aː
+286,43,of,106897,106997,lead,uhv,1,w,probable weak form,estimated,r
+287,43,all,106997,107255,lead,AWL,1,S,dictionary estimate,estimated,
+288,43,of,107255,107355,lead,uhv,1,w,probable weak form,estimated,l
+289,43,y'all,107355,107552,lead,YAWL,1,S,curated reading,estimated,j a
+290,43,tellin',107552,107896,lead,TEH-lihn,2,Sw,dictionary estimate,estimated,ts j a l ə
+291,43,me,107896,108080,lead,MEE,1,S,dictionary estimate,estimated,m i
+292,43,niggas,108080,108419,lead,NIH-guhz,2,Sw,curated reading,estimated,n ɡ e z
+293,43,is,108419,108558,lead,IHZ,1,S,dictionary estimate,estimated,i z
+294,43,real,108558,108883,lead,REEL,1,S,curated reading,estimated,ɹ eɪ
+295,44,"pussy,",108952,109339,lead,PU-see,2,Sw,dictionary estimate,estimated,p o s i
+296,44,i,109339,109477,lead,EYE,1,S,dictionary estimate,estimated,aː
+297,44,know,109477,109725,lead,NOH,1,S,dictionary estimate,estimated,n h oː
+298,44,when,109725,109887,lead,WEHN,1,S,dictionary estimate,estimated,n e
+299,44,it's,109887,110012,lead,IHTS,1,S,dictionary estimate,estimated,z
+300,44,real,110012,110287,lead,REEL,1,S,curated reading,estimated,ɹ
+301,45,you,110466,110663,lead,YOO,1,S,dictionary estimate,estimated,dʒ
+302,45,only,110663,110898,lead,OHN-lee,2,Sw,dictionary estimate,estimated,l i
+303,45,come,110898,111102,lead,KUHM,1,S,dictionary estimate,estimated,k
+304,45,home,111102,111287,lead,HOHM,1,S,dictionary estimate,estimated,m o
+305,45,to,111287,111387,lead,tuh,1,w,probable weak form,estimated,n
+306,45,pose,111387,111735,lead,POHZ,1,S,dictionary estimate,estimated,p ɔ l d
+307,45,and,111735,111895,lead,uhn,1,w,probable weak form,estimated,m p
+308,45,pop,111895,112123,lead,PAHP,1,S,dictionary estimate,estimated,a p
+309,45,off,112123,112254,lead,AWF,1,S,dictionary estimate,estimated,a v
+310,45,a,112254,112354,lead,uh,1,w,probable weak form,estimated,ə l
+311,45,look,112354,112706,lead,LUK,1,S,dictionary estimate,estimated,l ə
+312,46,but,112831,112956,lead,BUHT,1,S,dictionary estimate,estimated,b a
+313,46,you,112956,113056,lead,yuh,1,w,probable weak form,estimated,ʃ
+314,46,forgot,113056,113444,lead,fer-GAHT,2,wS,dictionary estimate,estimated,i f ɔ l ɡ
+315,46,how,113444,113648,lead,HOW,1,S,dictionary estimate,estimated,h
+316,46,it,113648,113748,lead,IHT,1,S,dictionary estimate,estimated,
+317,46,feel,113748,114106,lead,FEEL,1,S,dictionary estimate,estimated,f v
+318,47,"chi-town,",114106,114700,lead,SHY-TOWN,2,SS,curated reading,estimated,ʃ a t m
+319,47,poppin',114700,115010,lead,PAH-pihn,2,Sw,transcribed -in reduction,estimated,p a p ə
+320,47,a,115010,115133,lead,uh,1,w,probable weak form,estimated,n ə
+321,47,"pill,",115133,115554,lead,PIHL,1,S,dictionary estimate,estimated,p eː
+322,47,go,115637,115864,lead,GOH,1,S,dictionary estimate,estimated,ɡ ɔ
+323,47,on,115864,115987,lead,AHN,1,S,dictionary estimate,estimated,
+324,47,a,115987,116087,lead,uh,1,w,probable weak form,estimated,n ə
+325,47,drill,116087,116554,lead,DRIHL,1,S,dictionary estimate,estimated,dʒ
+326,48,lookin',116554,116918,lead,LU-kihn,2,Sw,dictionary estimate,estimated,p l k i
+327,48,for,116918,117044,lead,fer,1,w,probable weak form,estimated,f o
+328,48,someone,117044,117447,lead,SUHM-WUHN,2,SS,dictionary estimate,estimated,s a n o
+329,48,to,117447,117584,lead,tuh,1,w,probable weak form,estimated,n e
+330,48,kill,117584,117926,lead,KIHL,1,S,dictionary estimate,estimated,k e
+331,49,white,117991,118295,lead,WEYET,1,S,dictionary estimate,estimated,ɡ w aɪ
+332,49,kids,118295,118592,lead,KIHDZ,1,S,dictionary estimate,estimated,k e z
+333,49,listen,118592,118900,lead,LIH-suhn,2,Sw,dictionary estimate,estimated,l e s e n
+334,49,to,118900,119000,lead,tuh,1,w,probable weak form,estimated,e
+335,49,you,119000,119280,lead,yuh,1,w,probable weak form,estimated,j i n uː
+336,49,'cause,119280,119522,lead,kuhz,1,w,dictionary estimate,estimated,p k ə z
+337,49,they,119522,119713,lead,THAY,1,S,dictionary estimate,estimated,eː f
+338,49,feel,119713,119815,lead,FEEL,1,S,dictionary estimate,estimated,
+339,49,some,119815,120010,lead,SUHM,1,S,dictionary estimate,estimated,s ʊ ŋ
+340,49,guilt,120010,120298,lead,GIHLT,1,S,dictionary estimate,estimated,ɡ ɪ l
+341,50,and,120298,120471,lead,uhn,1,w,probable weak form,estimated,ə
+342,50,that's,120471,120687,lead,THATS,1,S,dictionary estimate,estimated,n z
+343,50,how,120687,120830,lead,HOW,1,S,dictionary estimate,estimated,aɪ j
+344,50,your,120830,120930,lead,yer,1,w,probable weak form,estimated,ɔ
+345,50,soul,120930,121099,lead,SOHL,1,S,dictionary estimate,estimated,s l
+346,50,gets,121099,121263,lead,GEHTS,1,S,dictionary estimate,estimated,ɡ
+347,50,fulfilled,121263,121756,lead,ful-FIHLD,2,wS,dictionary estimate,estimated,f ə f e l
+348,51,handin',121830,122151,lead,HAN-dihn,2,Sw,transcribed -in reduction,estimated,ɛ n e
+349,51,out,122151,122300,lead,OWT,1,S,dictionary estimate,estimated,n a
+350,51,turkeys,122300,122651,lead,TER-keez,2,Sw,dictionary estimate,estimated,t ts j a k ɪ
+351,51,on,122651,122814,lead,AHN,1,S,dictionary estimate,estimated,z ɔ ŋ
+352,51,camera,122814,123177,lead,KA-mer-uh,3,Sww,dictionary estimate,estimated,k m
+353,51,inside,123177,123500,lead,IHN-SEYED,2,SS,dictionary estimate,estimated,n s aː
+354,51,of,123500,123600,lead,uhv,1,w,probable weak form,estimated,r
+355,51,your,123600,123735,lead,yer,1,w,probable weak form,estimated,j ɔ
+356,51,hood,123735,124135,lead,HUD,1,S,dictionary estimate,estimated,l h ə
+357,52,then,124250,124450,lead,THEHN,1,S,dictionary estimate,estimated,b
+358,52,you,124450,124569,lead,yuh,1,w,probable weak form,estimated,
+359,52,go,124569,124775,lead,GOH,1,S,dictionary estimate,estimated,ɡ ɔ
+360,52,back,124775,124986,lead,BAK,1,S,dictionary estimate,estimated,b ɛ t
+361,52,to,124986,125087,lead,tuh,1,w,probable weak form,estimated,i
+362,52,the,125087,125204,lead,thuh,1,w,probable weak form,estimated,ɾ e
+363,52,hills,125204,125610,lead,HIHLZ,1,S,dictionary estimate,estimated,h e l
+364,53,how,125703,125884,lead,HOW,1,S,dictionary estimate,estimated,h a
+365,53,many,125884,126137,lead,MEH-nee,2,Sw,dictionary estimate,estimated,m ɪ n iː
+366,53,houses,126137,126476,lead,HOW-suhz,2,Sw,dictionary estimate,estimated,h a z
+367,53,you,126476,126583,lead,yuh,1,w,probable weak form,estimated,j uː
+368,53,build?,126583,126930,lead,BIHLD,1,S,dictionary estimate,estimated,b eː l
+369,54,how,127028,127335,lead,HOW,1,S,dictionary estimate,estimated,h a m
+370,54,many,127335,127585,lead,MEH-nee,2,Sw,dictionary estimate,estimated,ə n iː
+371,54,souls,127585,127887,lead,SOHLZ,1,S,dictionary estimate,estimated,s ɔ z
+372,54,did,127887,128021,lead,DIHD,1,S,dictionary estimate,estimated,dʒ uː
+373,54,you,128021,128135,lead,yuh,1,w,probable weak form,estimated,h
+374,54,heal,128135,128343,lead,HEEL,1,S,dictionary estimate,estimated,e l
+375,54,off,128343,128461,lead,AWF,1,S,dictionary estimate,estimated,t
+376,54,the,128461,128561,lead,thuh,1,w,probable weak form,estimated,o
+377,54,back,128561,128783,lead,BAK,1,S,dictionary estimate,estimated,b ɛ
+378,54,of,128783,128883,lead,uhv,1,w,probable weak form,estimated,t i
+379,54,your,128883,128983,lead,yer,1,w,probable weak form,estimated,ɔ
+380,54,deal?,128983,129352,lead,DEEL,1,S,dictionary estimate,estimated,d e
+381,55,difference,129471,129814,lead,DIH-fer-uhns,3,Sww,dictionary estimate,estimated,b e f ə
+382,55,between,129814,130149,lead,biht-WEEN,2,wS,dictionary estimate,estimated,s u ts w eɪ
+383,55,niggas,130149,130465,lead,NIH-guhz,2,Sw,curated reading,estimated,n ɪ ɡ ə s
+384,55,gettin',130465,130750,lead,GIH-tuhn,2,Sw,dictionary estimate,estimated,p j e ɾ
+385,55,you,130750,130973,lead,yuh,1,w,probable weak form,estimated,j uː
+386,55,out,130892,131068,lead,OWT,1,S,dictionary estimate,estimated,uː a
+387,55,of,131068,131228,lead,uhv,1,w,probable weak form,estimated,r i
+388,55,your,131213,131428,lead,yer,1,w,probable weak form,estimated,j aʊ
+389,55,deal,131428,131719,lead,DEEL,1,S,dictionary estimate,estimated,d e
+390,56,and,131719,131876,lead,uhn,1,w,probable weak form,estimated,l
+391,56,lettin',131876,132199,lead,LEH-tihn,2,Sw,transcribed -in reduction,estimated,l e ɾ
+392,56,you,132199,132370,lead,yuh,1,w,probable weak form,estimated,j uː
+393,56,out,132230,132405,lead,OWT,1,S,dictionary estimate,estimated,j uː
+394,56,of,132405,132565,lead,uhv,1,w,probable weak form,estimated,h a
+395,56,your,132666,132831,lead,yer,1,w,probable weak form,estimated,j ɔ
+396,56,"deal,",132831,133176,lead,DEEL,1,S,dictionary estimate,estimated,d e
+397,56,damn,133207,134035,lead,DAM,1,S,dictionary estimate,estimated,t
+398,57,against,134058,134487,lead,uh-GEHNST,2,wS,dictionary estimate,estimated,a dʒ e n
+399,57,your,134487,134751,lead,yer,1,w,probable weak form,estimated,ʃ
+400,57,"will,",134751,135046,lead,WIHL,1,S,dictionary estimate,estimated,w e
+401,57,how,135046,135233,lead,HOW,1,S,dictionary estimate,estimated,h a m
+402,57,many,135233,135482,lead,MEH-nee,2,Sw,dictionary estimate,estimated,e ŋ
+403,57,new,135482,135700,lead,NOO,1,S,dictionary estimate,estimated,n uː
+404,57,names,135700,135946,lead,NAYMZ,1,S,dictionary estimate,estimated,n e
+405,57,do,135946,136099,lead,DOO,1,S,dictionary estimate,estimated,z j uː
+406,57,you,136099,136199,lead,yuh,1,w,probable weak form,estimated,ɡ
+407,57,got,136199,136355,lead,GAHT,1,S,dictionary estimate,estimated,a r
+408,57,on,136355,136455,lead,AHN,1,S,dictionary estimate,estimated,a
+409,57,your,136455,136639,lead,yer,1,w,probable weak form,estimated,ɲ oː
+410,57,will?,136639,136967,lead,WIHL,1,S,dictionary estimate,estimated,w e
+411,57,damn,137041,137817,lead,DAM,1,S,dictionary estimate,estimated,t
+412,58,how,137817,137990,lead,HOW,1,S,dictionary estimate,estimated,k h a
+413,58,many,137990,138275,lead,MEH-nee,2,Sw,dictionary estimate,estimated,m e ɲ i
+414,58,more,138275,138495,lead,MAWR,1,S,dictionary estimate,estimated,m oː
+415,58,times,138495,138870,lead,TEYEMZ,1,S,dictionary estimate,estimated,
+416,58,is,138870,139013,lead,IHZ,1,S,dictionary estimate,estimated,t ə z
+417,58,y'all,139013,139191,lead,YAWL,1,S,curated reading,estimated,j a
+418,58,gon',139191,139358,lead,GUN,1,S,curated reading,estimated,d ŋ
+419,58,keep,139358,139513,lead,KEEP,1,S,dictionary estimate,estimated,k i
+420,58,callin',139513,139756,lead,KAW-lihn,2,Sw,transcribed -in reduction,estimated,k a l e
+421,58,it,139756,139871,lead,IHT,1,S,dictionary estimate,estimated,n ɪ
+422,58,soft,139871,140193,lead,SAHFT,1,S,dictionary estimate,estimated,s s
+423,58,when,140119,140334,lead,WEHN,1,S,dictionary estimate,estimated,f n
+424,58,it's,140334,140526,lead,IHTS,1,S,dictionary estimate,estimated,ɪ s
+425,58,silk?,140432,140753,lead,SIHLK,1,S,dictionary estimate,estimated,s i l
+426,58,damn,140865,141673,lead,DAM,1,S,dictionary estimate,estimated,t iː n
+427,59,how,141673,141892,lead,HOW,1,S,dictionary estimate,estimated,h a
+428,59,many,141892,142145,lead,MEH-nee,2,Sw,dictionary estimate,estimated,m n i
+429,59,more,142145,142372,lead,MAWR,1,S,dictionary estimate,estimated,m ɔ
+430,59,interviews,142372,142889,lead,IHN-terv-YOOZ,3,SwS,dictionary estimate,estimated,e n ə b j uː z
+431,59,y'all,142889,143078,lead,YAWL,1,S,curated reading,estimated,j a d
+432,59,gonna,143078,143329,lead,GUH-nuh,2,Sw,curated reading,estimated,n e
+433,59,do,143329,143540,lead,DOO,1,S,dictionary estimate,estimated,p l uː dʒ
+434,59,just,143540,143661,lead,JUHST,1,S,dictionary estimate,estimated,e s
+435,59,to,143661,143761,lead,tuh,1,w,probable weak form,estimated,e
+436,59,get,143761,143961,lead,GEHT,1,S,dictionary estimate,estimated,ɡ e
+437,59,ice,143961,144177,lead,EYES,1,S,dictionary estimate,estimated,aɪ s
+438,59,to,144177,144313,lead,tuh,1,w,probable weak form,estimated,e tʃ
+439,59,chill?,144313,144593,lead,CHIHL,1,S,dictionary estimate,estimated,i l ɔ t
+440,59,damn,144633,145444,lead,DAM,1,S,dictionary estimate,estimated,f tʃ e
+441,60,they,147053,147252,lead,THAY,1,S,dictionary estimate,estimated,d aɪ
+442,60,tryna,147252,147567,lead,TRY-nuh,2,Sw,curated reading,partly supported by model; not ear-verified,dʒ a n e
+443,60,cover,147567,147946,lead,KUH-ver,2,Sw,dictionary estimate,estimated,k ɔ v e
+444,60,it,147946,148087,lead,IHT,1,S,dictionary estimate,estimated,
+445,60,up,148087,148242,lead,UHP,1,S,dictionary estimate,estimated,ɾ
+446,60,like,148242,148361,lead,LEYEK,1,S,dictionary estimate,estimated,l aɪ
+447,60,a,148361,148461,lead,uh,1,w,probable weak form,estimated,ɡ
+448,60,quilt,148461,148881,lead,KWIHLT,1,S,dictionary estimate,estimated,k
+449,61,'rari,148948,149320,lead,RAH-ree,2,Sw,curated reading,estimated,w aɪ e
+450,61,go,149320,149451,lead,GOH,1,S,dictionary estimate,estimated,ɡ ɔ
+451,61,skrrt,149451,149727,lead,SKRRT,1,S,curated reading,estimated,s k ɔ r
+452,61,on,149727,149843,lead,AHN,1,S,dictionary estimate,estimated,ɔ n
+453,61,a,149843,149943,lead,uh,1,w,probable weak form,estimated,ɔ
+454,61,boy,149943,150127,lead,BOY,1,S,dictionary estimate,estimated,b
+455,61,like,150127,150254,lead,LEYEK,1,S,dictionary estimate,estimated,n a
+456,61,a,150254,150354,lead,uh,1,w,probable weak form,estimated,k a
+457,61,kilt,150354,150775,lead,KIHLT,1,S,dictionary estimate,estimated,tʃ i l
+458,62,kept,150932,151172,lead,KEHPT,1,S,dictionary estimate,estimated,k ɛ t
+459,62,it,151172,151277,lead,IHT,1,S,dictionary estimate,estimated,ɾ
+460,62,a,151277,151377,lead,uh,1,w,probable weak form,estimated,
+461,62,hundred,151377,151689,lead,HUHND-ruhd,2,Sw,dictionary estimate,estimated,h ə n e
+462,62,on,151689,151839,lead,AHN,1,S,dictionary estimate,estimated,n
+463,62,paper,151839,152148,lead,PAY-per,2,Sw,dictionary estimate,estimated,p ɡ
+464,62,like,152148,152329,lead,LEYEK,1,S,dictionary estimate,estimated,l aɪ k
+465,62,wilt,152329,152725,lead,WIHLT,1,S,dictionary estimate,estimated,b w i l
+466,63,trickin',152759,153151,lead,TRIH-kihn,2,Sw,transcribed -in reduction,estimated,tʃ e k i
+467,63,it,153151,153300,lead,IHT,1,S,dictionary estimate,estimated,n
+468,63,off,153300,153481,lead,AWF,1,S,dictionary estimate,estimated,ɾ a
+469,63,on,153280,153464,lead,AHN,1,S,dictionary estimate,estimated,ɾ a
+470,63,"her,",153464,153664,lead,HER,1,S,dictionary estimate,estimated,v ɔ n
+471,63,payin',153729,153991,lead,PAY-ihn,2,Sw,dictionary estimate,estimated,p eɪ
+472,63,her,153991,154198,lead,HER,1,S,dictionary estimate,estimated,e n ə
+473,63,bill,154198,154604,lead,BIHL,1,S,dictionary estimate,estimated,b eː
+474,64,that's,154692,154870,lead,THATS,1,S,dictionary estimate,estimated,d ɛ
+475,64,just,154870,155007,lead,JUHST,1,S,dictionary estimate,estimated,s i
+476,64,how,155007,155174,lead,HOW,1,S,dictionary estimate,estimated,s aː
+477,64,i,155174,155292,lead,EYE,1,S,dictionary estimate,estimated,
+478,64,do,155292,155445,lead,DOO,1,S,dictionary estimate,estimated,d uː
+479,64,the,155445,155567,lead,thuh,1,w,probable weak form,estimated,d ə
+480,64,sauce,155567,155868,lead,SAWS,1,S,dictionary estimate,estimated,s aʊ
+481,64,and,155868,155968,lead,uhn,1,w,probable weak form,estimated,s e
+482,64,the,155968,156068,lead,thuh,1,w,probable weak form,estimated,n e
+483,64,spill,156068,156481,lead,SPIHL,1,S,dictionary estimate,estimated,s p eː
+484,65,these,156566,156819,lead,THEEZ,1,S,dictionary estimate,estimated,f d iː
+485,65,hoes,156819,157085,lead,HOHZ,1,S,dictionary estimate,estimated,s h aʊ
+486,65,know,157085,157283,lead,NOH,1,S,dictionary estimate,estimated,z n oː
+487,65,how,157283,157440,lead,HOW,1,S,dictionary estimate,estimated,h aː
+488,65,i,157440,157540,lead,EYE,1,S,dictionary estimate,estimated,
+489,65,pop,157540,157780,lead,PAHP,1,S,dictionary estimate,estimated,p a
+490,65,it,157780,157880,lead,IHT,1,S,dictionary estimate,estimated,b ɪ
+491,65,for,157880,158049,lead,fer,1,w,probable weak form,estimated,f ɹ ʊ
+492,65,real,158049,158404,lead,REEL,1,S,curated reading,estimated,ɹ e
+493,66,these,158465,158746,lead,THEEZ,1,S,dictionary estimate,estimated,t iː
+494,66,hoes,158746,159023,lead,HOHZ,1,S,dictionary estimate,estimated,s h aʊ
+495,66,know,159023,159223,lead,NOH,1,S,dictionary estimate,estimated,z n o h
+496,66,how,159223,159372,lead,HOW,1,S,dictionary estimate,estimated,aː
+497,66,i,159372,159472,lead,EYE,1,S,dictionary estimate,estimated,
+498,66,pop,159472,159673,lead,PAHP,1,S,dictionary estimate,estimated,p a
+499,66,it,159673,159784,lead,IHT,1,S,dictionary estimate,estimated,b ə
+500,66,for,159784,159965,lead,fer,1,w,probable weak form,estimated,f oː
+501,66,real,159965,163294,lead,REEL,1,S,curated reading,estimated,e
+502,67,yeah,163294,163832,ad-lib,YEH,1,S,curated reading,estimated,j
+503,68,yeah,165197,165789,ad-lib,YEH,1,S,curated reading,estimated,j e
+504,69,yeah,167057,167628,ad-lib,YEH,1,S,curated reading,estimated,b e r
+505,70,i,167849,168042,lead,EYE,1,S,dictionary estimate,estimated,a
+506,70,made,168042,168220,lead,MAYD,1,S,dictionary estimate,estimated,m eɪ
+507,70,way,168220,168389,lead,WAY,1,S,dictionary estimate,estimated,w i
+508,70,too,168389,168533,lead,TOO,1,S,dictionary estimate,estimated,ts u
+509,70,much,168533,168801,lead,MUHCH,1,S,dictionary estimate,estimated,m ʌ i
+510,70,in,168801,168901,lead,ihn,1,w,dictionary estimate,estimated,n
+511,70,a,168901,169001,lead,uh,1,w,probable weak form,estimated,o
+512,70,week,169001,169383,lead,WEEK,1,S,dictionary estimate,estimated,w i
+513,71,must,169610,169824,lead,MUHST,1,S,dictionary estimate,estimated,m ɔ
+514,71,be,169824,169939,lead,BEE,1,S,dictionary estimate,estimated,s i
+515,71,two,169939,170093,lead,TOO,1,S,dictionary estimate,estimated,ts
+516,71,hundred,170093,170361,lead,HUHND-ruhd,2,Sw,dictionary estimate,estimated,n
+517,71,and,170381,170573,lead,uhn,1,w,probable weak form,estimated,f i
+518,71,fifty,170361,170755,lead,FIHF-tee,2,Sw,dictionary estimate,estimated,f i d i
+519,71,at,170755,170888,lead,AT,1,S,dictionary estimate,estimated,ɛ
+520,71,least,170888,171406,lead,LEEST,1,S,dictionary estimate,estimated,l i s
+521,72,like,171534,171712,lead,LEYEK,1,S,dictionary estimate,estimated,t aɪ
+522,72,the,171712,171861,lead,thuh,1,w,probable weak form,estimated,d ʌ
+523,72,money,171861,172144,lead,MUH-nee,2,Sw,dictionary estimate,estimated,m ʌ n i
+524,72,just,172144,172353,lead,JUHST,1,S,dictionary estimate,estimated,d ɪ
+525,72,grew,172353,172486,lead,GROO,1,S,dictionary estimate,estimated,ɡ uː
+526,72,off,172486,172646,lead,AWF,1,S,dictionary estimate,estimated,
+527,72,a,172646,172761,lead,uh,1,w,probable weak form,estimated,v ʌ
+528,72,tree,172761,173151,lead,TREE,1,S,dictionary estimate,estimated,tʃ
+529,73,like,173342,173580,lead,LEYEK,1,S,dictionary estimate,estimated,l aɪ
+530,73,the,173580,173699,lead,thuh,1,w,probable weak form,estimated,d ʌ
+531,73,money,173699,174023,lead,MUH-nee,2,Sw,dictionary estimate,estimated,m ʌ n i
+532,73,just,174023,174241,lead,JUHST,1,S,dictionary estimate,estimated,d ə
+533,73,came,174241,174444,lead,KAYM,1,S,dictionary estimate,estimated,tʃ eɪ
+534,73,in,174444,174544,lead,ihn,1,w,dictionary estimate,estimated,m ɪ
+535,73,for,174544,174644,lead,fer,1,w,probable weak form,estimated,f ɚ
+536,73,free,174644,174990,lead,FREE,1,S,dictionary estimate,estimated,f ɹ iː
+537,74,for,174990,175160,lead,FAWR,1,S,dictionary estimate,estimated,f ɚ
+538,74,"real,",175160,178466,lead,REEL,1,S,curated reading,estimated,
+539,74,yeah,178466,179034,lead,YEH,1,S,curated reading,estimated,
+540,75,mri,179166,179607,lead,EM-AR-EYE,3,SSS,curated reading,estimated,n e m a
+541,75,machine,179607,179896,lead,muh-SHEEN,2,wS,dictionary estimate,estimated,m s i
+542,75,scannin',179896,180271,lead,SKA-nihn,2,Sw,transcribed -in reduction,estimated,s k e n e
+543,75,my,180271,180420,lead,MEYE,1,S,dictionary estimate,estimated,m a
+544,75,knee,180420,180806,lead,NEE,1,S,dictionary estimate,estimated,n i
+545,76,like,181070,181223,lead,LEYEK,1,S,dictionary estimate,estimated,l a
+546,76,how,181223,181384,lead,HOW,1,S,dictionary estimate,estimated,k a
+547,76,long,181384,181552,lead,LAWNG,1,S,dictionary estimate,estimated,l
+548,76,you,181552,181652,lead,yuh,1,w,probable weak form,estimated,i
+549,76,been,181652,181841,lead,BIHN,1,S,dictionary estimate,estimated,b e
+550,76,runnin',181841,182174,lead,RUH-nihn,2,Sw,dictionary estimate,estimated,n n
+551,76,the,182174,182274,lead,thuh,1,w,probable weak form,estimated,e
+552,76,streets?,182274,182608,lead,STREETS,1,S,dictionary estimate,estimated,ʃ i
+553,77,for,182608,182778,lead,FAWR,1,S,dictionary estimate,estimated,s f o
+554,77,"real,",182778,185958,lead,REEL,1,S,curated reading,estimated,e
+555,77,yeah,186120,186573,lead,YEH,1,S,curated reading,estimated,b
+556,78,she,186771,186896,lead,SHEE,1,S,dictionary estimate,estimated,tʃ i
+557,78,just,186896,187075,lead,JUHST,1,S,dictionary estimate,estimated,d e
+558,78,text,187075,187245,lead,TEHKST,1,S,dictionary estimate,estimated,tʃ e
+559,78,"me,",187245,187372,lead,MEE,1,S,dictionary estimate,estimated,b i
+560,78,"like,",187372,187577,lead,LEYEK,1,S,dictionary estimate,estimated,l aɪ
+561,78,"""oui,",187626,187802,lead,WEE,1,S,curated reading,estimated,ɡ
+562,78,"oui,",187802,187962,lead,WEE,1,S,curated reading,estimated,i
+563,78,"oui,",187908,188072,lead,WEE,1,S,curated reading,estimated,i
+564,78,"oui""",188072,188338,lead,WEE,1,S,curated reading,estimated,w i
+565,79,we,188672,188882,lead,WEE,1,S,dictionary estimate,estimated,p i
+566,79,in,188882,189024,lead,ihn,1,w,dictionary estimate,estimated,e m
+567,79,paris,189024,189357,lead,PEH-rihs,2,Sw,dictionary estimate,estimated,p e s
+568,79,like,189357,189533,lead,LEYEK,1,S,dictionary estimate,estimated,aɪ
+569,79,two,189533,189698,lead,TOO,1,S,dictionary estimate,estimated,n
+570,79,hundred,189698,189960,lead,HUHND-ruhd,2,Sw,dictionary estimate,estimated,a n
+571,79,deep,189960,190265,lead,DEEP,1,S,dictionary estimate,estimated,d i
+572,80,for,190265,190474,lead,FAWR,1,S,dictionary estimate,estimated,f
+573,80,real,190474,194360,lead,REEL,1,S,curated reading,estimated,e
+574,81,and,194446,194553,lead,uhn,1,w,probable weak form,estimated,e
+575,81,i,194553,194690,lead,EYE,1,S,dictionary estimate,estimated,n a
+576,81,went,194690,194892,lead,WEHNT,1,S,dictionary estimate,estimated,w e
+577,81,bought,194892,195063,lead,BAHT,1,S,dictionary estimate,estimated,b a
+578,81,a,195063,195183,lead,uh,1,w,probable weak form,estimated,
+579,81,whip,195183,195362,lead,WIHP,1,S,dictionary estimate,estimated,
+580,81,for,195362,195481,lead,fer,1,w,probable weak form,estimated,f
+581,81,my,195481,195621,lead,MEYE,1,S,dictionary estimate,estimated,m a
+582,81,brother,195621,196057,lead,BRUH-ther,2,Sw,dictionary estimate,estimated,b a r
+583,82,same,196308,196599,lead,SAYM,1,S,dictionary estimate,estimated,s aɪ
+584,82,"body,",196599,196935,lead,BAH-dee,2,Sw,dictionary estimate,estimated,m b a ɾ i
+585,82,but,196935,197111,lead,BUHT,1,S,dictionary estimate,estimated,v ʌ
+586,82,two,197111,197284,lead,TOO,1,S,dictionary estimate,estimated,s uː
+587,82,different,197284,197574,lead,DIH-fer-uhnt,3,Sww,dictionary estimate,estimated,r i v e n
+588,82,colors,197574,197966,lead,KUH-lerz,2,Sw,dictionary estimate,estimated,k r
+589,83,and,198208,198382,lead,uhn,1,w,probable weak form,estimated,p e
+590,83,i,198382,198506,lead,EYE,1,S,dictionary estimate,estimated,n a
+591,83,might,198506,198730,lead,MEYET,1,S,dictionary estimate,estimated,m aɪ
+592,83,just,198730,198897,lead,JUHST,1,S,dictionary estimate,estimated,b i s
+593,83,tell,198897,199045,lead,TEHL,1,S,dictionary estimate,estimated,k
+594,83,kai,199045,199234,lead,KEYE,1,S,dictionary estimate,estimated,ɡ
+595,83,get,199234,199364,lead,GEHT,1,S,dictionary estimate,estimated,i
+596,83,another,199364,199829,lead,uh-NUH-ther,3,wSw,dictionary estimate,estimated,ɾ e n n a d
+597,84,small,200051,200416,lead,SMAWL,1,S,dictionary estimate,estimated,s m aː
+598,84,price,200416,200670,lead,PREYES,1,S,dictionary estimate,estimated,p ɹ aɪ
+599,84,'cause,200670,200822,lead,kuhz,1,w,dictionary estimate,estimated,s i z iː
+600,84,he,200822,200936,lead,HEE,1,S,dictionary estimate,estimated,
+601,84,kept,200936,201062,lead,KEHPT,1,S,dictionary estimate,estimated,tʃ e
+602,84,it,201062,201162,lead,IHT,1,S,dictionary estimate,estimated,r e
+603,84,one,201162,201383,lead,WUHN,1,S,dictionary estimate,estimated,
+604,84,hundred,201383,201784,lead,HUHND-ruhd,2,Sw,dictionary estimate,estimated,r r
+605,85,and,201990,202160,lead,uhn,1,w,probable weak form,estimated,t e
+606,85,i,202160,202293,lead,EYE,1,S,dictionary estimate,estimated,r
+607,85,might,202293,202484,lead,MEYET,1,S,dictionary estimate,estimated,m aɪ
+608,85,book,202484,202672,lead,BUK,1,S,dictionary estimate,estimated,ɡ ɔ
+609,85,a,202672,202772,lead,uh,1,w,probable weak form,estimated,d ɔ
+610,85,flight,202772,203012,lead,FLEYET,1,S,dictionary estimate,estimated,f r aɪ
+611,85,out,203012,203126,lead,OWT,1,S,dictionary estimate,estimated,j a
+612,85,to,203126,203252,lead,tuh,1,w,probable weak form,estimated,e
+613,85,london,203252,203659,lead,LUHN-duhn,2,Sw,dictionary estimate,estimated,n
+614,86,"(ayy,",203729,203990,lead,AY,1,S,curated reading,estimated,ɛ
+615,86,"janice,",203990,204684,lead,JAN-iss,2,Sw,curated reading,partly supported by model; not ear-verified,dʒ aː ɪ n
+616,86,shut,204684,205086,lead,SHUHT,1,S,dictionary estimate,estimated,tʃ tʃ aː
+617,86,the,205086,205384,lead,thuh,1,w,probable weak form,estimated,dʒ j
+618,86,fuck,205488,206000,lead,FUHK,1,S,dictionary estimate,estimated,ɪ k ɔ r a
+619,86,up),206000,206485,lead,UHP,1,S,dictionary estimate,estimated,h
+620,87,(fuck,206440,206952,ad-lib,FUHK,1,S,dictionary estimate,estimated,ɔ a r a
+621,87,up),206952,207437,ad-lib,UHP,1,S,dictionary estimate,estimated,d
+622,88,(fuck,207392,207904,ad-lib,FUHK,1,S,dictionary estimate,estimated,
+623,88,up),207904,208389,ad-lib,UHP,1,S,dictionary estimate,estimated,n a
+624,89,(fuck,208338,208850,ad-lib,FUHK,1,S,dictionary estimate,estimated,t
+625,89,up),208850,209335,ad-lib,UHP,1,S,dictionary estimate,estimated,d

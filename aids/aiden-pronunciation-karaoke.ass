@@ -1,0 +1,91 @@
+﻿[Script Info]
+Title: Aiden STFU — parody karaoke
+ScriptType: v4.00+
+PlayResX: 1280
+PlayResY: 720
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Karaoke,Arial,52,&H008EF779,&H008093A2,&H00192112,&H8010170D,-1,0,0,0,100,100,0,0,1,3,1,5,90,90,52,1
+Style: Overlap,Arial,36,&H008EF779,&H008093A2,&H00192112,&H8010170D,-1,0,0,0,100,100,0,0,1,3,1,5,90,90,52,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.43,0:00:03.53,Karaoke,,0,0,0,,{\an5\pos(640,340)}{\kf103}Alexandria, {\kf19}it's {\kf20}been {\kf31}so {\kf23}long {\kf22}since {\kf12}you {\kf58}texted {\kf22}me.
+Dialogue: 0,0:00:03.53,0:00:07.37,Karaoke,,0,0,0,,{\an5\pos(640,340)}{\kf21}I {\kf49}finally {\kf39}finished {\kf59}105, {\k9}\h{\kf35}maybe {\kf33}with {\kf25}a {\kf20}bit {\kf16}of {\kf78}GPT,
+Dialogue: 0,0:00:07.37,0:00:11.16,Karaoke,,0,0,0,,{\an5\pos(640,340)}{\kf19}You {\kf31}say {\kf19}what {\kf49}Apple {\kf35}means {\kf10}to {\kf30}me, {\kf24}will {\kf23}one {\kf24}day {\kf19}be {\kf16}the {\kf41}death {\kf18}of {\kf21}me,
+Dialogue: 0,0:00:11.16,0:00:15.19,Karaoke,,0,0,0,,{\an5\pos(640,340)}{\kf23}Find {\kf35}My {\kf12}did {\kf35}expose {\kf12}me {\kf32}once, {\k7}\h{\kf14}but {\kf94}STC {\kf92}protected {\kf47}me
+Dialogue: 0,0:00:15.19,0:00:17.38,Karaoke,,0,0,0,,{\an5\pos(640,340)}{\kf52}DeepSeek, {\kf41}save {\kf126}meeeee
+Dialogue: 0,0:00:17.57,0:00:21.06,Karaoke,,0,0,0,,{\an5\pos(640,340)}{\kf28}Call {\kf21}my {\kf35}phone {\kf15}and {\kf31}say {\kf17}you {\kf45}need {\kf44}me, {\kf113}babyyy
+Dialogue: 0,0:00:21.35,0:00:24.78,Karaoke,,0,0,0,,{\an5\pos(640,340)}{\kf31}GitHub {\kf30}so {\kf53}green, {\k5}\h{\kf35}gotta {\kf48}teach {\kf36}me, {\kf105}babyyy
+Dialogue: 0,0:00:25.20,0:00:28.74,Karaoke,,0,0,0,,{\an5\pos(640,340)}{\kf144}Metastable, {\k7}\h{\kf18}call {\kf11}that {\kf58}CDC, {\kf116}babyyy
+Dialogue: 0,0:00:29.02,0:00:32.45,Karaoke,,0,0,0,,{\an5\pos(640,340)}{\kf23}Pull {\kf26}up {\kf92}Odyssey, {\kf94}beep-beep, {\kf108}babyyy
+Dialogue: 0,0:00:32.82,0:00:36.32,Karaoke,,0,0,0,,{\an5\pos(640,340)}{\kf99}8:30, {\k9}\h{\kf60}never {\kf66}sleepy, {\kf116}babyyy
+Dialogue: 0,0:00:36.61,0:00:40.21,Karaoke,,0,0,0,,{\an5\pos(640,340)}{\kf50}8G {\kf32}RAM, {\k8}\h{\kf19}I’m {\kf33}outta {\kf95}memoryyy, {\kf123}babyyy
+Dialogue: 0,0:00:40.39,0:00:43.94,Karaoke,,0,0,0,,{\an5\pos(640,340)}{\kf32}You’ve {\kf29}been {\kf52}living {\kf17}in {\kf30}my {\kf78}memory {\kf117}latelyyyy
+Dialogue: 0,0:00:44.24,0:00:45.62,Karaoke,,0,0,0,,{\an5\pos(640,340)}{\kf53}(Ayy, {\k38}\h{\kf47}ayy)
+Dialogue: 0,0:00:46.00,0:00:49.50,Karaoke,,0,0,0,,{\an5\pos(640,340)}{\kf67}Ayy, {\k43}\h{\kf22}e {\kf17}to {\kf39}x, {\k13}\h{\kf27}I’ll {\kf23}never {\kf28}switch {\kf16}it {\kf24}up, {\k13}\h{\kf18}yeah
+Dialogue: 0,0:00:50.10,0:00:53.86,Karaoke,,0,0,0,,{\an5\pos(640,340)}{\kf19}If {\kf44}EC {\kf23}calls {\kf18}me {\kf25}right {\kf31}now, {\k46}\h{\kf22}I'm {\kf22}picking {\kf29}up, {\k36}\h{\kf61}yeah
+Dialogue: 0,0:00:54.05,0:00:56.98,Karaoke,,0,0,0,,{\an5\pos(640,340)}{\kf48}Every {\kf62}Thursday {\kf36}night, {\k23}\h{\kf27}can-you {\kf21}take {\kf13}it {\kf22}off? {\k15}\h{\kf26}Yeah
+Dialogue: 0,0:00:57.44,0:01:00.62,Karaoke,,0,0,0,,{\an5\pos(640,340)}{\kf32}Peter {\kf18}knows {\kf15}we {\kf25}stained {\kf14}his {\kf28}sheets {\kf45}already, {\k10}\h{\kf16}my {\kf22}girl, {\k10}\h{\kf17}the {\kf20}jig {\kf13}is {\kf33}up
+Dialogue: 0,0:01:00.95,0:01:02.64,Karaoke,,0,0,0,,{\an5\pos(640,340)}{\kf18}They {\kf15}say {\kf11}the {\kf40}PR’ll {\k8}\h{\kf25}set {\kf15}you {\kf37}free,
+Dialogue: 0,0:01:02.64,0:01:04.58,Karaoke,,0,0,0,,{\an5\pos(640,340)}{\kf19}But {\kf15}I {\kf25}won’t {\kf15}be {\k8}\h{\kf22}till {\kf15}I {\kf21}see {\kf11}you {\kf43}SD,
+Dialogue: 0,0:01:04.70,0:01:06.66,Karaoke,,0,0,0,,{\an5\pos(640,340)}{\kf20}They {\kf16}say {\kf12}that {\kf48}everyday {\kf15}SYDE {\kf24}talkin {\kf18}shit {\kf14}on {\kf17}me,{\k12}\h
+Dialogue: 0,0:01:06.66,0:01:08.33,Karaoke,,0,0,0,,{\an5\pos(640,340)}{\kf20}nah {\kf15}they {\kf16}got {\kf29}nothin {\kf11}on {\kf13}us {\kf50}ECE,{\k13}\h
+Dialogue: 0,0:01:08.52,0:01:10.26,Karaoke,,0,0,0,,{\an5\pos(640,340)}{\kf23}Take {\kf20}girl {\kf30}Alex {\kf24}any {\k8}\h{\kf69}day-o-the-week
+Dialogue: 0,0:01:10.39,0:01:12.19,Karaoke,,0,0,0,,{\an5\pos(640,340)}{\kf18}AIDS {\kf13}in {\kf45}STC {\k8}\h{\kf21}while {\kf18}im {\kf27}doing {\kf30}me
+Dialogue: 0,0:01:12.37,0:01:14.06,Karaoke,,0,0,0,,{\an5\pos(640,340)}{\kf15}AIDS {\kf10}in {\kf45}SJU {\k8}\h{\kf20}while {\kf18}im {\kf28}doing {\kf25}me
+Dialogue: 0,0:01:14.26,0:01:16.97,Karaoke,,0,0,0,,{\an5\pos(640,340)}{\kf25}(Ayy, {\kf63}Aiden, {\kf49}shut {\kf29}the {\k10}\h{\kf51}fuck {\kf44}up!)
+Dialogue: 0,0:01:16.19,0:01:18.34,Overlap,,0,0,0,,{\an5\pos(640,495)}{\kf38}Believeeee {\kf45}me, {\kf132}babyyy
+Dialogue: 0,0:01:18.52,0:01:21.98,Karaoke,,0,0,0,,{\an5\pos(640,340)}{\kf61}Firmware {\kf33}so {\kf30}good, {\k8}\h{\kf24}call {\kf28}me {\kf52}FE, {\kf110}babyyyy
+Dialogue: 0,0:01:22.33,0:01:25.85,Karaoke,,0,0,0,,{\an5\pos(640,340)}{\kf34}From {\kf62}Milton {\kf41}you’re {\kf14}a {\kf86}CK, {\kf115}babyyyyy
+Dialogue: 0,0:01:26.07,0:01:29.65,Karaoke,,0,0,0,,{\an5\pos(640,340)}{\kf32}Hard {\kf29}as {\kf87}105 {\kf13}I {\kf39}give {\kf53}D, {\kf105}babyyyy
+Dialogue: 0,0:01:29.95,0:01:33.38,Karaoke,,0,0,0,,{\an5\pos(640,340)}{\kf23}Pull {\kf29}up {\kf89}Quincy, {\kf47}beep {\kf47}beep {\kf108}babyyy,
+Dialogue: 0,0:01:33.75,0:01:37.25,Karaoke,,0,0,0,,{\an5\pos(640,340)}{\kf27}Took {\kf61}CE {\kf14}to {\kf35}get {\kf22}with {\kf75}EC, {\kf116}babyyy
+Dialogue: 0,0:01:37.52,0:01:40.97,Karaoke,,0,0,0,,{\an5\pos(640,340)}{\kf28}Code {\kf27}won’t {\kf35}run, {\k7}\h{\kf21}but {\kf35}run {\kf14}to {\kf72}DC, {\kf106}babyyy
+Dialogue: 0,0:01:41.35,0:01:44.82,Karaoke,,0,0,0,,{\an5\pos(640,340)}{\kf47}Roommate’s {\kf35}Nano, {\k10}\h{\kf25}fuck {\kf35}that {\kf42}dumb {\kf42}B {\kf111}babyyyy,
+Dialogue: 0,0:01:45.25,0:01:46.54,Karaoke,,0,0,0,,{\an5\pos(640,340)}{\kf44}(Ayy, {\k41}\h{\kf44}ayy)
+Dialogue: 0,0:01:46.59,0:01:48.88,Karaoke,,0,0,0,,{\an5\pos(640,340)}{\kf30}Tired {\kf10}of {\kf25}all {\kf7}of {\kf19}yall {\kf35}stalking {\kf13}me {\kf16}u {\kf19}guys {\kf16}aint {\k7}\h{\kf32}real,
+Dialogue: 0,0:01:48.95,0:01:50.29,Karaoke,,0,0,0,,{\an5\pos(640,340)}{\kf22}James {\kf17}Xu, {\k11}\h{\kf26}know {\kf14}that {\kf17}his {\kf27}real
+Dialogue: 0,0:01:50.47,0:01:52.71,Karaoke,,0,0,0,,{\an5\pos(640,340)}{\kf42}Everyday {\kf14}be {\kf29}loving {\kf25}Apple, {\k5}\h{\kf12}and {\kf43}larping {\kf12}that {\kf30}Arc,{\k12}\h
+Dialogue: 0,0:01:52.83,0:01:54.11,Karaoke,,0,0,0,,{\an5\pos(640,340)}{\kf13}And {\kf14}yea {\kf24}I’m {\kf27}really {\kf40}Israel{\k10}\h
+Dialogue: 0,0:01:54.11,0:01:56.55,Karaoke,,0,0,0,,{\an5\pos(640,340)}{\kf27}Brown {\kf25}boy, {\kf41}popping {\kf12}the {\kf39}pods, {\k9}\h{\kf23}go {\kf20}on {\kf11}the {\kf37}mill,
+Dialogue: 0,0:01:56.55,0:01:57.93,Karaoke,,0,0,0,,{\an5\pos(640,340)}{\kf34}Looking {\kf12}for {\kf38}someone {\kf12}to {\k7}\h{\kf35}drill
+Dialogue: 0,0:01:57.99,0:02:00.30,Karaoke,,0,0,0,,{\an5\pos(640,340)}{\kf72}Performative {\kf38}pussy {\kf24}boy, {\k12}\h{\kf18}bud, {\kf17}who {\kf15}do {\kf11}you {\kf24}feel?
+Dialogue: 0,0:02:00.30,0:02:01.76,Karaoke,,0,0,0,,{\an5\pos(640,340)}{\kf20}Is {\kf22}it {\kf18}those {\kf48}periods {\kf11}you {\kf27}kill?
+Dialogue: 0,0:02:01.83,0:02:04.14,Karaoke,,0,0,0,,{\an5\pos(640,340)}{\kf31}Handing {\kf21}out {\kf42}condoms {\kf38}daily, {\k13}\h{\kf32}inside {\kf22}south {\kf32}D,
+Dialogue: 0,0:02:04.25,0:02:05.61,Karaoke,,0,0,0,,{\an5\pos(640,340)}{\kf22}know {\kf12}that {\kf17}you {\kf23}keep {\kf17}it {\kf12}a {\kf33}trill
+Dialogue: 0,0:02:05.70,0:02:09.35,Karaoke,,0,0,0,,{\an5\pos(640,340)}{\kf21}Fly {\kf10}to {\kf22}San {\kf22}Fran {\kf9}’n {\kf10}the {\kf29}hills, {\k10}\h{\kf37}chasing {\kf11}that {\kf34}dream {\k11}\h{\kf10}And {\kf24}then {\kf17}my {\kf28}soul {\kf19}gets {\kf41}fulfilled
+Dialogue: 0,0:02:09.47,0:02:11.72,Karaoke,,0,0,0,,{\an5\pos(640,340)}{\kf29}Using {\kf9}that {\kf33}DeepSeek {\kf37}4.1 {\kf17}flash, {\k15}\h{\kf60}MCP {\kf25}skills,
+Dialogue: 0,0:02:11.72,0:02:14.04,Karaoke,,0,0,0,,{\an5\pos(640,340)}{\kf13}Cus {\kf40}Opus {\kf14}will {\kf27}cost {\kf15}me {\kf8}a {\kf19}mil, {\k13}\h{\kf83}damnnn
+Dialogue: 0,0:02:14.06,0:02:17.82,Karaoke,,0,0,0,,{\an5\pos(640,340)}{\kf44}Against {\kf25}your {\kf30}will, {\k9}\h{\kf17}how {\kf24}many {\kf33}clips {\kf10}do {\kf16}we {\kf16}got {\kf7}it {\kf18}on {\kf31}film? {\k18}\h{\kf78}Damnnn
+Dialogue: 0,0:02:17.82,0:02:21.67,Karaoke,,0,0,0,,{\an5\pos(640,340)}{\kf18}How {\kf28}many {\kf22}more {\kf36}times {\kf15}is {\kf18}y’all {\kf17}gon {\kf18}keep {\kf39}calling {\k18}\h{\kf12}when {\kf11}I’m {\kf20}stroking {\kf10}my {\kf11}dil? {\k12}\h{\kf51}Damn{\k29}\h
+Dialogue: 0,0:02:21.67,0:02:25.44,Karaoke,,0,0,0,,{\an5\pos(640,340)}{\kf22}How {\kf25}many {\kf23}more {\kf46}interviews {\kf15}I {\kf29}gotta {\kf15}do {\kf31}just {\kf11}to {\kf24}coop {\kf12}’n {\kf26}chill? {\k17}\h{\kf69}Damn{\k12}\h
+Dialogue: 0,0:02:27.05,0:02:28.88,Karaoke,,0,0,0,,{\an5\pos(640,340)}{\kf19}I’m {\kf29}tryna {\kf30}cover {\kf15}my {\kf19}trace {\kf12}like {\kf9}a {\k8}\h{\kf42}quilt,
+Dialogue: 0,0:02:28.95,0:02:30.78,Karaoke,,0,0,0,,{\an5\pos(640,340)}{\kf52}Boxer-4 {\kf27}skrrting {\kf20}on {\kf20}AIDS {\kf15}like {\kf9}a {\kf40}kilt,
+Dialogue: 0,0:02:30.93,0:02:32.73,Karaoke,,0,0,0,,{\an5\pos(640,340)}{\kf24}Kept {\kf11}it {\kf10}a {\kf31}hundred {\kf19}on {\kf18}lin {\kf11}alg {\kf25}like {\kf31}Will,
+Dialogue: 0,0:02:32.76,0:02:34.60,Karaoke,,0,0,0,,{\an5\pos(640,340)}{\kf42}Sipping {\kf17}on {\kf25}Boba, {\k16}\h{\kf25}paying {\kf21}her {\kf38}bill
+Dialogue: 0,0:02:34.69,0:02:36.48,Karaoke,,0,0,0,,{\an5\pos(640,340)}{\kf17}Fuck {\kf26}lectures, {\kf14}fuck {\kf27}quizzes, {\k8}\h{\kf16}be {\kf26}scrolling {\kf13}my {\kf32}reels
+Dialogue: 0,0:02:36.57,0:02:38.40,Karaoke,,0,0,0,,{\an5\pos(640,340)}{\kf23}These {\kf28}chuds {\kf20}know {\kf16}how {\kf11}I {\kf24}pop {\kf11}it {\kf17}for {\kf33}real
+Dialogue: 0,0:02:38.47,0:02:43.29,Karaoke,,0,0,0,,{\an5\pos(640,340)}{\kf26}These {\kf28}profs {\kf21}know {\kf16}how {\kf11}I {\kf21}pop {\kf13}it {\kf17}for {\kf48}real,{\k281}\h
+Dialogue: 0,0:02:43.29,0:02:43.83,Karaoke,,0,0,0,,{\an5\pos(640,340)}{\kf54}Yeah,
+Dialogue: 0,0:02:45.20,0:02:45.79,Karaoke,,0,0,0,,{\an5\pos(640,340)}{\kf59}Yeah,
+Dialogue: 0,0:02:47.06,0:02:47.63,Karaoke,,0,0,0,,{\an5\pos(640,340)}{\kf57}Yeah
+Dialogue: 0,0:02:47.85,0:02:49.38,Karaoke,,0,0,0,,{\an5\pos(640,340)}{\kf21}Used {\k16}\h{\kf19}too {\kf27}many {\kf24}tokens {\kf10}a {\kf36}week
+Dialogue: 0,0:02:49.61,0:02:51.41,Karaoke,,0,0,0,,{\an5\pos(640,340)}{\kf22}Must {\kf17}be {\kf18}10 {\kf23}or {\kf20}12 {\kf17}bil {\kf14}at {\kf49}least
+Dialogue: 0,0:02:51.53,0:02:53.15,Karaoke,,0,0,0,,{\an5\pos(640,340)}{\kf19}Like {\kf14}the {\kf29}models {\kf21}just {\kf14}grew {\kf17}off {\kf11}a {\kf37}tree
+Dialogue: 0,0:02:53.34,0:02:54.99,Karaoke,,0,0,0,,{\an5\pos(640,340)}{\kf24}Like {\kf12}the {\kf33}usage {\kf22}just {\kf20}came {\kf11}in {\kf10}for {\kf33}free,
+Dialogue: 0,0:02:54.99,0:02:59.03,Karaoke,,0,0,0,,{\an5\pos(640,340)}{\kf19}For {\kf46}real, {\k283}\h{\kf56}yea
+Dialogue: 0,0:02:59.17,0:03:00.81,Karaoke,,0,0,0,,{\an5\pos(640,340)}{\kf72}FPGAs {\kf20}don’t {\kf14}come {\kf14}in {\kf14}for {\kf30}free
+Dialogue: 0,0:03:01.07,0:03:02.61,Karaoke,,0,0,0,,{\an5\pos(640,340)}{\kf29}Writing {\kf14}them {\kf28}YAMLs {\kf11}be {\kf20}doing {\kf12}my {\k6}\h{\kf34}deed
+Dialogue: 0,0:03:02.61,0:03:06.57,Karaoke,,0,0,0,,{\an5\pos(640,340)}{\kf19}For {\kf53}real, {\k279}\h{\kf45}yea
+Dialogue: 0,0:03:06.77,0:03:08.34,Karaoke,,0,0,0,,{\an5\pos(640,340)}{\kf33}EC {\kf17}texts {\kf11}AIDS {\kf25}like {\kf17}“oui {\kf12}oui {\kf16}oui {\kf26}oui”,
+Dialogue: 0,0:03:08.67,0:03:14.36,Karaoke,,0,0,0,,{\an5\pos(640,340)}{\kf38}Anything {\kf13}he {\kf19}wants {\kf17}she’ll {\kf15}do {\kf12}it {\kf14}for {\kf23}free, {\k9}\h{\kf21}for {\kf56}real{\k332}\h
+Dialogue: 0,0:03:14.45,0:03:16.06,Karaoke,,0,0,0,,{\an5\pos(640,340)}{\kf13}Hey {\kf29}Siri {\kf12}go {\kf19}call {\kf12}up {\kf42}ACP’s {\kf34}mother
+Dialogue: 0,0:03:16.31,0:03:17.97,Karaoke,,0,0,0,,{\an5\pos(640,340)}{\kf20}Fake {\kf16}as {\kf22}fuh {\kf17}no {\kf16}he {\kf15}not {\kf16}my {\kf30}brother{\k14}\h
+Dialogue: 0,0:03:18.21,0:03:19.83,Karaoke,,0,0,0,,{\an5\pos(640,340)}{\kf13}And {\kf15}he {\kf23}might {\kf15}just {\kf14}tell {\kf31}EC {\kf14}he {\kf19}loves {\kf18}her
+Dialogue: 0,0:03:20.05,0:03:21.78,Karaoke,,0,0,0,,{\an5\pos(640,340)}{\kf19}Then {\kf49}tomorrow {\k9}\h{\kf14}he {\kf12}says {\kf17}it {\kf20}don’t {\kf33}matter
+Dialogue: 0,0:03:21.99,0:03:23.66,Karaoke,,0,0,0,,{\an5\pos(640,340)}{\kf18}AIDS {\kf35}CP {\k8}\h{\kf19}there {\kf15}can {\kf19}be {\kf17}no {\kf36}other
+Dialogue: 0,0:03:23.73,0:03:26.49,Karaoke,,0,0,0,,{\an5\pos(640,340)}{\kf26}(Ayy, {\kf69}Aiden, {\kf41}shut {\kf29}the {\k11}\h{\kf51}fuck {\kf49}up)

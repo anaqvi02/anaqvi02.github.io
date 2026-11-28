@@ -7,8 +7,9 @@
   <meta name="robots" content="noindex">
   <title>Aiden STFU · Parody karaoke</title>
   <style>:where(svg[aria-hidden]){width:20px;height:20px;vertical-align:middle} [hidden]{display:none!important} :where(audio){display:block;max-width:100%}</style>
-  <link id="player-theme" rel="stylesheet" href="./player-aiden.css">
-  <script src="./player-aiden.js" type="module"></script>
+  <link rel="preload" href="./fonts/manrope.woff2" as="font" type="font/woff2" crossorigin>
+  <link id="player-theme" rel="stylesheet" href="./player-smooth.css">
+  <script src="./player-smooth.js" type="module"></script>
 </head>
 <body>
   <div class="shell">
@@ -16,7 +17,7 @@
       <div class="brand"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none"><path d="M4 10v4m4-7v10m4-13v16m4-13v10m4-7v4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg><span>Sing Along</span></div>
       <details class="downloads" id="downloads">
         <summary aria-label="Downloads" title="Downloads"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-4-4 4 4 4-4M5 16v4h14v-4"/></svg><span>Downloads</span></summary>
-        <nav aria-label="Downloads"><a href="./janice-parody-karaoke.mp4?v=aiden" download="aiden-stfu-karaoke.mp4">Karaoke video <small>MP4</small></a><a href="./janice-parody-karaoke.ass?v=aiden" download="aiden-stfu-karaoke.ass">Editable subtitles <small>ASS</small></a><a href="./janice-parody-word-timings.csv" download="aiden-stfu-word-timings.csv">Word timings <small>CSV</small></a></nav>
+        <nav aria-label="Downloads"><a href="./aiden-pronunciation-karaoke.mp4" download="aiden-stfu-karaoke.mp4">Karaoke video <small>MP4</small></a><a href="./aiden-pronunciation-karaoke.ass" download="aiden-stfu-karaoke.ass">Editable subtitles <small>ASS</small></a><a href="./aiden-pronunciation-timings.csv" download>Word timings <small>CSV</small></a><a href="./aiden-pronunciation.csv" download>Aiden pronunciation <small>CSV</small></a><a href="./janice-pronunciation.csv" download>Janice pronunciation <small>CSV</small></a></nav>
       </details>
     </header>
     <main class="layout">
@@ -38,7 +39,7 @@
       <section class="lyrics" aria-labelledby="lyrics-title">
         <div class="lyrics-bar"><h2 id="lyrics-title">Lyrics <span aria-hidden="true">/</span> <span id="section">Intro</span></h2><div id="entry" class="entry" aria-hidden="true"><span></span><span></span><span></span></div><button id="follow" type="button" hidden><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m5 11 14-6-6 14-2-6z"/></svg>Follow lyrics</button></div>
         <div class="scroller" id="scroller"><ol id="lines" aria-label="Lyrics; select a line to seek"></ol><p class="outro" id="outro" hidden>Instrumental outro</p></div>
-        <p class="hint">Select a line to jump to it.</p>
+        <div class="guide-bar"><button id="show-guide" type="button" aria-pressed="false" aria-controls="guide" hidden>How to say it</button><span id="guide" hidden></span></div>
       </section>
     </main>
     <noscript><p class="notice">Enable JavaScript for synced lyrics. The backing track and downloads still work.</p></noscript>
