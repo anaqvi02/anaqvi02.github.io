@@ -5,9 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#200d1b">
   <meta name="robots" content="noindex">
-  <title>Janice STFU · Parody karaoke</title>
-  <link rel="stylesheet" href="./player.css">
-  <script src="./player.js" type="module"></script>
+  <title>Aiden STFU · Parody karaoke</title>
+  <style>:where(svg[aria-hidden]){width:20px;height:20px;vertical-align:middle} [hidden]{display:none!important} :where(audio){display:block;max-width:100%}</style>
+  <link id="player-theme" rel="stylesheet" href="./player-aiden.css">
+  <script src="./player-aiden.js" type="module"></script>
 </head>
 <body>
   <div class="shell">
@@ -15,13 +16,13 @@
       <div class="brand"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none"><path d="M4 10v4m4-7v10m4-13v16m4-13v10m4-7v4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg><span>Sing Along</span></div>
       <details class="downloads" id="downloads">
         <summary aria-label="Downloads" title="Downloads"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-4-4 4 4 4-4M5 16v4h14v-4"/></svg><span>Downloads</span></summary>
-        <nav aria-label="Downloads"><a href="./janice-parody-karaoke.mp4" download>Karaoke video <small>MP4</small></a><a href="./janice-parody-karaoke.ass" download>Editable subtitles <small>ASS</small></a><a href="./janice-parody-word-timings.csv" download>Word timings <small>CSV</small></a></nav>
+        <nav aria-label="Downloads"><a href="./janice-parody-karaoke.mp4?v=aiden" download="aiden-stfu-karaoke.mp4">Karaoke video <small>MP4</small></a><a href="./janice-parody-karaoke.ass?v=aiden" download="aiden-stfu-karaoke.ass">Editable subtitles <small>ASS</small></a><a href="./janice-parody-word-timings.csv" download="aiden-stfu-word-timings.csv">Word timings <small>CSV</small></a></nav>
       </details>
     </header>
     <main class="layout">
       <section class="player" aria-labelledby="song-title">
-        <div class="art" aria-hidden="true"><span class="art-orbit"></span><span class="art-title">JANICE<br>STFU<span>.</span></span></div>
-        <div class="meta"><h1 id="song-title">Janice STFU</h1><p>Parody karaoke <span>·</span> Instrumental</p></div>
+        <div class="art" aria-hidden="true"><span class="art-orbit"></span><span class="art-title">AIDEN<br>STFU<span>.</span></span></div>
+        <div class="meta"><h1 id="song-title">Aiden STFU</h1><p>Parody karaoke <span>·</span> Instrumental</p></div>
         <audio id="track" controls preload="metadata" src="./backing.m4a" aria-label="Instrumental backing track"></audio>
         <div class="transport" id="transport" hidden>
           <input id="seek" type="range" min="0" max="236.344" step="0.01" value="0" aria-label="Playback position">
