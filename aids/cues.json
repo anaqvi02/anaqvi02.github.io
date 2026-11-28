@@ -1,0 +1,5927 @@
+[
+ {
+  "line": 1,
+  "section": "Intro",
+  "source_cues": "1",
+  "start_ms": 425,
+  "end_ms": 3534,
+  "voice_end_ms": 3534,
+  "words": [
+   {
+    "text": "Alexandria,",
+    "start_ms": 425,
+    "end_ms": 1460,
+    "group": 1,
+    "syllables": 5,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "it's",
+    "start_ms": 1460,
+    "end_ms": 1661,
+    "group": 2,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "been",
+    "start_ms": 1661,
+    "end_ms": 1862,
+    "group": 2,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "so",
+    "start_ms": 1862,
+    "end_ms": 2149,
+    "group": 2,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "long",
+    "start_ms": 2149,
+    "end_ms": 2381,
+    "group": 2,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "since",
+    "start_ms": 2381,
+    "end_ms": 2611,
+    "group": 2,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "you",
+    "start_ms": 2611,
+    "end_ms": 2745,
+    "group": 2,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "texted",
+    "start_ms": 2745,
+    "end_ms": 3315,
+    "group": 2,
+    "syllables": 2,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "me.",
+    "start_ms": 3315,
+    "end_ms": 3534,
+    "group": 2,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   }
+  ],
+  "text": "Alexandria, it's been so long since you texted me.",
+  "sync_type": "performance_score"
+ },
+ {
+  "line": 2,
+  "section": "Intro",
+  "source_cues": "2-3",
+  "start_ms": 3534,
+  "end_ms": 7369,
+  "voice_end_ms": 7369,
+  "words": [
+   {
+    "text": "I",
+    "start_ms": 3534,
+    "end_ms": 3706,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "finally",
+    "start_ms": 3706,
+    "end_ms": 4221,
+    "group": 1,
+    "syllables": 3,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "finished",
+    "start_ms": 4221,
+    "end_ms": 4662,
+    "group": 1,
+    "syllables": 2,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "105,",
+    "start_ms": 4662,
+    "end_ms": 5210,
+    "group": 1,
+    "syllables": 3,
+    "stretch": false,
+    "pronunciation": "one-oh-five"
+   },
+   {
+    "text": "maybe",
+    "start_ms": 5295,
+    "end_ms": 5609,
+    "group": 2,
+    "syllables": 2,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "with",
+    "start_ms": 5609,
+    "end_ms": 5935,
+    "group": 2,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "a",
+    "start_ms": 5935,
+    "end_ms": 6181,
+    "group": 2,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "bit",
+    "start_ms": 6181,
+    "end_ms": 6397,
+    "group": 2,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "of",
+    "start_ms": 6397,
+    "end_ms": 6577,
+    "group": 2,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "GPT,",
+    "start_ms": 6577,
+    "end_ms": 7369,
+    "group": 2,
+    "syllables": 3,
+    "stretch": false,
+    "pronunciation": "G-P-T"
+   }
+  ],
+  "text": "I finally finished 105, maybe with a bit of GPT,",
+  "sync_type": "performance_score"
+ },
+ {
+  "line": 3,
+  "section": "Intro",
+  "source_cues": "4-5",
+  "start_ms": 7369,
+  "end_ms": 11164,
+  "voice_end_ms": 11164,
+  "words": [
+   {
+    "text": "You",
+    "start_ms": 7369,
+    "end_ms": 7579,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "say",
+    "start_ms": 7579,
+    "end_ms": 7840,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "what",
+    "start_ms": 7840,
+    "end_ms": 8070,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "Apple",
+    "start_ms": 8070,
+    "end_ms": 8538,
+    "group": 1,
+    "syllables": 2,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "means",
+    "start_ms": 8538,
+    "end_ms": 8864,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "to",
+    "start_ms": 8864,
+    "end_ms": 9031,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "me,",
+    "start_ms": 9031,
+    "end_ms": 9297,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "will",
+    "start_ms": 9297,
+    "end_ms": 9540,
+    "group": 2,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "one",
+    "start_ms": 9540,
+    "end_ms": 9776,
+    "group": 2,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "day",
+    "start_ms": 9776,
+    "end_ms": 10009,
+    "group": 2,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "be",
+    "start_ms": 10009,
+    "end_ms": 10204,
+    "group": 2,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "the",
+    "start_ms": 10204,
+    "end_ms": 10381,
+    "group": 2,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "death",
+    "start_ms": 10381,
+    "end_ms": 10756,
+    "group": 2,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "of",
+    "start_ms": 10756,
+    "end_ms": 10942,
+    "group": 2,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "me,",
+    "start_ms": 10942,
+    "end_ms": 11164,
+    "group": 2,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   }
+  ],
+  "text": "You say what Apple means to me, will one day be the death of me,",
+  "sync_type": "performance_score"
+ },
+ {
+  "line": 4,
+  "section": "Intro",
+  "source_cues": "6-7",
+  "start_ms": 11164,
+  "end_ms": 15188,
+  "voice_end_ms": 15188,
+  "words": [
+   {
+    "text": "Find",
+    "start_ms": 11164,
+    "end_ms": 11397,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "My",
+    "start_ms": 11397,
+    "end_ms": 11706,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "did",
+    "start_ms": 11706,
+    "end_ms": 11869,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "expose",
+    "start_ms": 11869,
+    "end_ms": 12195,
+    "group": 1,
+    "syllables": 2,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "me",
+    "start_ms": 12195,
+    "end_ms": 12345,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "once,",
+    "start_ms": 12345,
+    "end_ms": 12654,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "but",
+    "start_ms": 12718,
+    "end_ms": 13042,
+    "group": 2,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "STC",
+    "start_ms": 13042,
+    "end_ms": 13866,
+    "group": 2,
+    "syllables": 3,
+    "stretch": false,
+    "pronunciation": "S-T-C"
+   },
+   {
+    "text": "protected",
+    "start_ms": 13866,
+    "end_ms": 14895,
+    "group": 2,
+    "syllables": 3,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "me",
+    "start_ms": 14895,
+    "end_ms": 15188,
+    "group": 2,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   }
+  ],
+  "text": "Find My did expose me once, but STC protected me",
+  "sync_type": "performance_score"
+ },
+ {
+  "line": 5,
+  "section": "Chorus 1",
+  "source_cues": "8",
+  "start_ms": 15188,
+  "end_ms": 17382,
+  "voice_end_ms": 17382,
+  "words": [
+   {
+    "text": "DeepSeek,",
+    "start_ms": 15188,
+    "end_ms": 15711,
+    "group": 1,
+    "syllables": 2,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "save",
+    "start_ms": 15711,
+    "end_ms": 16161,
+    "group": 2,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "meeeee",
+    "start_ms": 16161,
+    "end_ms": 17382,
+    "group": 2,
+    "syllables": 1,
+    "stretch": true,
+    "pronunciation": ""
+   }
+  ],
+  "text": "DeepSeek, save meeeee",
+  "sync_type": "performance_score"
+ },
+ {
+  "line": 6,
+  "section": "Chorus 1",
+  "source_cues": "9",
+  "start_ms": 17569,
+  "end_ms": 21059,
+  "voice_end_ms": 21059,
+  "words": [
+   {
+    "text": "Call",
+    "start_ms": 17569,
+    "end_ms": 17875,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "my",
+    "start_ms": 17875,
+    "end_ms": 18179,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "phone",
+    "start_ms": 18179,
+    "end_ms": 18457,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "and",
+    "start_ms": 18457,
+    "end_ms": 18840,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "say",
+    "start_ms": 18840,
+    "end_ms": 19071,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "you",
+    "start_ms": 19071,
+    "end_ms": 19431,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "need",
+    "start_ms": 19431,
+    "end_ms": 19731,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "me,",
+    "start_ms": 19731,
+    "end_ms": 20031,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "babyyy",
+    "start_ms": 20031,
+    "end_ms": 21059,
+    "group": 2,
+    "syllables": 2,
+    "stretch": true,
+    "pronunciation": ""
+   }
+  ],
+  "text": "Call my phone and say you need me, babyyy",
+  "sync_type": "performance_score"
+ },
+ {
+  "line": 7,
+  "section": "Chorus 1",
+  "source_cues": "10",
+  "start_ms": 21347,
+  "end_ms": 24782,
+  "voice_end_ms": 24782,
+  "words": [
+   {
+    "text": "GitHub",
+    "start_ms": 21347,
+    "end_ms": 21923,
+    "group": 1,
+    "syllables": 2,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "so",
+    "start_ms": 21923,
+    "end_ms": 22211,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "green,",
+    "start_ms": 22211,
+    "end_ms": 22490,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "gotta",
+    "start_ms": 22540,
+    "end_ms": 23143,
+    "group": 2,
+    "syllables": 2,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "teach",
+    "start_ms": 23143,
+    "end_ms": 23440,
+    "group": 2,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "me,",
+    "start_ms": 23440,
+    "end_ms": 23782,
+    "group": 2,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "babyyy",
+    "start_ms": 23782,
+    "end_ms": 24782,
+    "group": 2,
+    "syllables": 2,
+    "stretch": true,
+    "pronunciation": ""
+   }
+  ],
+  "text": "GitHub so green, gotta teach me, babyyy",
+  "sync_type": "performance_score"
+ },
+ {
+  "line": 8,
+  "section": "Chorus 1",
+  "source_cues": "11",
+  "start_ms": 25202,
+  "end_ms": 28744,
+  "voice_end_ms": 28744,
+  "words": [
+   {
+    "text": "Metastable,",
+    "start_ms": 25202,
+    "end_ms": 26635,
+    "group": 1,
+    "syllables": 4,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "call",
+    "start_ms": 26705,
+    "end_ms": 26982,
+    "group": 2,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "that",
+    "start_ms": 26982,
+    "end_ms": 27259,
+    "group": 2,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "CDC,",
+    "start_ms": 27259,
+    "end_ms": 28009,
+    "group": 2,
+    "syllables": 3,
+    "stretch": false,
+    "pronunciation": "C-D-C"
+   },
+   {
+    "text": "babyyy",
+    "start_ms": 28009,
+    "end_ms": 28744,
+    "group": 2,
+    "syllables": 2,
+    "stretch": true,
+    "pronunciation": ""
+   }
+  ],
+  "text": "Metastable, call that CDC, babyyy",
+  "sync_type": "performance_score"
+ },
+ {
+  "line": 9,
+  "section": "Chorus 1",
+  "source_cues": "12-13",
+  "start_ms": 29020,
+  "end_ms": 32453,
+  "voice_end_ms": 32453,
+  "words": [
+   {
+    "text": "Pull",
+    "start_ms": 29020,
+    "end_ms": 29255,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "up",
+    "start_ms": 29255,
+    "end_ms": 29458,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "Odyssey,",
+    "start_ms": 29458,
+    "end_ms": 30431,
+    "group": 1,
+    "syllables": 3,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "beep-beep,",
+    "start_ms": 30431,
+    "end_ms": 31372,
+    "group": 2,
+    "syllables": 2,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "babyyy",
+    "start_ms": 31372,
+    "end_ms": 32453,
+    "group": 3,
+    "syllables": 2,
+    "stretch": true,
+    "pronunciation": ""
+   }
+  ],
+  "text": "Pull up Odyssey, beep-beep, babyyy",
+  "sync_type": "performance_score"
+ },
+ {
+  "line": 10,
+  "section": "Chorus 1",
+  "source_cues": "14",
+  "start_ms": 32823,
+  "end_ms": 36322,
+  "voice_end_ms": 36322,
+  "words": [
+   {
+    "text": "8:30,",
+    "start_ms": 32823,
+    "end_ms": 33810,
+    "group": 1,
+    "syllables": 3,
+    "stretch": false,
+    "pronunciation": "eight-thirty"
+   },
+   {
+    "text": "never",
+    "start_ms": 33900,
+    "end_ms": 34567,
+    "group": 2,
+    "syllables": 2,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "sleepy,",
+    "start_ms": 34567,
+    "end_ms": 35280,
+    "group": 2,
+    "syllables": 2,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "babyyy",
+    "start_ms": 35280,
+    "end_ms": 36322,
+    "group": 3,
+    "syllables": 2,
+    "stretch": true,
+    "pronunciation": ""
+   }
+  ],
+  "text": "8:30, never sleepy, babyyy",
+  "sync_type": "performance_score"
+ },
+ {
+  "line": 11,
+  "section": "Chorus 1",
+  "source_cues": "15",
+  "start_ms": 36605,
+  "end_ms": 40214,
+  "voice_end_ms": 40214,
+  "words": [
+   {
+    "text": "8G",
+    "start_ms": 36605,
+    "end_ms": 37119,
+    "group": 1,
+    "syllables": 2,
+    "stretch": false,
+    "pronunciation": "eight-G"
+   },
+   {
+    "text": "RAM,",
+    "start_ms": 37119,
+    "end_ms": 37430,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "I’m",
+    "start_ms": 37510,
+    "end_ms": 37679,
+    "group": 2,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "outta",
+    "start_ms": 37679,
+    "end_ms": 38168,
+    "group": 2,
+    "syllables": 2,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "memoryyy,",
+    "start_ms": 38168,
+    "end_ms": 39032,
+    "group": 2,
+    "syllables": 3,
+    "stretch": true,
+    "pronunciation": ""
+   },
+   {
+    "text": "babyyy",
+    "start_ms": 39032,
+    "end_ms": 40214,
+    "group": 3,
+    "syllables": 2,
+    "stretch": true,
+    "pronunciation": ""
+   }
+  ],
+  "text": "8G RAM, I’m outta memoryyy, babyyy",
+  "sync_type": "performance_score"
+ },
+ {
+  "line": 12,
+  "section": "Chorus 1",
+  "source_cues": "16",
+  "start_ms": 40387,
+  "end_ms": 43937,
+  "voice_end_ms": 43937,
+  "words": [
+   {
+    "text": "You’ve",
+    "start_ms": 40387,
+    "end_ms": 40708,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "been",
+    "start_ms": 40708,
+    "end_ms": 41109,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "living",
+    "start_ms": 41109,
+    "end_ms": 41633,
+    "group": 1,
+    "syllables": 2,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "in",
+    "start_ms": 41633,
+    "end_ms": 41914,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "my",
+    "start_ms": 41914,
+    "end_ms": 42195,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "memory",
+    "start_ms": 42195,
+    "end_ms": 43075,
+    "group": 1,
+    "syllables": 3,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "latelyyyy",
+    "start_ms": 43075,
+    "end_ms": 43937,
+    "group": 1,
+    "syllables": 2,
+    "stretch": true,
+    "pronunciation": ""
+   }
+  ],
+  "text": "You’ve been living in my memory latelyyyy",
+  "sync_type": "performance_score"
+ },
+ {
+  "line": 13,
+  "section": "Chorus 1",
+  "source_cues": "17",
+  "start_ms": 44240,
+  "end_ms": 45623,
+  "voice_end_ms": 45623,
+  "words": [
+   {
+    "text": "(Ayy,",
+    "start_ms": 44240,
+    "end_ms": 44770,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "ayy)",
+    "start_ms": 45110,
+    "end_ms": 45623,
+    "group": 2,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   }
+  ],
+  "text": "(Ayy, ayy)",
+  "sync_type": "performance_score"
+ },
+ {
+  "line": 14,
+  "section": "Verse 1",
+  "source_cues": "18-19",
+  "start_ms": 46002,
+  "end_ms": 49502,
+  "voice_end_ms": 49502,
+  "words": [
+   {
+    "text": "Ayy,",
+    "start_ms": 46002,
+    "end_ms": 46669,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "e",
+    "start_ms": 47099,
+    "end_ms": 47400,
+    "group": 2,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "to",
+    "start_ms": 47400,
+    "end_ms": 47649,
+    "group": 2,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "x,",
+    "start_ms": 47649,
+    "end_ms": 48011,
+    "group": 2,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "I’ll",
+    "start_ms": 48011,
+    "end_ms": 48320,
+    "group": 3,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "never",
+    "start_ms": 48320,
+    "end_ms": 48539,
+    "group": 3,
+    "syllables": 2,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "switch",
+    "start_ms": 48539,
+    "end_ms": 48878,
+    "group": 3,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "it",
+    "start_ms": 48878,
+    "end_ms": 49040,
+    "group": 3,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "up,",
+    "start_ms": 49040,
+    "end_ms": 49291,
+    "group": 3,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "yeah",
+    "start_ms": 49322,
+    "end_ms": 49502,
+    "group": 4,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   }
+  ],
+  "text": "Ayy, e to x, I’ll never switch it up, yeah",
+  "sync_type": "performance_score"
+ },
+ {
+  "line": 15,
+  "section": "Verse 1",
+  "source_cues": "20-21",
+  "start_ms": 50101,
+  "end_ms": 53862,
+  "voice_end_ms": 53862,
+  "words": [
+   {
+    "text": "If",
+    "start_ms": 50101,
+    "end_ms": 50346,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "EC",
+    "start_ms": 50346,
+    "end_ms": 50771,
+    "group": 1,
+    "syllables": 2,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "calls",
+    "start_ms": 50771,
+    "end_ms": 51151,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "me",
+    "start_ms": 51151,
+    "end_ms": 51282,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "right",
+    "start_ms": 51282,
+    "end_ms": 51605,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "now,",
+    "start_ms": 51605,
+    "end_ms": 51826,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "I'm",
+    "start_ms": 52163,
+    "end_ms": 52399,
+    "group": 2,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "picking",
+    "start_ms": 52399,
+    "end_ms": 52666,
+    "group": 2,
+    "syllables": 2,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "up,",
+    "start_ms": 52666,
+    "end_ms": 52976,
+    "group": 2,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "yeah",
+    "start_ms": 53252,
+    "end_ms": 53862,
+    "group": 3,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   }
+  ],
+  "text": "If EC calls me right now, I'm picking up, yeah",
+  "sync_type": "performance_score"
+ },
+ {
+  "line": 16,
+  "section": "Verse 1",
+  "source_cues": "22-23",
+  "start_ms": 54054,
+  "end_ms": 56982,
+  "voice_end_ms": 56982,
+  "words": [
+   {
+    "text": "Every",
+    "start_ms": 54054,
+    "end_ms": 54753,
+    "group": 1,
+    "syllables": 3,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "Thursday",
+    "start_ms": 54753,
+    "end_ms": 55279,
+    "group": 1,
+    "syllables": 2,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "night,",
+    "start_ms": 55279,
+    "end_ms": 55654,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "can-you",
+    "start_ms": 55740,
+    "end_ms": 56142,
+    "group": 2,
+    "syllables": 2,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "take",
+    "start_ms": 56142,
+    "end_ms": 56341,
+    "group": 2,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "it",
+    "start_ms": 56341,
+    "end_ms": 56434,
+    "group": 2,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "off?",
+    "start_ms": 56434,
+    "end_ms": 56640,
+    "group": 2,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "Yeah",
+    "start_ms": 56722,
+    "end_ms": 56982,
+    "group": 3,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   }
+  ],
+  "text": "Every Thursday night, can-you take it off? Yeah",
+  "sync_type": "performance_score"
+ },
+ {
+  "line": 17,
+  "section": "Verse 1",
+  "source_cues": "24",
+  "start_ms": 57439,
+  "end_ms": 60617,
+  "voice_end_ms": 60617,
+  "words": [
+   {
+    "text": "Peter",
+    "start_ms": 57439,
+    "end_ms": 57608,
+    "group": 1,
+    "syllables": 2,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "knows",
+    "start_ms": 57608,
+    "end_ms": 57944,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "we",
+    "start_ms": 57944,
+    "end_ms": 58080,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "stained",
+    "start_ms": 58080,
+    "end_ms": 58133,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "his",
+    "start_ms": 58133,
+    "end_ms": 58545,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "sheets",
+    "start_ms": 58545,
+    "end_ms": 58828,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "already,",
+    "start_ms": 58828,
+    "end_ms": 59313,
+    "group": 1,
+    "syllables": 3,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "my",
+    "start_ms": 59313,
+    "end_ms": 59475,
+    "group": 2,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "girl,",
+    "start_ms": 59475,
+    "end_ms": 59789,
+    "group": 2,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "the",
+    "start_ms": 59789,
+    "end_ms": 59969,
+    "group": 3,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "jig",
+    "start_ms": 59969,
+    "end_ms": 60170,
+    "group": 3,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "is",
+    "start_ms": 60170,
+    "end_ms": 60308,
+    "group": 3,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "up",
+    "start_ms": 60308,
+    "end_ms": 60617,
+    "group": 3,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   }
+  ],
+  "text": "Peter knows we stained his sheets already, my girl, the jig is up",
+  "sync_type": "performance_score"
+ },
+ {
+  "line": 18,
+  "section": "Verse 1",
+  "source_cues": "25",
+  "start_ms": 60946,
+  "end_ms": 62644,
+  "voice_end_ms": 62644,
+  "words": [
+   {
+    "text": "They",
+    "start_ms": 60946,
+    "end_ms": 61140,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "say",
+    "start_ms": 61140,
+    "end_ms": 61313,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "the",
+    "start_ms": 61313,
+    "end_ms": 61543,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "PR’ll",
+    "start_ms": 61543,
+    "end_ms": 61927,
+    "group": 1,
+    "syllables": 2,
+    "stretch": false,
+    "pronunciation": "P-R’ll"
+   },
+   {
+    "text": "set",
+    "start_ms": 61927,
+    "end_ms": 62164,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "you",
+    "start_ms": 62164,
+    "end_ms": 62407,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "free,",
+    "start_ms": 62407,
+    "end_ms": 62644,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   }
+  ],
+  "text": "They say the PR’ll set you free,",
+  "sync_type": "performance_score"
+ },
+ {
+  "line": 19,
+  "section": "Verse 1",
+  "source_cues": "26",
+  "start_ms": 62644,
+  "end_ms": 64582,
+  "voice_end_ms": 64582,
+  "words": [
+   {
+    "text": "But",
+    "start_ms": 62644,
+    "end_ms": 62851,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "I",
+    "start_ms": 62851,
+    "end_ms": 63024,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "won’t",
+    "start_ms": 63024,
+    "end_ms": 63305,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "be",
+    "start_ms": 63305,
+    "end_ms": 63406,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "till",
+    "start_ms": 63406,
+    "end_ms": 63681,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "I",
+    "start_ms": 63681,
+    "end_ms": 63807,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "see",
+    "start_ms": 63807,
+    "end_ms": 64007,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "you",
+    "start_ms": 64007,
+    "end_ms": 64161,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "SD,",
+    "start_ms": 64161,
+    "end_ms": 64582,
+    "group": 1,
+    "syllables": 2,
+    "stretch": false,
+    "pronunciation": ""
+   }
+  ],
+  "text": "But I won’t be till I see you SD,",
+  "sync_type": "performance_score"
+ },
+ {
+  "line": 20,
+  "section": "Verse 1",
+  "source_cues": "27",
+  "start_ms": 64702,
+  "end_ms": 66662,
+  "voice_end_ms": 66662,
+  "words": [
+   {
+    "text": "They",
+    "start_ms": 64702,
+    "end_ms": 64876,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "say",
+    "start_ms": 64876,
+    "end_ms": 65031,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "that",
+    "start_ms": 65031,
+    "end_ms": 65204,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "everyday",
+    "start_ms": 65204,
+    "end_ms": 65657,
+    "group": 1,
+    "syllables": 3,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "SYDE",
+    "start_ms": 65657,
+    "end_ms": 65844,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": "side"
+   },
+   {
+    "text": "talkin",
+    "start_ms": 65844,
+    "end_ms": 66096,
+    "group": 1,
+    "syllables": 2,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "shit",
+    "start_ms": 66096,
+    "end_ms": 66342,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "on",
+    "start_ms": 66342,
+    "end_ms": 66496,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "me,",
+    "start_ms": 66496,
+    "end_ms": 66662,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   }
+  ],
+  "text": "They say that everyday SYDE talkin shit on me,",
+  "sync_type": "performance_score"
+ },
+ {
+  "line": 21,
+  "section": "Verse 1",
+  "source_cues": "28",
+  "start_ms": 66662,
+  "end_ms": 68332,
+  "voice_end_ms": 68332,
+  "words": [
+   {
+    "text": "nah",
+    "start_ms": 66662,
+    "end_ms": 66856,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "they",
+    "start_ms": 66856,
+    "end_ms": 66942,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "got",
+    "start_ms": 66942,
+    "end_ms": 67120,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "nothin",
+    "start_ms": 67120,
+    "end_ms": 67515,
+    "group": 1,
+    "syllables": 2,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "on",
+    "start_ms": 67515,
+    "end_ms": 67707,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "us",
+    "start_ms": 67707,
+    "end_ms": 67794,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "ECE,",
+    "start_ms": 67794,
+    "end_ms": 68332,
+    "group": 1,
+    "syllables": 3,
+    "stretch": false,
+    "pronunciation": "E-C-E"
+   }
+  ],
+  "text": "nah they got nothin on us ECE,",
+  "sync_type": "performance_score"
+ },
+ {
+  "line": 22,
+  "section": "Verse 1",
+  "source_cues": "29",
+  "start_ms": 68516,
+  "end_ms": 70257,
+  "voice_end_ms": 70257,
+  "words": [
+   {
+    "text": "Take",
+    "start_ms": 68516,
+    "end_ms": 68757,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "girl",
+    "start_ms": 68757,
+    "end_ms": 68864,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "Alex",
+    "start_ms": 68864,
+    "end_ms": 69232,
+    "group": 1,
+    "syllables": 2,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "any",
+    "start_ms": 69232,
+    "end_ms": 69510,
+    "group": 1,
+    "syllables": 2,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "day-o-the-week",
+    "start_ms": 69510,
+    "end_ms": 70257,
+    "group": 1,
+    "syllables": 4,
+    "stretch": false,
+    "pronunciation": ""
+   }
+  ],
+  "text": "Take girl Alex any day-o-the-week",
+  "sync_type": "performance_score"
+ },
+ {
+  "line": 23,
+  "section": "Verse 1",
+  "source_cues": "30",
+  "start_ms": 70390,
+  "end_ms": 72187,
+  "voice_end_ms": 72187,
+  "words": [
+   {
+    "text": "AIDS",
+    "start_ms": 70390,
+    "end_ms": 70582,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": "aids (one syllable)"
+   },
+   {
+    "text": "in",
+    "start_ms": 70582,
+    "end_ms": 70759,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "STC",
+    "start_ms": 70759,
+    "end_ms": 71260,
+    "group": 1,
+    "syllables": 3,
+    "stretch": false,
+    "pronunciation": "S-T-C"
+   },
+   {
+    "text": "while",
+    "start_ms": 71260,
+    "end_ms": 71467,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "im",
+    "start_ms": 71467,
+    "end_ms": 71632,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "doing",
+    "start_ms": 71632,
+    "end_ms": 71950,
+    "group": 1,
+    "syllables": 2,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "me",
+    "start_ms": 71950,
+    "end_ms": 72187,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   }
+  ],
+  "text": "AIDS in STC while im doing me",
+  "sync_type": "performance_score"
+ },
+ {
+  "line": 24,
+  "section": "Verse 1",
+  "source_cues": "31",
+  "start_ms": 72371,
+  "end_ms": 74061,
+  "voice_end_ms": 74061,
+  "words": [
+   {
+    "text": "AIDS",
+    "start_ms": 72371,
+    "end_ms": 72539,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": "aids (one syllable)"
+   },
+   {
+    "text": "in",
+    "start_ms": 72539,
+    "end_ms": 72687,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "SJU",
+    "start_ms": 72687,
+    "end_ms": 73186,
+    "group": 1,
+    "syllables": 3,
+    "stretch": false,
+    "pronunciation": "S-J-U"
+   },
+   {
+    "text": "while",
+    "start_ms": 73186,
+    "end_ms": 73375,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "im",
+    "start_ms": 73375,
+    "end_ms": 73539,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "doing",
+    "start_ms": 73539,
+    "end_ms": 73849,
+    "group": 1,
+    "syllables": 2,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "me",
+    "start_ms": 73849,
+    "end_ms": 74061,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   }
+  ],
+  "text": "AIDS in SJU while im doing me",
+  "sync_type": "performance_score"
+ },
+ {
+  "line": 25,
+  "section": "Verse 1",
+  "source_cues": "32",
+  "start_ms": 74263,
+  "end_ms": 76972,
+  "voice_end_ms": 76972,
+  "words": [
+   {
+    "text": "(Ayy,",
+    "start_ms": 74263,
+    "end_ms": 74510,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "Aiden,",
+    "start_ms": 74510,
+    "end_ms": 75135,
+    "group": 2,
+    "syllables": 2,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "shut",
+    "start_ms": 75135,
+    "end_ms": 75623,
+    "group": 3,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "the",
+    "start_ms": 75623,
+    "end_ms": 76028,
+    "group": 3,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "fuck",
+    "start_ms": 76028,
+    "end_ms": 76538,
+    "group": 3,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "up!)",
+    "start_ms": 76538,
+    "end_ms": 76972,
+    "group": 3,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   }
+  ],
+  "text": "(Ayy, Aiden, shut the fuck up!)",
+  "sync_type": "performance_score"
+ },
+ {
+  "line": 26,
+  "section": "Chorus 2",
+  "source_cues": "33",
+  "start_ms": 76189,
+  "end_ms": 78338,
+  "voice_end_ms": 78338,
+  "words": [
+   {
+    "text": "Believeeee",
+    "start_ms": 76189,
+    "end_ms": 76616,
+    "group": 1,
+    "syllables": 2,
+    "stretch": true,
+    "pronunciation": ""
+   },
+   {
+    "text": "me,",
+    "start_ms": 76616,
+    "end_ms": 77015,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "babyyy",
+    "start_ms": 77015,
+    "end_ms": 78338,
+    "group": 2,
+    "syllables": 2,
+    "stretch": true,
+    "pronunciation": ""
+   }
+  ],
+  "text": "Believeeee me, babyyy",
+  "sync_type": "performance_score"
+ },
+ {
+  "line": 27,
+  "section": "Chorus 2",
+  "source_cues": "34",
+  "start_ms": 78517,
+  "end_ms": 81978,
+  "voice_end_ms": 81978,
+  "words": [
+   {
+    "text": "Firmware",
+    "start_ms": 78517,
+    "end_ms": 79162,
+    "group": 1,
+    "syllables": 2,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "so",
+    "start_ms": 79162,
+    "end_ms": 79455,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "good,",
+    "start_ms": 79455,
+    "end_ms": 79755,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "call",
+    "start_ms": 79835,
+    "end_ms": 80172,
+    "group": 2,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "me",
+    "start_ms": 80172,
+    "end_ms": 80450,
+    "group": 2,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "FE,",
+    "start_ms": 80450,
+    "end_ms": 81084,
+    "group": 2,
+    "syllables": 2,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "babyyyy",
+    "start_ms": 81084,
+    "end_ms": 81978,
+    "group": 2,
+    "syllables": 2,
+    "stretch": true,
+    "pronunciation": ""
+   }
+  ],
+  "text": "Firmware so good, call me FE, babyyyy",
+  "sync_type": "performance_score"
+ },
+ {
+  "line": 28,
+  "section": "Chorus 2",
+  "source_cues": "35",
+  "start_ms": 82333,
+  "end_ms": 85847,
+  "voice_end_ms": 85847,
+  "words": [
+   {
+    "text": "From",
+    "start_ms": 82333,
+    "end_ms": 82688,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "Milton",
+    "start_ms": 82688,
+    "end_ms": 83447,
+    "group": 1,
+    "syllables": 2,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "you’re",
+    "start_ms": 83447,
+    "end_ms": 83789,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "a",
+    "start_ms": 83789,
+    "end_ms": 84118,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "CK,",
+    "start_ms": 84118,
+    "end_ms": 84705,
+    "group": 1,
+    "syllables": 2,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "babyyyyy",
+    "start_ms": 84705,
+    "end_ms": 85847,
+    "group": 2,
+    "syllables": 2,
+    "stretch": true,
+    "pronunciation": ""
+   }
+  ],
+  "text": "From Milton you’re a CK, babyyyyy",
+  "sync_type": "performance_score"
+ },
+ {
+  "line": 29,
+  "section": "Chorus 2",
+  "source_cues": "36",
+  "start_ms": 86069,
+  "end_ms": 89651,
+  "voice_end_ms": 89651,
+  "words": [
+   {
+    "text": "Hard",
+    "start_ms": 86069,
+    "end_ms": 86424,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "as",
+    "start_ms": 86424,
+    "end_ms": 86699,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "105",
+    "start_ms": 86699,
+    "end_ms": 87602,
+    "group": 1,
+    "syllables": 3,
+    "stretch": false,
+    "pronunciation": "one-oh-five"
+   },
+   {
+    "text": "I",
+    "start_ms": 87602,
+    "end_ms": 87903,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "give",
+    "start_ms": 87903,
+    "end_ms": 88173,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "D,",
+    "start_ms": 88173,
+    "end_ms": 88470,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "babyyyy",
+    "start_ms": 88470,
+    "end_ms": 89651,
+    "group": 2,
+    "syllables": 2,
+    "stretch": true,
+    "pronunciation": ""
+   }
+  ],
+  "text": "Hard as 105 I give D, babyyyy",
+  "sync_type": "performance_score"
+ },
+ {
+  "line": 30,
+  "section": "Chorus 2",
+  "source_cues": "37-38",
+  "start_ms": 89946,
+  "end_ms": 93379,
+  "voice_end_ms": 93379,
+  "words": [
+   {
+    "text": "Pull",
+    "start_ms": 89946,
+    "end_ms": 90191,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "up",
+    "start_ms": 90191,
+    "end_ms": 90430,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "Quincy,",
+    "start_ms": 90430,
+    "end_ms": 91357,
+    "group": 1,
+    "syllables": 2,
+    "stretch": false,
+    "pronunciation": "Quincy, not Q-N-C"
+   },
+   {
+    "text": "beep",
+    "start_ms": 91357,
+    "end_ms": 91803,
+    "group": 2,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "beep",
+    "start_ms": 91803,
+    "end_ms": 92249,
+    "group": 2,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "babyyy,",
+    "start_ms": 92249,
+    "end_ms": 93379,
+    "group": 3,
+    "syllables": 2,
+    "stretch": true,
+    "pronunciation": ""
+   }
+  ],
+  "text": "Pull up Quincy, beep beep babyyy,",
+  "sync_type": "performance_score"
+ },
+ {
+  "line": 31,
+  "section": "Chorus 2",
+  "source_cues": "39",
+  "start_ms": 93748,
+  "end_ms": 97247,
+  "voice_end_ms": 97247,
+  "words": [
+   {
+    "text": "Took",
+    "start_ms": 93748,
+    "end_ms": 94090,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "CE",
+    "start_ms": 94090,
+    "end_ms": 94686,
+    "group": 1,
+    "syllables": 2,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "to",
+    "start_ms": 94686,
+    "end_ms": 94906,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "get",
+    "start_ms": 94906,
+    "end_ms": 95162,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "with",
+    "start_ms": 95162,
+    "end_ms": 95509,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "EC,",
+    "start_ms": 95509,
+    "end_ms": 96080,
+    "group": 1,
+    "syllables": 2,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "babyyy",
+    "start_ms": 96080,
+    "end_ms": 97247,
+    "group": 2,
+    "syllables": 2,
+    "stretch": true,
+    "pronunciation": ""
+   }
+  ],
+  "text": "Took CE to get with EC, babyyy",
+  "sync_type": "performance_score"
+ },
+ {
+  "line": 32,
+  "section": "Chorus 2",
+  "source_cues": "40",
+  "start_ms": 97516,
+  "end_ms": 100965,
+  "voice_end_ms": 100965,
+  "words": [
+   {
+    "text": "Code",
+    "start_ms": 97516,
+    "end_ms": 97802,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "won’t",
+    "start_ms": 97802,
+    "end_ms": 98081,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "run,",
+    "start_ms": 98081,
+    "end_ms": 98420,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "but",
+    "start_ms": 98485,
+    "end_ms": 98801,
+    "group": 2,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "run",
+    "start_ms": 98801,
+    "end_ms": 98950,
+    "group": 2,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "to",
+    "start_ms": 98950,
+    "end_ms": 99438,
+    "group": 2,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "DC,",
+    "start_ms": 99438,
+    "end_ms": 99922,
+    "group": 2,
+    "syllables": 2,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "babyyy",
+    "start_ms": 99922,
+    "end_ms": 100965,
+    "group": 2,
+    "syllables": 2,
+    "stretch": true,
+    "pronunciation": ""
+   }
+  ],
+  "text": "Code won’t run, but run to DC, babyyy",
+  "sync_type": "performance_score"
+ },
+ {
+  "line": 33,
+  "section": "Chorus 2",
+  "source_cues": "41",
+  "start_ms": 101349,
+  "end_ms": 104822,
+  "voice_end_ms": 104822,
+  "words": [
+   {
+    "text": "Roommate’s",
+    "start_ms": 101349,
+    "end_ms": 101832,
+    "group": 1,
+    "syllables": 2,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "Nano,",
+    "start_ms": 101832,
+    "end_ms": 102170,
+    "group": 1,
+    "syllables": 2,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "fuck",
+    "start_ms": 102270,
+    "end_ms": 102592,
+    "group": 2,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "that",
+    "start_ms": 102592,
+    "end_ms": 102842,
+    "group": 2,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "dumb",
+    "start_ms": 102842,
+    "end_ms": 103283,
+    "group": 2,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "B",
+    "start_ms": 103283,
+    "end_ms": 103700,
+    "group": 2,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "babyyyy,",
+    "start_ms": 103700,
+    "end_ms": 104822,
+    "group": 2,
+    "syllables": 2,
+    "stretch": true,
+    "pronunciation": ""
+   }
+  ],
+  "text": "Roommate’s Nano, fuck that dumb B babyyyy,",
+  "sync_type": "performance_score"
+ },
+ {
+  "line": 34,
+  "section": "Chorus 2",
+  "source_cues": "42",
+  "start_ms": 105253,
+  "end_ms": 106543,
+  "voice_end_ms": 106543,
+  "words": [
+   {
+    "text": "(Ayy,",
+    "start_ms": 105253,
+    "end_ms": 105810,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "ayy)",
+    "start_ms": 106030,
+    "end_ms": 106543,
+    "group": 2,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   }
+  ],
+  "text": "(Ayy, ayy)",
+  "sync_type": "performance_score"
+ },
+ {
+  "line": 35,
+  "section": "Verse 2",
+  "source_cues": "43",
+  "start_ms": 106587,
+  "end_ms": 108883,
+  "voice_end_ms": 108883,
+  "words": [
+   {
+    "text": "Tired",
+    "start_ms": 106587,
+    "end_ms": 106906,
+    "group": 1,
+    "syllables": 2,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "of",
+    "start_ms": 106906,
+    "end_ms": 107041,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "all",
+    "start_ms": 107041,
+    "end_ms": 107246,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "of",
+    "start_ms": 107246,
+    "end_ms": 107381,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "yall",
+    "start_ms": 107381,
+    "end_ms": 107566,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "stalking",
+    "start_ms": 107566,
+    "end_ms": 107935,
+    "group": 1,
+    "syllables": 2,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "me",
+    "start_ms": 107935,
+    "end_ms": 108115,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "u",
+    "start_ms": 108115,
+    "end_ms": 108364,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": "you"
+   },
+   {
+    "text": "guys",
+    "start_ms": 108364,
+    "end_ms": 108533,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "aint",
+    "start_ms": 108533,
+    "end_ms": 108630,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "real,",
+    "start_ms": 108630,
+    "end_ms": 108883,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   }
+  ],
+  "text": "Tired of all of yall stalking me u guys aint real,",
+  "sync_type": "performance_score"
+ },
+ {
+  "line": 36,
+  "section": "Verse 2",
+  "source_cues": "44",
+  "start_ms": 108952,
+  "end_ms": 110287,
+  "voice_end_ms": 110287,
+  "words": [
+   {
+    "text": "James",
+    "start_ms": 108952,
+    "end_ms": 109256,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": "James"
+   },
+   {
+    "text": "Xu,",
+    "start_ms": 109256,
+    "end_ms": 109402,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": "shoo"
+   },
+   {
+    "text": "know",
+    "start_ms": 109445,
+    "end_ms": 109701,
+    "group": 2,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "that",
+    "start_ms": 109701,
+    "end_ms": 109875,
+    "group": 2,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "his",
+    "start_ms": 109875,
+    "end_ms": 110020,
+    "group": 2,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "real",
+    "start_ms": 110020,
+    "end_ms": 110287,
+    "group": 2,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   }
+  ],
+  "text": "James Xu, know that his real",
+  "sync_type": "performance_score"
+ },
+ {
+  "line": 37,
+  "section": "Verse 2",
+  "source_cues": "45",
+  "start_ms": 110466,
+  "end_ms": 112706,
+  "voice_end_ms": 112706,
+  "words": [
+   {
+    "text": "Everyday",
+    "start_ms": 110466,
+    "end_ms": 110882,
+    "group": 1,
+    "syllables": 3,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "be",
+    "start_ms": 110882,
+    "end_ms": 111047,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "loving",
+    "start_ms": 111047,
+    "end_ms": 111292,
+    "group": 1,
+    "syllables": 2,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "Apple,",
+    "start_ms": 111292,
+    "end_ms": 111565,
+    "group": 1,
+    "syllables": 2,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "and",
+    "start_ms": 111620,
+    "end_ms": 111869,
+    "group": 2,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "larping",
+    "start_ms": 111869,
+    "end_ms": 112253,
+    "group": 2,
+    "syllables": 2,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "that",
+    "start_ms": 112253,
+    "end_ms": 112423,
+    "group": 2,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "Arc,",
+    "start_ms": 112423,
+    "end_ms": 112706,
+    "group": 2,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   }
+  ],
+  "text": "Everyday be loving Apple, and larping that Arc,",
+  "sync_type": "performance_score"
+ },
+ {
+  "line": 38,
+  "section": "Verse 2",
+  "source_cues": "46",
+  "start_ms": 112831,
+  "end_ms": 114106,
+  "voice_end_ms": 114106,
+  "words": [
+   {
+    "text": "And",
+    "start_ms": 112831,
+    "end_ms": 113031,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "yea",
+    "start_ms": 113031,
+    "end_ms": 113113,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "I’m",
+    "start_ms": 113113,
+    "end_ms": 113377,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "really",
+    "start_ms": 113377,
+    "end_ms": 113633,
+    "group": 1,
+    "syllables": 2,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "Israel",
+    "start_ms": 113633,
+    "end_ms": 114106,
+    "group": 1,
+    "syllables": 3,
+    "stretch": false,
+    "pronunciation": ""
+   }
+  ],
+  "text": "And yea I’m really Israel",
+  "sync_type": "performance_score"
+ },
+ {
+  "line": 39,
+  "section": "Verse 2",
+  "source_cues": "47",
+  "start_ms": 114106,
+  "end_ms": 116554,
+  "voice_end_ms": 116554,
+  "words": [
+   {
+    "text": "Brown",
+    "start_ms": 114106,
+    "end_ms": 114407,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "boy,",
+    "start_ms": 114407,
+    "end_ms": 114625,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "popping",
+    "start_ms": 114625,
+    "end_ms": 115022,
+    "group": 2,
+    "syllables": 2,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "the",
+    "start_ms": 115022,
+    "end_ms": 115172,
+    "group": 2,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "pods,",
+    "start_ms": 115172,
+    "end_ms": 115635,
+    "group": 2,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "go",
+    "start_ms": 115635,
+    "end_ms": 115862,
+    "group": 3,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "on",
+    "start_ms": 115862,
+    "end_ms": 116003,
+    "group": 3,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "the",
+    "start_ms": 116003,
+    "end_ms": 116126,
+    "group": 3,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "mill,",
+    "start_ms": 116126,
+    "end_ms": 116554,
+    "group": 3,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   }
+  ],
+  "text": "Brown boy, popping the pods, go on the mill,",
+  "sync_type": "performance_score"
+ },
+ {
+  "line": 40,
+  "section": "Verse 2",
+  "source_cues": "48",
+  "start_ms": 116554,
+  "end_ms": 117926,
+  "voice_end_ms": 117926,
+  "words": [
+   {
+    "text": "Looking",
+    "start_ms": 116554,
+    "end_ms": 116919,
+    "group": 1,
+    "syllables": 2,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "for",
+    "start_ms": 116919,
+    "end_ms": 117059,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "someone",
+    "start_ms": 117059,
+    "end_ms": 117462,
+    "group": 1,
+    "syllables": 2,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "to",
+    "start_ms": 117462,
+    "end_ms": 117605,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "drill",
+    "start_ms": 117605,
+    "end_ms": 117926,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   }
+  ],
+  "text": "Looking for someone to drill",
+  "sync_type": "performance_score"
+ },
+ {
+  "line": 41,
+  "section": "Verse 2",
+  "source_cues": "49",
+  "start_ms": 117991,
+  "end_ms": 120298,
+  "voice_end_ms": 120298,
+  "words": [
+   {
+    "text": "Performative",
+    "start_ms": 117991,
+    "end_ms": 118860,
+    "group": 1,
+    "syllables": 4,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "pussy",
+    "start_ms": 118860,
+    "end_ms": 119241,
+    "group": 1,
+    "syllables": 2,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "boy,",
+    "start_ms": 119241,
+    "end_ms": 119400,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "bud,",
+    "start_ms": 119448,
+    "end_ms": 119671,
+    "group": 2,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "who",
+    "start_ms": 119671,
+    "end_ms": 119803,
+    "group": 2,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "do",
+    "start_ms": 119803,
+    "end_ms": 119978,
+    "group": 2,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "you",
+    "start_ms": 119978,
+    "end_ms": 120065,
+    "group": 2,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "feel?",
+    "start_ms": 120065,
+    "end_ms": 120298,
+    "group": 2,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   }
+  ],
+  "text": "Performative pussy boy, bud, who do you feel?",
+  "sync_type": "performance_score"
+ },
+ {
+  "line": 42,
+  "section": "Verse 2",
+  "source_cues": "50",
+  "start_ms": 120298,
+  "end_ms": 121756,
+  "voice_end_ms": 121756,
+  "words": [
+   {
+    "text": "Is",
+    "start_ms": 120298,
+    "end_ms": 120469,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "it",
+    "start_ms": 120469,
+    "end_ms": 120660,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "those",
+    "start_ms": 120660,
+    "end_ms": 120836,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "periods",
+    "start_ms": 120836,
+    "end_ms": 121329,
+    "group": 1,
+    "syllables": 3,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "you",
+    "start_ms": 121329,
+    "end_ms": 121553,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "kill?",
+    "start_ms": 121553,
+    "end_ms": 121756,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   }
+  ],
+  "text": "Is it those periods you kill?",
+  "sync_type": "performance_score"
+ },
+ {
+  "line": 43,
+  "section": "Verse 2",
+  "source_cues": "51",
+  "start_ms": 121830,
+  "end_ms": 124135,
+  "voice_end_ms": 124135,
+  "words": [
+   {
+    "text": "Handing",
+    "start_ms": 121830,
+    "end_ms": 122205,
+    "group": 1,
+    "syllables": 2,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "out",
+    "start_ms": 122205,
+    "end_ms": 122369,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "condoms",
+    "start_ms": 122369,
+    "end_ms": 122849,
+    "group": 1,
+    "syllables": 2,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "daily,",
+    "start_ms": 122849,
+    "end_ms": 123230,
+    "group": 1,
+    "syllables": 2,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "inside",
+    "start_ms": 123280,
+    "end_ms": 123508,
+    "group": 2,
+    "syllables": 2,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "south",
+    "start_ms": 123508,
+    "end_ms": 123723,
+    "group": 2,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "D,",
+    "start_ms": 123723,
+    "end_ms": 124135,
+    "group": 2,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   }
+  ],
+  "text": "Handing out condoms daily, inside south D,",
+  "sync_type": "performance_score"
+ },
+ {
+  "line": 44,
+  "section": "Verse 2",
+  "source_cues": "52",
+  "start_ms": 124250,
+  "end_ms": 125610,
+  "voice_end_ms": 125610,
+  "words": [
+   {
+    "text": "know",
+    "start_ms": 124250,
+    "end_ms": 124448,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "that",
+    "start_ms": 124448,
+    "end_ms": 124598,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "you",
+    "start_ms": 124598,
+    "end_ms": 124786,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "keep",
+    "start_ms": 124786,
+    "end_ms": 124997,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "it",
+    "start_ms": 124997,
+    "end_ms": 125113,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "a",
+    "start_ms": 125113,
+    "end_ms": 125235,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "trill",
+    "start_ms": 125235,
+    "end_ms": 125610,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   }
+  ],
+  "text": "know that you keep it a trill",
+  "sync_type": "performance_score"
+ },
+ {
+  "line": 45,
+  "section": "Verse 2",
+  "source_cues": "53-54",
+  "start_ms": 125703,
+  "end_ms": 129352,
+  "voice_end_ms": 129352,
+  "words": [
+   {
+    "text": "Fly",
+    "start_ms": 125703,
+    "end_ms": 125883,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "to",
+    "start_ms": 125883,
+    "end_ms": 126080,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "San",
+    "start_ms": 126080,
+    "end_ms": 126178,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "Fran",
+    "start_ms": 126178,
+    "end_ms": 126446,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "’n",
+    "start_ms": 126446,
+    "end_ms": 126576,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "the",
+    "start_ms": 126576,
+    "end_ms": 126659,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "hills,",
+    "start_ms": 126659,
+    "end_ms": 126930,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "chasing",
+    "start_ms": 127028,
+    "end_ms": 127401,
+    "group": 2,
+    "syllables": 2,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "that",
+    "start_ms": 127401,
+    "end_ms": 127640,
+    "group": 2,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "dream",
+    "start_ms": 127640,
+    "end_ms": 127955,
+    "group": 2,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "And",
+    "start_ms": 127955,
+    "end_ms": 128143,
+    "group": 3,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "then",
+    "start_ms": 128143,
+    "end_ms": 128344,
+    "group": 3,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "my",
+    "start_ms": 128344,
+    "end_ms": 128487,
+    "group": 3,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "soul",
+    "start_ms": 128487,
+    "end_ms": 128739,
+    "group": 3,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "gets",
+    "start_ms": 128739,
+    "end_ms": 128909,
+    "group": 3,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "fulfilled",
+    "start_ms": 128909,
+    "end_ms": 129352,
+    "group": 3,
+    "syllables": 2,
+    "stretch": false,
+    "pronunciation": ""
+   }
+  ],
+  "text": "Fly to San Fran ’n the hills, chasing that dream And then my soul gets fulfilled",
+  "sync_type": "performance_score"
+ },
+ {
+  "line": 46,
+  "section": "Verse 2",
+  "source_cues": "55",
+  "start_ms": 129471,
+  "end_ms": 131719,
+  "voice_end_ms": 131719,
+  "words": [
+   {
+    "text": "Using",
+    "start_ms": 129471,
+    "end_ms": 129790,
+    "group": 1,
+    "syllables": 2,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "that",
+    "start_ms": 129790,
+    "end_ms": 130078,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "DeepSeek",
+    "start_ms": 130078,
+    "end_ms": 130301,
+    "group": 1,
+    "syllables": 2,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "4.1",
+    "start_ms": 130301,
+    "end_ms": 130676,
+    "group": 1,
+    "syllables": 3,
+    "stretch": false,
+    "pronunciation": "four-point-one"
+   },
+   {
+    "text": "flash,",
+    "start_ms": 130676,
+    "end_ms": 130808,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "MCP",
+    "start_ms": 130865,
+    "end_ms": 131434,
+    "group": 2,
+    "syllables": 3,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "skills,",
+    "start_ms": 131434,
+    "end_ms": 131719,
+    "group": 2,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   }
+  ],
+  "text": "Using that DeepSeek 4.1 flash, MCP skills,",
+  "sync_type": "performance_score"
+ },
+ {
+  "line": 47,
+  "section": "Verse 2",
+  "source_cues": "56",
+  "start_ms": 131719,
+  "end_ms": 134035,
+  "voice_end_ms": 134035,
+  "words": [
+   {
+    "text": "Cus",
+    "start_ms": 131719,
+    "end_ms": 131914,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "Opus",
+    "start_ms": 131914,
+    "end_ms": 132383,
+    "group": 1,
+    "syllables": 2,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "will",
+    "start_ms": 132383,
+    "end_ms": 132638,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "cost",
+    "start_ms": 132638,
+    "end_ms": 132872,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "me",
+    "start_ms": 132872,
+    "end_ms": 133165,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "a",
+    "start_ms": 133165,
+    "end_ms": 133258,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "mil,",
+    "start_ms": 133258,
+    "end_ms": 133550,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "damnnn",
+    "start_ms": 133630,
+    "end_ms": 134035,
+    "group": 2,
+    "syllables": 1,
+    "stretch": true,
+    "pronunciation": ""
+   }
+  ],
+  "text": "Cus Opus will cost me a mil, damnnn",
+  "sync_type": "performance_score"
+ },
+ {
+  "line": 48,
+  "section": "Verse 2",
+  "source_cues": "57",
+  "start_ms": 134058,
+  "end_ms": 137817,
+  "voice_end_ms": 137817,
+  "words": [
+   {
+    "text": "Against",
+    "start_ms": 134058,
+    "end_ms": 134500,
+    "group": 1,
+    "syllables": 2,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "your",
+    "start_ms": 134500,
+    "end_ms": 134760,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "will,",
+    "start_ms": 134760,
+    "end_ms": 135046,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "how",
+    "start_ms": 135135,
+    "end_ms": 135305,
+    "group": 2,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "many",
+    "start_ms": 135305,
+    "end_ms": 135660,
+    "group": 2,
+    "syllables": 2,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "clips",
+    "start_ms": 135660,
+    "end_ms": 135914,
+    "group": 2,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "do",
+    "start_ms": 135914,
+    "end_ms": 136072,
+    "group": 2,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "we",
+    "start_ms": 136072,
+    "end_ms": 136187,
+    "group": 2,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "got",
+    "start_ms": 136187,
+    "end_ms": 136353,
+    "group": 2,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "it",
+    "start_ms": 136353,
+    "end_ms": 136423,
+    "group": 2,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "on",
+    "start_ms": 136423,
+    "end_ms": 136652,
+    "group": 2,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "film?",
+    "start_ms": 136652,
+    "end_ms": 136967,
+    "group": 2,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "Damnnn",
+    "start_ms": 137041,
+    "end_ms": 137817,
+    "group": 3,
+    "syllables": 1,
+    "stretch": true,
+    "pronunciation": ""
+   }
+  ],
+  "text": "Against your will, how many clips do we got it on film? Damnnn",
+  "sync_type": "performance_score"
+ },
+ {
+  "line": 49,
+  "section": "Verse 2",
+  "source_cues": "58",
+  "start_ms": 137817,
+  "end_ms": 141673,
+  "voice_end_ms": 141673,
+  "words": [
+   {
+    "text": "How",
+    "start_ms": 137817,
+    "end_ms": 138000,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "many",
+    "start_ms": 138000,
+    "end_ms": 138338,
+    "group": 1,
+    "syllables": 2,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "more",
+    "start_ms": 138338,
+    "end_ms": 138562,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "times",
+    "start_ms": 138562,
+    "end_ms": 138876,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "is",
+    "start_ms": 138876,
+    "end_ms": 139045,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "y’all",
+    "start_ms": 139045,
+    "end_ms": 139239,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "gon",
+    "start_ms": 139239,
+    "end_ms": 139419,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "keep",
+    "start_ms": 139419,
+    "end_ms": 139723,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "calling",
+    "start_ms": 139723,
+    "end_ms": 140114,
+    "group": 1,
+    "syllables": 2,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "when",
+    "start_ms": 140114,
+    "end_ms": 140309,
+    "group": 2,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "I’m",
+    "start_ms": 140309,
+    "end_ms": 140441,
+    "group": 2,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "stroking",
+    "start_ms": 140441,
+    "end_ms": 140844,
+    "group": 2,
+    "syllables": 2,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "my",
+    "start_ms": 140844,
+    "end_ms": 140925,
+    "group": 2,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "dil?",
+    "start_ms": 140925,
+    "end_ms": 141121,
+    "group": 2,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "Damn",
+    "start_ms": 141184,
+    "end_ms": 141673,
+    "group": 3,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   }
+  ],
+  "text": "How many more times is y’all gon keep calling when I’m stroking my dil? Damn",
+  "sync_type": "performance_score"
+ },
+ {
+  "line": 50,
+  "section": "Verse 2",
+  "source_cues": "59",
+  "start_ms": 141673,
+  "end_ms": 145444,
+  "voice_end_ms": 145444,
+  "words": [
+   {
+    "text": "How",
+    "start_ms": 141673,
+    "end_ms": 141874,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "many",
+    "start_ms": 141874,
+    "end_ms": 142131,
+    "group": 1,
+    "syllables": 2,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "more",
+    "start_ms": 142131,
+    "end_ms": 142344,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "interviews",
+    "start_ms": 142344,
+    "end_ms": 142849,
+    "group": 1,
+    "syllables": 3,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "I",
+    "start_ms": 142849,
+    "end_ms": 142936,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "gotta",
+    "start_ms": 142936,
+    "end_ms": 143277,
+    "group": 1,
+    "syllables": 2,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "do",
+    "start_ms": 143277,
+    "end_ms": 143416,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "just",
+    "start_ms": 143416,
+    "end_ms": 143689,
+    "group": 2,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "to",
+    "start_ms": 143689,
+    "end_ms": 143941,
+    "group": 2,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "coop",
+    "start_ms": 143941,
+    "end_ms": 144164,
+    "group": 2,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": "coop (one syllable)"
+   },
+   {
+    "text": "’n",
+    "start_ms": 144164,
+    "end_ms": 144343,
+    "group": 2,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "chill?",
+    "start_ms": 144343,
+    "end_ms": 144621,
+    "group": 2,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "Damn",
+    "start_ms": 144720,
+    "end_ms": 145444,
+    "group": 3,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   }
+  ],
+  "text": "How many more interviews I gotta do just to coop ’n chill? Damn",
+  "sync_type": "performance_score"
+ },
+ {
+  "line": 51,
+  "section": "Verse 2",
+  "source_cues": "60",
+  "start_ms": 147053,
+  "end_ms": 148881,
+  "voice_end_ms": 148881,
+  "words": [
+   {
+    "text": "I’m",
+    "start_ms": 147053,
+    "end_ms": 147248,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "tryna",
+    "start_ms": 147248,
+    "end_ms": 147566,
+    "group": 1,
+    "syllables": 2,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "cover",
+    "start_ms": 147566,
+    "end_ms": 147936,
+    "group": 1,
+    "syllables": 2,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "my",
+    "start_ms": 147936,
+    "end_ms": 148082,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "trace",
+    "start_ms": 148082,
+    "end_ms": 148251,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "like",
+    "start_ms": 148251,
+    "end_ms": 148385,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "a",
+    "start_ms": 148385,
+    "end_ms": 148492,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "quilt,",
+    "start_ms": 148492,
+    "end_ms": 148881,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   }
+  ],
+  "text": "I’m tryna cover my trace like a quilt,",
+  "sync_type": "performance_score"
+ },
+ {
+  "line": 52,
+  "section": "Verse 2",
+  "source_cues": "61",
+  "start_ms": 148948,
+  "end_ms": 150775,
+  "voice_end_ms": 150775,
+  "words": [
+   {
+    "text": "Boxer-4",
+    "start_ms": 148948,
+    "end_ms": 149474,
+    "group": 1,
+    "syllables": 3,
+    "stretch": false,
+    "pronunciation": "box-er-four"
+   },
+   {
+    "text": "skrrting",
+    "start_ms": 149474,
+    "end_ms": 149797,
+    "group": 1,
+    "syllables": 2,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "on",
+    "start_ms": 149797,
+    "end_ms": 149987,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "AIDS",
+    "start_ms": 149987,
+    "end_ms": 150170,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": "aids (one syllable)"
+   },
+   {
+    "text": "like",
+    "start_ms": 150170,
+    "end_ms": 150406,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "a",
+    "start_ms": 150406,
+    "end_ms": 150542,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "kilt,",
+    "start_ms": 150542,
+    "end_ms": 150775,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   }
+  ],
+  "text": "Boxer-4 skrrting on AIDS like a kilt,",
+  "sync_type": "performance_score"
+ },
+ {
+  "line": 53,
+  "section": "Verse 2",
+  "source_cues": "62",
+  "start_ms": 150932,
+  "end_ms": 152725,
+  "voice_end_ms": 152725,
+  "words": [
+   {
+    "text": "Kept",
+    "start_ms": 150932,
+    "end_ms": 151161,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "it",
+    "start_ms": 151161,
+    "end_ms": 151295,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "a",
+    "start_ms": 151295,
+    "end_ms": 151411,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "hundred",
+    "start_ms": 151411,
+    "end_ms": 151847,
+    "group": 1,
+    "syllables": 2,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "on",
+    "start_ms": 151847,
+    "end_ms": 152005,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "lin",
+    "start_ms": 152005,
+    "end_ms": 152163,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": "lin"
+   },
+   {
+    "text": "alg",
+    "start_ms": 152163,
+    "end_ms": 152347,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": "alj"
+   },
+   {
+    "text": "like",
+    "start_ms": 152347,
+    "end_ms": 152536,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "Will,",
+    "start_ms": 152536,
+    "end_ms": 152725,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   }
+  ],
+  "text": "Kept it a hundred on lin alg like Will,",
+  "sync_type": "performance_score"
+ },
+ {
+  "line": 54,
+  "section": "Verse 2",
+  "source_cues": "63",
+  "start_ms": 152759,
+  "end_ms": 154604,
+  "voice_end_ms": 154604,
+  "words": [
+   {
+    "text": "Sipping",
+    "start_ms": 152759,
+    "end_ms": 153141,
+    "group": 1,
+    "syllables": 2,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "on",
+    "start_ms": 153141,
+    "end_ms": 153302,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "Boba,",
+    "start_ms": 153302,
+    "end_ms": 153670,
+    "group": 1,
+    "syllables": 2,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "paying",
+    "start_ms": 153755,
+    "end_ms": 154177,
+    "group": 2,
+    "syllables": 2,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "her",
+    "start_ms": 154177,
+    "end_ms": 154363,
+    "group": 2,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "bill",
+    "start_ms": 154363,
+    "end_ms": 154604,
+    "group": 2,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   }
+  ],
+  "text": "Sipping on Boba, paying her bill",
+  "sync_type": "performance_score"
+ },
+ {
+  "line": 55,
+  "section": "Verse 2",
+  "source_cues": "64",
+  "start_ms": 154692,
+  "end_ms": 156481,
+  "voice_end_ms": 156481,
+  "words": [
+   {
+    "text": "Fuck",
+    "start_ms": 154692,
+    "end_ms": 154856,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "lectures,",
+    "start_ms": 154856,
+    "end_ms": 155161,
+    "group": 1,
+    "syllables": 2,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "fuck",
+    "start_ms": 155161,
+    "end_ms": 155298,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "quizzes,",
+    "start_ms": 155298,
+    "end_ms": 155607,
+    "group": 1,
+    "syllables": 2,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "be",
+    "start_ms": 155607,
+    "end_ms": 155805,
+    "group": 2,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "scrolling",
+    "start_ms": 155805,
+    "end_ms": 156103,
+    "group": 2,
+    "syllables": 2,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "my",
+    "start_ms": 156103,
+    "end_ms": 156278,
+    "group": 2,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "reels",
+    "start_ms": 156278,
+    "end_ms": 156481,
+    "group": 2,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   }
+  ],
+  "text": "Fuck lectures, fuck quizzes, be scrolling my reels",
+  "sync_type": "performance_score"
+ },
+ {
+  "line": 56,
+  "section": "Verse 2",
+  "source_cues": "65",
+  "start_ms": 156566,
+  "end_ms": 158404,
+  "voice_end_ms": 158404,
+  "words": [
+   {
+    "text": "These",
+    "start_ms": 156566,
+    "end_ms": 156814,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "chuds",
+    "start_ms": 156814,
+    "end_ms": 157068,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "know",
+    "start_ms": 157068,
+    "end_ms": 157267,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "how",
+    "start_ms": 157267,
+    "end_ms": 157430,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "I",
+    "start_ms": 157430,
+    "end_ms": 157540,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "pop",
+    "start_ms": 157540,
+    "end_ms": 157777,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "it",
+    "start_ms": 157777,
+    "end_ms": 157894,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "for",
+    "start_ms": 157894,
+    "end_ms": 158074,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "real",
+    "start_ms": 158074,
+    "end_ms": 158404,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   }
+  ],
+  "text": "These chuds know how I pop it for real",
+  "sync_type": "performance_score"
+ },
+ {
+  "line": 57,
+  "section": "Verse 2",
+  "source_cues": "66",
+  "start_ms": 158465,
+  "end_ms": 163294,
+  "voice_end_ms": 160480,
+  "words": [
+   {
+    "text": "These",
+    "start_ms": 158465,
+    "end_ms": 158679,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "profs",
+    "start_ms": 158679,
+    "end_ms": 158780,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "know",
+    "start_ms": 158780,
+    "end_ms": 158975,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "how",
+    "start_ms": 158975,
+    "end_ms": 159035,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "I",
+    "start_ms": 159035,
+    "end_ms": 159171,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "pop",
+    "start_ms": 159171,
+    "end_ms": 159246,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "it",
+    "start_ms": 159246,
+    "end_ms": 159367,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "for",
+    "start_ms": 159367,
+    "end_ms": 159485,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "real,",
+    "start_ms": 159485,
+    "end_ms": 160480,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   }
+  ],
+  "text": "These profs know how I pop it for real,",
+  "sync_type": "performance_score"
+ },
+ {
+  "line": 58,
+  "section": "Verse 2",
+  "source_cues": "67",
+  "start_ms": 163294,
+  "end_ms": 163832,
+  "voice_end_ms": 163832,
+  "words": [
+   {
+    "text": "Yeah,",
+    "start_ms": 163294,
+    "end_ms": 163832,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   }
+  ],
+  "text": "Yeah,",
+  "sync_type": "performance_score"
+ },
+ {
+  "line": 59,
+  "section": "Verse 2",
+  "source_cues": "68",
+  "start_ms": 165197,
+  "end_ms": 165789,
+  "voice_end_ms": 165789,
+  "words": [
+   {
+    "text": "Yeah,",
+    "start_ms": 165197,
+    "end_ms": 165789,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   }
+  ],
+  "text": "Yeah,",
+  "sync_type": "performance_score"
+ },
+ {
+  "line": 60,
+  "section": "Verse 2",
+  "source_cues": "69",
+  "start_ms": 167057,
+  "end_ms": 167628,
+  "voice_end_ms": 167628,
+  "words": [
+   {
+    "text": "Yeah",
+    "start_ms": 167057,
+    "end_ms": 167628,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   }
+  ],
+  "text": "Yeah",
+  "sync_type": "performance_score"
+ },
+ {
+  "line": 61,
+  "section": "Verse 2 · Outro",
+  "source_cues": "70",
+  "start_ms": 167849,
+  "end_ms": 169383,
+  "voice_end_ms": 169383,
+  "words": [
+   {
+    "text": "Used",
+    "start_ms": 167849,
+    "end_ms": 168069,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "too",
+    "start_ms": 168069,
+    "end_ms": 168245,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "many",
+    "start_ms": 168245,
+    "end_ms": 168579,
+    "group": 1,
+    "syllables": 2,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "tokens",
+    "start_ms": 168579,
+    "end_ms": 168974,
+    "group": 1,
+    "syllables": 2,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "a",
+    "start_ms": 168974,
+    "end_ms": 169174,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "week",
+    "start_ms": 169174,
+    "end_ms": 169383,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   }
+  ],
+  "text": "Used too many tokens a week",
+  "sync_type": "performance_score"
+ },
+ {
+  "line": 62,
+  "section": "Verse 2 · Outro",
+  "source_cues": "71",
+  "start_ms": 169610,
+  "end_ms": 171406,
+  "voice_end_ms": 171406,
+  "words": [
+   {
+    "text": "Must",
+    "start_ms": 169610,
+    "end_ms": 169836,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "be",
+    "start_ms": 169836,
+    "end_ms": 169967,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "10",
+    "start_ms": 169967,
+    "end_ms": 170133,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "or",
+    "start_ms": 170133,
+    "end_ms": 170404,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "12",
+    "start_ms": 170404,
+    "end_ms": 170457,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "bil",
+    "start_ms": 170457,
+    "end_ms": 170789,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "at",
+    "start_ms": 170789,
+    "end_ms": 170935,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "least",
+    "start_ms": 170935,
+    "end_ms": 171406,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   }
+  ],
+  "text": "Must be 10 or 12 bil at least",
+  "sync_type": "performance_score"
+ },
+ {
+  "line": 63,
+  "section": "Verse 2 · Outro",
+  "source_cues": "72",
+  "start_ms": 171534,
+  "end_ms": 173151,
+  "voice_end_ms": 173151,
+  "words": [
+   {
+    "text": "Like",
+    "start_ms": 171534,
+    "end_ms": 171714,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "the",
+    "start_ms": 171714,
+    "end_ms": 171865,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "models",
+    "start_ms": 171865,
+    "end_ms": 172167,
+    "group": 1,
+    "syllables": 2,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "just",
+    "start_ms": 172167,
+    "end_ms": 172378,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "grew",
+    "start_ms": 172378,
+    "end_ms": 172522,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "off",
+    "start_ms": 172522,
+    "end_ms": 172682,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "a",
+    "start_ms": 172682,
+    "end_ms": 172800,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "tree",
+    "start_ms": 172800,
+    "end_ms": 173151,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   }
+  ],
+  "text": "Like the models just grew off a tree",
+  "sync_type": "performance_score"
+ },
+ {
+  "line": 64,
+  "section": "Verse 2 · Outro",
+  "source_cues": "73",
+  "start_ms": 173342,
+  "end_ms": 174990,
+  "voice_end_ms": 174990,
+  "words": [
+   {
+    "text": "Like",
+    "start_ms": 173342,
+    "end_ms": 173571,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "the",
+    "start_ms": 173571,
+    "end_ms": 173697,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "usage",
+    "start_ms": 173697,
+    "end_ms": 174026,
+    "group": 1,
+    "syllables": 2,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "just",
+    "start_ms": 174026,
+    "end_ms": 174245,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "came",
+    "start_ms": 174245,
+    "end_ms": 174445,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "in",
+    "start_ms": 174445,
+    "end_ms": 174557,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "for",
+    "start_ms": 174557,
+    "end_ms": 174674,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "free,",
+    "start_ms": 174674,
+    "end_ms": 174990,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   }
+  ],
+  "text": "Like the usage just came in for free,",
+  "sync_type": "performance_score"
+ },
+ {
+  "line": 65,
+  "section": "Verse 2 · Outro",
+  "source_cues": "74",
+  "start_ms": 174990,
+  "end_ms": 179034,
+  "voice_end_ms": 179034,
+  "words": [
+   {
+    "text": "For",
+    "start_ms": 174990,
+    "end_ms": 175140,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "real,",
+    "start_ms": 175140,
+    "end_ms": 175635,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "yea",
+    "start_ms": 178466,
+    "end_ms": 179034,
+    "group": 2,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   }
+  ],
+  "text": "For real, yea",
+  "sync_type": "performance_score"
+ },
+ {
+  "line": 66,
+  "section": "Verse 2 · Outro",
+  "source_cues": "75",
+  "start_ms": 179166,
+  "end_ms": 180806,
+  "voice_end_ms": 180806,
+  "words": [
+   {
+    "text": "FPGAs",
+    "start_ms": 179166,
+    "end_ms": 179883,
+    "group": 1,
+    "syllables": 4,
+    "stretch": false,
+    "pronunciation": "F-P-G-As"
+   },
+   {
+    "text": "don’t",
+    "start_ms": 179883,
+    "end_ms": 180056,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "come",
+    "start_ms": 180056,
+    "end_ms": 180260,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "in",
+    "start_ms": 180260,
+    "end_ms": 180417,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "for",
+    "start_ms": 180417,
+    "end_ms": 180611,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "free",
+    "start_ms": 180611,
+    "end_ms": 180806,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   }
+  ],
+  "text": "FPGAs don’t come in for free",
+  "sync_type": "performance_score"
+ },
+ {
+  "line": 67,
+  "section": "Verse 2 · Outro",
+  "source_cues": "76",
+  "start_ms": 181070,
+  "end_ms": 182608,
+  "voice_end_ms": 182608,
+  "words": [
+   {
+    "text": "Writing",
+    "start_ms": 181070,
+    "end_ms": 181384,
+    "group": 1,
+    "syllables": 2,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "them",
+    "start_ms": 181384,
+    "end_ms": 181554,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "YAMLs",
+    "start_ms": 181554,
+    "end_ms": 181854,
+    "group": 1,
+    "syllables": 2,
+    "stretch": false,
+    "pronunciation": "YAM-uls"
+   },
+   {
+    "text": "be",
+    "start_ms": 181854,
+    "end_ms": 182007,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "doing",
+    "start_ms": 182007,
+    "end_ms": 182285,
+    "group": 1,
+    "syllables": 2,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "my",
+    "start_ms": 182285,
+    "end_ms": 182437,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "deed",
+    "start_ms": 182437,
+    "end_ms": 182608,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   }
+  ],
+  "text": "Writing them YAMLs be doing my deed",
+  "sync_type": "performance_score"
+ },
+ {
+  "line": 68,
+  "section": "Verse 2 · Outro",
+  "source_cues": "77",
+  "start_ms": 182608,
+  "end_ms": 186573,
+  "voice_end_ms": 186573,
+  "words": [
+   {
+    "text": "For",
+    "start_ms": 182608,
+    "end_ms": 182767,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "real,",
+    "start_ms": 182767,
+    "end_ms": 183330,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "yea",
+    "start_ms": 186120,
+    "end_ms": 186573,
+    "group": 2,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   }
+  ],
+  "text": "For real, yea",
+  "sync_type": "performance_score"
+ },
+ {
+  "line": 69,
+  "section": "Verse 2 · Outro",
+  "source_cues": "78",
+  "start_ms": 186771,
+  "end_ms": 188338,
+  "voice_end_ms": 188338,
+  "words": [
+   {
+    "text": "EC",
+    "start_ms": 186771,
+    "end_ms": 187085,
+    "group": 1,
+    "syllables": 2,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "texts",
+    "start_ms": 187085,
+    "end_ms": 187363,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "AIDS",
+    "start_ms": 187363,
+    "end_ms": 187517,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": "aids (one syllable)"
+   },
+   {
+    "text": "like",
+    "start_ms": 187517,
+    "end_ms": 187664,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "“oui",
+    "start_ms": 187664,
+    "end_ms": 187879,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "oui",
+    "start_ms": 187879,
+    "end_ms": 188042,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "oui",
+    "start_ms": 188042,
+    "end_ms": 188130,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "oui”,",
+    "start_ms": 188130,
+    "end_ms": 188338,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   }
+  ],
+  "text": "EC texts AIDS like “oui oui oui oui”,",
+  "sync_type": "performance_score"
+ },
+ {
+  "line": 70,
+  "section": "Verse 2 · Outro",
+  "source_cues": "79-80",
+  "start_ms": 188672,
+  "end_ms": 194360,
+  "voice_end_ms": 191040,
+  "words": [
+   {
+    "text": "Anything",
+    "start_ms": 188672,
+    "end_ms": 189066,
+    "group": 1,
+    "syllables": 3,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "he",
+    "start_ms": 189066,
+    "end_ms": 189294,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "wants",
+    "start_ms": 189294,
+    "end_ms": 189498,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "she’ll",
+    "start_ms": 189498,
+    "end_ms": 189665,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "do",
+    "start_ms": 189665,
+    "end_ms": 189744,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "it",
+    "start_ms": 189744,
+    "end_ms": 189940,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "for",
+    "start_ms": 189940,
+    "end_ms": 190034,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "free,",
+    "start_ms": 190034,
+    "end_ms": 190265,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "for",
+    "start_ms": 190265,
+    "end_ms": 190448,
+    "group": 2,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "real",
+    "start_ms": 190448,
+    "end_ms": 191040,
+    "group": 2,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   }
+  ],
+  "text": "Anything he wants she’ll do it for free, for real",
+  "sync_type": "performance_score"
+ },
+ {
+  "line": 71,
+  "section": "Verse 2 · Outro",
+  "source_cues": "81",
+  "start_ms": 194446,
+  "end_ms": 196057,
+  "voice_end_ms": 196057,
+  "words": [
+   {
+    "text": "Hey",
+    "start_ms": 194446,
+    "end_ms": 194572,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "Siri",
+    "start_ms": 194572,
+    "end_ms": 194879,
+    "group": 1,
+    "syllables": 2,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "go",
+    "start_ms": 194879,
+    "end_ms": 195034,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "call",
+    "start_ms": 195034,
+    "end_ms": 195180,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "up",
+    "start_ms": 195180,
+    "end_ms": 195339,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "ACP’s",
+    "start_ms": 195339,
+    "end_ms": 195775,
+    "group": 1,
+    "syllables": 3,
+    "stretch": false,
+    "pronunciation": "A-C-P’s"
+   },
+   {
+    "text": "mother",
+    "start_ms": 195775,
+    "end_ms": 196057,
+    "group": 1,
+    "syllables": 2,
+    "stretch": false,
+    "pronunciation": ""
+   }
+  ],
+  "text": "Hey Siri go call up ACP’s mother",
+  "sync_type": "performance_score"
+ },
+ {
+  "line": 72,
+  "section": "Verse 2 · Outro",
+  "source_cues": "82",
+  "start_ms": 196308,
+  "end_ms": 197966,
+  "voice_end_ms": 197966,
+  "words": [
+   {
+    "text": "Fake",
+    "start_ms": 196308,
+    "end_ms": 196552,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "as",
+    "start_ms": 196552,
+    "end_ms": 196646,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "fuh",
+    "start_ms": 196646,
+    "end_ms": 196899,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "no",
+    "start_ms": 196899,
+    "end_ms": 197073,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "he",
+    "start_ms": 197073,
+    "end_ms": 197245,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "not",
+    "start_ms": 197245,
+    "end_ms": 197358,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "my",
+    "start_ms": 197358,
+    "end_ms": 197583,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "brother",
+    "start_ms": 197583,
+    "end_ms": 197966,
+    "group": 1,
+    "syllables": 2,
+    "stretch": false,
+    "pronunciation": ""
+   }
+  ],
+  "text": "Fake as fuh no he not my brother",
+  "sync_type": "performance_score"
+ },
+ {
+  "line": 73,
+  "section": "Verse 2 · Outro",
+  "source_cues": "83",
+  "start_ms": 198208,
+  "end_ms": 199829,
+  "voice_end_ms": 199829,
+  "words": [
+   {
+    "text": "And",
+    "start_ms": 198208,
+    "end_ms": 198379,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "he",
+    "start_ms": 198379,
+    "end_ms": 198512,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "might",
+    "start_ms": 198512,
+    "end_ms": 198705,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "just",
+    "start_ms": 198705,
+    "end_ms": 198888,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "tell",
+    "start_ms": 198888,
+    "end_ms": 199047,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "EC",
+    "start_ms": 199047,
+    "end_ms": 199357,
+    "group": 1,
+    "syllables": 2,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "he",
+    "start_ms": 199357,
+    "end_ms": 199435,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "loves",
+    "start_ms": 199435,
+    "end_ms": 199688,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "her",
+    "start_ms": 199688,
+    "end_ms": 199829,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   }
+  ],
+  "text": "And he might just tell EC he loves her",
+  "sync_type": "performance_score"
+ },
+ {
+  "line": 74,
+  "section": "Verse 2 · Outro",
+  "source_cues": "84",
+  "start_ms": 200051,
+  "end_ms": 201784,
+  "voice_end_ms": 201784,
+  "words": [
+   {
+    "text": "Then",
+    "start_ms": 200051,
+    "end_ms": 200248,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "tomorrow",
+    "start_ms": 200248,
+    "end_ms": 200778,
+    "group": 1,
+    "syllables": 3,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "he",
+    "start_ms": 200778,
+    "end_ms": 200920,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "says",
+    "start_ms": 200920,
+    "end_ms": 201085,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "it",
+    "start_ms": 201085,
+    "end_ms": 201221,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "don’t",
+    "start_ms": 201221,
+    "end_ms": 201422,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "matter",
+    "start_ms": 201422,
+    "end_ms": 201784,
+    "group": 1,
+    "syllables": 2,
+    "stretch": false,
+    "pronunciation": ""
+   }
+  ],
+  "text": "Then tomorrow he says it don’t matter",
+  "sync_type": "performance_score"
+ },
+ {
+  "line": 75,
+  "section": "Verse 2 · Outro",
+  "source_cues": "85",
+  "start_ms": 201990,
+  "end_ms": 203659,
+  "voice_end_ms": 203659,
+  "words": [
+   {
+    "text": "AIDS",
+    "start_ms": 201990,
+    "end_ms": 202171,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": "aids (one syllable)"
+   },
+   {
+    "text": "CP",
+    "start_ms": 202171,
+    "end_ms": 202527,
+    "group": 1,
+    "syllables": 2,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "there",
+    "start_ms": 202527,
+    "end_ms": 202773,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "can",
+    "start_ms": 202773,
+    "end_ms": 202997,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "be",
+    "start_ms": 202997,
+    "end_ms": 203146,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "no",
+    "start_ms": 203146,
+    "end_ms": 203300,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "other",
+    "start_ms": 203300,
+    "end_ms": 203659,
+    "group": 1,
+    "syllables": 2,
+    "stretch": false,
+    "pronunciation": ""
+   }
+  ],
+  "text": "AIDS CP there can be no other",
+  "sync_type": "performance_score"
+ },
+ {
+  "line": 76,
+  "section": "Verse 2 · Outro",
+  "source_cues": "86",
+  "start_ms": 203729,
+  "end_ms": 206485,
+  "voice_end_ms": 206485,
+  "words": [
+   {
+    "text": "(Ayy,",
+    "start_ms": 203729,
+    "end_ms": 203990,
+    "group": 1,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "Aiden,",
+    "start_ms": 203990,
+    "end_ms": 204684,
+    "group": 2,
+    "syllables": 2,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "shut",
+    "start_ms": 204684,
+    "end_ms": 205103,
+    "group": 3,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "the",
+    "start_ms": 205103,
+    "end_ms": 205507,
+    "group": 3,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "fuck",
+    "start_ms": 205507,
+    "end_ms": 206014,
+    "group": 3,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   },
+   {
+    "text": "up)",
+    "start_ms": 206014,
+    "end_ms": 206485,
+    "group": 3,
+    "syllables": 1,
+    "stretch": false,
+    "pronunciation": ""
+   }
+  ],
+  "text": "(Ayy, Aiden, shut the fuck up)",
+  "sync_type": "performance_score"
+ }
+]

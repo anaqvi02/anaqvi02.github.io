@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Janice STFU · Parody karaoke</title>
+<link rel="stylesheet" href="./player.css">
+<script src="./player.js" type="module"></script>
+</head>
+<body>
+<main>
+  <header><h1>Janice STFU</h1><p>Parody karaoke</p></header>
+  <audio id="track" controls preload="metadata" src="./backing.m4a" aria-label="Instrumental backing track"></audio>
+  <section class="stage" aria-label="Lyrics">
+    <p id="section" class="label">READY</p>
+    <div id="lines"></div>
+    <p id="next"></p>
+  </section>
+  <p id="status" role="status">Loading lyric cues…</p>
+  <details>
+    <summary>Full lyrics / jump to a line</summary>
+    <ol id="all"></ol>
+  </details>
+  <footer><a href="./janice-parody-word-timings.csv" download>Word timings</a><a href="./janice-parody-karaoke.ass" download>Subtitles</a><a href="./janice-parody-karaoke.mp4" download>Video</a></footer>
+</main>
+</body>
+</html>
