@@ -36,7 +36,7 @@ function pulse(ctx, duty) {
 const hz = (m) => 440 * Math.pow(2, (m - 69) / 12);
 
 function playSyllable(ctx, dest, ev, at, active) {
-  const [start, end, m0, m1, m2, vowel, cons, stress, glide] = ev;
+  const [start, end, m0, m1, m2, vowel, cons, stress, glide, joinedOut] = ev;
   const dur = (end - start) / 1000;
   const [f1, f2] = FORMANT[vowel] || FORMANT.uh;
   const level = stress ? 0.85 : 0.6;
@@ -44,11 +44,13 @@ function playSyllable(ctx, dest, ev, at, active) {
   const from = Number.isFinite(glide) && Math.abs(glide - q0) <= 6 ? glide : q0;
 
   const env = ctx.createGain();
-  env.gain.setValueAtTime(0.0001, at);
-  env.gain.exponentialRampToValueAtTime(level, at + 0.008);
-  env.gain.linearRampToValueAtTime(level * 0.72, at + Math.min(.06,dur*.45));
-  env.gain.setValueAtTime(level * 0.72, at + Math.max(dur*.5, dur - 0.05));
-  env.gain.exponentialRampToValueAtTime(0.0001, at + dur);
+  const linked = Number.isFinite(glide);
+  const attack = linked ? .024 : Math.min(.024, dur * .22);
+  const release = Math.min(.022, dur * .23);
+  env.gain.setValueAtTime(0, at);
+  env.gain.linearRampToValueAtTime(level * .8, at + attack);
+  env.gain.setValueAtTime(level * .8, at + dur - (joinedOut ? 0 : release));
+  env.gain.linearRampToValueAtTime(0, at + dur + (joinedOut ? .024 : 0));
   env.connect(dest);
 
   const mix = ctx.createGain();
@@ -78,9 +80,11 @@ function playSyllable(ctx, dest, ev, at, active) {
     const gain = ctx.createGain();
     gain.gain.value = gainValue;
     osc.frequency.setValueAtTime(hz(from), at);
-    osc.frequency.linearRampToValueAtTime(hz(q0), at + Math.min(0.055, dur * 0.35));
-    osc.frequency.linearRampToValueAtTime(hz(m1), at + dur * .5);
-    osc.frequency.linearRampToValueAtTime(hz(m2), at + dur * .9);
+    // Scoop into the target, then hold the vowel on the note rather than
+    // following every fluctuation in the spoken pitch trace.
+    const glideTime = Math.min(.065, dur * .32);
+    if (from !== q0) osc.frequency.exponentialRampToValueAtTime(hz(q0), at + glideTime);
+    osc.frequency.setValueAtTime(hz(q0), at + glideTime);
     osc.connect(gain);
     gain.connect(mix);
     osc.start(at);
@@ -111,11 +115,12 @@ function playSyllable(ctx, dest, ev, at, active) {
     else if (cons === 'plos') { filter.type = 'bandpass'; filter.frequency.value = 1600; filter.Q.value = 0.9; }
     else { filter.type = 'lowpass'; filter.frequency.value = 1000; }
     const gain = ctx.createGain();
-    gain.gain.setValueAtTime(cons === 'fric' ? 0.24 : 0.16, at);
+    gain.gain.setValueAtTime(0.0001, at);
+    gain.gain.linearRampToValueAtTime(cons === 'fric' ? 0.09 : 0.055, at + .005);
     gain.gain.exponentialRampToValueAtTime(0.0001, at + burst);
     src.connect(filter);
     filter.connect(gain);
-    gain.connect(dest);
+    gain.connect(env);
     src.start(at);
     src.stop(at + burst + 0.02);
     oscs.push(src);
@@ -167,7 +172,14 @@ async function buildOutput(ctx) {
   comp.connect(tone);
   tone.connect(level);
   level.connect(crusher);
-  crusher.connect(trim);
+  const texture = ctx.createGain();
+  texture.gain.value = .34;
+  crusher.connect(texture);
+  texture.connect(trim);
+  const clean = ctx.createGain();
+  clean.gain.value = .66;
+  level.connect(clean);
+  clean.connect(trim);
   trim.connect(limiter);
   limiter.connect(volume);
   volume.connect(ctx.destination);
