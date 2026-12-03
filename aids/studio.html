@@ -22,6 +22,10 @@
   .row{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center}
   .spacer{flex:1}
   .status{font-size:.78rem;color:#cda9be;min-height:1.2em}
+  .lyrics{display:grid;gap:.15rem;padding:.7rem .9rem;border:1px solid #ffffff24;border-radius:.7rem;background:#1b121f;min-height:5.2rem;align-content:center}
+  .lyrics .now{font-size:clamp(1.05rem,2.4vw,1.6rem);font-weight:750;letter-spacing:-.03em;color:#fff}
+  .lyrics .now span{color:#ff9fd0}
+  .lyrics .next{font-size:.85rem;color:#b898ae}
   kbd{background:#3a2438;border-radius:.3rem;padding:.05rem .3rem;font-size:.7rem}
 </style>
 </head>
@@ -37,6 +41,8 @@
       <option value="0,chromatic">Chromatic</option>
     </select>
   </label>
+  <label><input id="songon" type="checkbox" checked> Song</label>
+  <label>Song vol <input id="songvol" type="range" min="0" max="100" value="85"></label>
   <label>Zoom
     <select id="zoom">
       <option value="8">8 s</option>
@@ -47,6 +53,7 @@
   </label>
 </header>
 <main>
+  <audio id="song" src="./backing.m4a" preload="auto"></audio>
   <div class="row">
     <button id="play" aria-pressed="false">▶ Play</button>
     <button id="stop">■ Stop</button>
@@ -61,25 +68,29 @@
     <button id="clear">Clear</button>
     <input id="file" type="file" accept="application/json,.json" hidden>
   </div>
-  <div class="wrap"><canvas id="roll" width="1600" height="560"></canvas></div>
+  <div class="wrap"><canvas id="roll" width="1600" height="620"></canvas></div>
+  <div class="lyrics" id="lyrics" aria-live="polite"><div class="now" id="lyric-now">—</div><div class="next" id="lyric-next"></div></div>
   <p class="hint">Click empty space to add a note, drag it to move, drag its right edge to resize, right-click to delete. Scroll to pan, shift-scroll to zoom. <kbd>Space</kbd> plays.</p>
   <div class="status" id="status">Loading the current guide…</div>
 </main>
 <script>
 const canvas = document.getElementById('roll');
+const song = document.getElementById('song');
 const ctx2d = canvas.getContext('2d');
 const $ = id => document.getElementById(id);
 const LOW = 43, HIGH = 79, ROWS = HIGH - LOW + 1;
+const RULER = 26;
 const NAMES = ['C','C♯','D','D♯','E','F','F♯','G','G♯','A','A♯','B'];
-const state = { notes: [], viewStart: 0, viewSec: 30, playing: false, quant: true, bpm: 126.05, key: [8, 'minor'], audio: null, master: null, sources: [], started: 0, offset: 0, raf: 0, drag: null };
+const state = { notes: [], viewStart: 0, viewSec: 30, playing: false, quant: true, bpm: 126.05, key: [8, 'minor'], audio: null, master: null, sources: [], started: 0, offset: 0, raf: 0, drag: null, songOn: true, lyrics: [], lyricIndex: -2, lyricWord: -1 };
 
 const secPerBeat = () => 60 / state.bpm;
 const gridStep = () => secPerBeat() / 4;
 const snap = t => state.quant ? Math.round(t / gridStep()) * gridStep() : t;
 const xOf = t => (t - state.viewStart) / state.viewSec * canvas.width;
 const tOf = x => state.viewStart + x / canvas.width * state.viewSec;
-const yOf = m => (HIGH - m) * (canvas.height / ROWS);
-const mOf = y => HIGH - Math.floor(y / (canvas.height / ROWS));
+const rowHeight = () => (canvas.height - RULER) / ROWS;
+const yOf = m => RULER + (HIGH - m) * rowHeight();
+const mOf = y => HIGH - Math.floor((y - RULER) / rowHeight());
 
 function midiHz(m) { return 440 * Math.pow(2, (m - 69) / 12); }
 function inKey(m) {
@@ -93,7 +104,16 @@ function draw() {
   const w = canvas.width, h = canvas.height;
   ctx2d.clearRect(0, 0, w, h);
   ctx2d.fillStyle = '#1b121f'; ctx2d.fillRect(0, 0, w, h);
-  const rowH = h / ROWS;
+  ctx2d.fillStyle = '#241728'; ctx2d.fillRect(0, 0, w, RULER);
+  ctx2d.fillStyle = '#ffffff55';
+  ctx2d.font = '11px ui-sans-serif, system-ui, sans-serif';
+  const barSec = secPerBeat() * 4;
+  for (let t = Math.floor(state.viewStart / barSec) * barSec; t <= state.viewStart + state.viewSec; t += barSec) {
+    const x = xOf(t);
+    ctx2d.fillStyle = '#ffffff40'; ctx2d.fillRect(Math.round(x), 0, 1, RULER);
+    ctx2d.fillStyle = '#c9a8bd'; ctx2d.fillText(String(Math.round(t / barSec) + 1), Math.round(x) + 4, 16);
+  }
+  const rowH = rowHeight();
   for (let m = HIGH; m >= LOW; m--) {
     const y = yOf(m);
     if (!inKey(m)) { ctx2d.fillStyle = '#0f0a12'; ctx2d.fillRect(0, y, w, rowH); }
@@ -106,7 +126,7 @@ function draw() {
     const beat = Math.round(t / secPerBeat());
     ctx2d.fillStyle = beat % 4 === 0 ? '#ffffff30' : beat % 2 === 0 ? '#ffffff18' : '#ffffff0c';
     const x = Math.round(xOf(t)) + .5;
-    ctx2d.fillRect(x, 0, 1, h);
+    ctx2d.fillRect(x, RULER, 1, h - RULER);
   }
   for (const n of state.notes) {
     if (n.end < state.viewStart || n.start > state.viewStart + state.viewSec) continue;
@@ -132,11 +152,26 @@ function draw() {
   }
   ctx2d.fillStyle = '#ffffff0e';
   for (let m = HIGH; m >= LOW; m--) if (m % 12 === 0) ctx2d.fillRect(0, yOf(m) - .5, 34, 12);
+  ctx2d.fillStyle = '#1b121f'; ctx2d.fillRect(0, 0, 0, 0);
 }
 
 function currentTime() {
+  if (state.songOn && song.readyState > 0) return song.currentTime;
   if (!state.playing || !state.audio) return state.offset;
   return state.offset + (state.audio.currentTime - state.started);
+}
+
+function seek(t) {
+  const target = Math.max(0, t);
+  state.offset = target;
+  if (state.songOn) song.currentTime = target;
+  if (state.playing) {
+    stopSources();
+    if (state.songOn) { song.currentTime = target; song.play().catch(() => {}); }
+    schedule(target);
+  }
+  updateLyrics();
+  draw();
 }
 
 function ensureAudio() {
@@ -192,6 +227,10 @@ function stopSources() {
 function play() {
   ensureAudio().resume();
   const from = state.offset >= (state.notes.at(-1)?.end ?? 0) ? 0 : state.offset;
+  if (state.songOn) {
+    song.currentTime = from;
+    song.play().catch(() => {});
+  }
   schedule(from);
   state.playing = true;
   $('play').setAttribute('aria-pressed', 'true');
@@ -203,6 +242,7 @@ function pause() {
   state.offset = currentTime();
   state.playing = false;
   stopSources();
+  if (state.songOn) song.pause();
   $('play').setAttribute('aria-pressed', 'false');
   $('play').textContent = '▶ Play';
 }
@@ -213,8 +253,9 @@ function loopFrame() {
     if (!state.playing) { draw(); return; }
     const t = currentTime();
     if (t >= state.viewStart + state.viewSec - 1 || t < state.viewStart) state.viewStart = Math.max(0, t - 2);
-    if ($('loop').checked && t > state.viewStart + state.viewSec) { stopSources(); schedule(state.viewStart); }
+    if ($('loop').checked && t > state.viewStart + state.viewSec) { stopSources(); if (state.songOn) song.currentTime = state.viewStart; schedule(state.viewStart); }
     if (t > Math.max(...state.notes.map(n => n.end), 0) + .3) { pause(); state.offset = 0; draw(); return; }
+    updateLyrics();
     draw();
     state.raf = requestAnimationFrame(tick);
   };
@@ -245,6 +286,7 @@ function pointer(e) {
 canvas.addEventListener('pointerdown', e => {
   if (e.button === 2) return;
   const p = pointer(e), t = tOf(p.x), m = mOf(p.y);
+  if (p.y < RULER) { seek(t); return; }
   const hit = state.notes.findIndex(n => t >= n.start && t <= n.end && n.midi === m);
   canvas.setPointerCapture(e.pointerId);
   if (hit >= 0) {
@@ -296,8 +338,15 @@ canvas.addEventListener('wheel', e => {
   draw();
 }, { passive: false });
 
+$('songon').onchange = e => {
+  state.songOn = e.target.checked;
+  if (!state.songOn) song.pause();
+  else if (state.playing) { song.currentTime = currentTime(); song.play().catch(() => {}); }
+};
+$('songvol').oninput = e => { song.volume = e.target.value / 100; };
+song.volume = .85;
 $('play').onclick = () => state.playing ? pause() : play();
-$('stop').onclick = () => { pause(); state.offset = 0; draw(); };
+$('stop').onclick = () => { pause(); state.offset = 0; song.currentTime = 0; updateLyrics(); draw(); };
 $('quant').onchange = e => { state.quant = e.target.checked; };
 $('zoom').onchange = e => { state.viewSec = Number(e.target.value); draw(); };
 $('volume').oninput = e => { if (state.master) state.master.gain.value = e.target.value / 100; };
@@ -340,6 +389,42 @@ $('file').onchange = async e => {
     console.error(error);
   }
 };
+function updateLyrics() {
+  if (!state.lyrics.length) return;
+  const t = currentTime() * 1000;
+  let index = -1;
+  for (let i = 0; i < state.lyrics.length; i++) if (state.lyrics[i].start_ms <= t) index = i; else break;
+  const line = state.lyrics[index];
+  const word = line ? line.words.findLastIndex(w => w.start_ms <= t) : -1;
+  const now = $('lyric-now'), next = $('lyric-next');
+  if (index !== state.lyricIndex) {
+    state.lyricIndex = index;
+    state.lyricWord = -1;
+    if (!line) { now.textContent = '—'; next.textContent = state.lyrics[0]?.text || ''; return; }
+    now.replaceChildren(...line.words.flatMap((entry, i) => {
+      const span = document.createElement('span');
+      span.textContent = entry.text + (i < line.words.length - 1 ? ' ' : '');
+      return [span];
+    }));
+    next.textContent = state.lyrics[index + 1]?.text || '';
+  }
+  if (word !== state.lyricWord) {
+    state.lyricWord = word;
+    [...now.children].forEach((span, i) => { span.style.color = i === word ? '' : '#d9bfd1'; });
+  }
+}
+async function loadLyrics() {
+  try {
+    const res = await fetch('./cues-pronunciation.json?v=10');
+    if (!res.ok) throw new Error(String(res.status));
+    state.lyrics = await res.json();
+    updateLyrics();
+  } catch (error) {
+    console.warn('Lyrics unavailable', error);
+  }
+}
+loadLyrics();
+
 $('export').onclick = () => download(JSON.stringify({ bpm: state.bpm, key: state.key, notes: state.notes.map(n => [Math.round(n.start * 1000), Math.round(n.end * 1000), n.midi]) }, null, 1), 'notes.json', 'application/json');
 $('csv').onclick = () => download('start_ms,end_ms,midi\n' + state.notes.map(n => `${Math.round(n.start * 1000)},${Math.round(n.end * 1000)},${n.midi}`).join('\n'), 'notes.csv', 'text/csv');
 $('clear').onclick = () => { state.notes = []; save(); draw(); };
