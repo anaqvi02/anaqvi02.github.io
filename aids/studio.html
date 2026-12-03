@@ -45,6 +45,7 @@
   <label>Song vol <input id="songvol" type="range" min="0" max="100" value="85"></label>
   <label>Range
     <select id="range">
+      <option id="range-auto" value="auto" hidden>Auto</option>
       <option value="56,72" selected>Melody (G3–C5)</option>
       <option value="59,68">Vocal range (B3–G♯4)</option>
       <option value="43,60">Low (G2–C4)</option>
@@ -70,6 +71,7 @@
     <label><input id="loop" type="checkbox"> Loop window</label>
     <label>Volume <input id="volume" type="range" min="0" max="100" value="70"></label>
     <span class="spacer"></span>
+    <button id="fit">Fit notes</button>
     <button id="load">Load site guide</button>
     <button id="import">Import…</button>
     <button id="export">Export JSON</button>
@@ -272,15 +274,21 @@ function loopFrame() {
   state.raf = requestAnimationFrame(tick);
 }
 
+const NOTE_NAMES = ['C','C♯','D','D♯','E','F','F♯','G','G♯','A','A♯','B'];
+const noteName = m => NOTE_NAMES[((m % 12) + 12) % 12] + (Math.floor(m / 12) - 1);
+
 function fitRange() {
   if (!state.notes.length) return;
   const low = Math.min(...state.notes.map(n => n.midi));
   const high = Math.max(...state.notes.map(n => n.midi));
   state.low = Math.max(43, low - 2);
   state.high = Math.min(79, high + 2);
-  const value = `${state.low},${state.high}`;
   const select = $('range');
-  if ([...select.options].some(o => o.value === value)) select.value = value;
+  const auto = $('range-auto');
+  auto.hidden = false;
+  auto.value = `${state.low},${state.high}`;
+  auto.textContent = `Auto ${noteName(state.low)}–${noteName(state.high)}`;
+  select.value = auto.value;
 }
 
 function save() {
@@ -370,7 +378,12 @@ $('play').onclick = () => state.playing ? pause() : play();
 $('stop').onclick = () => { pause(); state.offset = 0; song.currentTime = 0; updateLyrics(); draw(); };
 $('quant').onchange = e => { state.quant = e.target.checked; };
 $('zoom').onchange = e => { state.viewSec = Number(e.target.value); draw(); };
-$('range').onchange = e => { const [low, high] = e.target.value.split(',').map(Number); state.low = low; state.high = high; draw(); };
+$('range').onchange = e => {
+  if (e.target.value === 'auto') { fitRange(); draw(); return; }
+  const [low, high] = e.target.value.split(',').map(Number);
+  state.low = low; state.high = high; draw();
+};
+$('fit').onclick = () => { fitRange(); draw(); };
 $('volume').oninput = e => { if (state.master) state.master.gain.value = e.target.value / 100; };
 $('bpm').onchange = e => { state.bpm = Number(e.target.value) || 126.05; };
 $('key').onchange = e => { const [r, m] = e.target.value.split(','); state.key = [Number(r), m]; draw(); };
@@ -460,6 +473,7 @@ function download(text, name, type) {
 if (!load()) {
   $('load').click();
 } else {
+  fitRange();
   $('status').textContent = 'Restored your saved notes.';
   draw();
 }
