@@ -1,13 +1,13 @@
-// Synthetic practice voice: one formant-sung syllable per guide event.
-// Pitch contours come from guide-voice.json (estimated from the original vocal).
+// 2-bit practice voice: a pulse-wave chiptune singer, bit-crushed to 2 bits.
+// One syllable per guide event; pitch and timing come from guide-voice.json.
 const FORMANT = {
-  ah: [730, 1090, 2440], uh: [640, 1190, 2390], a: [660, 1720, 2410],
-  eh: [530, 1840, 2480], ee: [270, 2290, 3010], ih: [390, 1990, 2550],
-  oh: [570, 840, 2410], oo: [300, 870, 2240], er: [490, 1350, 1690],
-  ay: [660, 1700, 2400], ow: [570, 840, 2400], aw: [730, 1090, 2400],
-  eye: [660, 1700, 2400], oy: [570, 840, 2400], ar: [700, 1100, 2400],
+  ah: [730, 1090], uh: [640, 1190], a: [660, 1720], eh: [530, 1840],
+  ee: [270, 2290], ih: [390, 1990], oh: [570, 840], oo: [300, 870],
+  er: [490, 1350], ay: [660, 1700], ow: [570, 840], aw: [730, 1090],
+  eye: [660, 1700], oy: [570, 840], ar: [700, 1100],
 };
 const noiseCache = new WeakMap();
+const pulseCache = new WeakMap();
 
 function noise(ctx) {
   let buffer = noiseCache.get(ctx);
@@ -20,89 +20,102 @@ function noise(ctx) {
   return buffer;
 }
 
+function pulse(ctx, duty) {
+  let list = pulseCache.get(ctx);
+  if (!list) { list = new Map(); pulseCache.set(ctx, list); }
+  if (!list.has(duty)) {
+    const n = 48;
+    const real = new Float32Array(n);
+    const imag = new Float32Array(n);
+    for (let k = 1; k < n; k++) imag[k] = (2 / (k * Math.PI)) * Math.sin(Math.PI * k * duty);
+    list.set(duty, ctx.createPeriodicWave(real, imag, { disableNormalization: false }));
+  }
+  return list.get(duty);
+}
+
 const hz = (m) => 440 * Math.pow(2, (m - 69) / 12);
 
 function playSyllable(ctx, dest, ev, at, active) {
-  const [start, end, m0, m1, m2, vowel, cons, stress] = ev;
-  const dur = Math.max(0.07, (end - start) / 1000);
-  const [f1, f2, f3] = FORMANT[vowel] || FORMANT.uh;
-  const level = stress ? 0.9 : 0.62;
+  const [start, end, m0, m1, m2, vowel, cons, stress, glide] = ev;
+  const dur = (end - start) / 1000;
+  const [f1, f2] = FORMANT[vowel] || FORMANT.uh;
+  const level = stress ? 0.85 : 0.6;
+  const q0 = m0;
+  const from = Number.isFinite(glide) && Math.abs(glide - q0) <= 6 ? glide : q0;
 
   const env = ctx.createGain();
   env.gain.setValueAtTime(0.0001, at);
-  env.gain.exponentialRampToValueAtTime(level, at + 0.022);
-  env.gain.setValueAtTime(level, at + Math.max(0.04, dur - 0.075));
+  env.gain.exponentialRampToValueAtTime(level, at + 0.008);
+  env.gain.linearRampToValueAtTime(level * 0.72, at + Math.min(.06,dur*.45));
+  env.gain.setValueAtTime(level * 0.72, at + Math.max(dur*.5, dur - 0.05));
   env.gain.exponentialRampToValueAtTime(0.0001, at + dur);
   env.connect(dest);
 
   const mix = ctx.createGain();
-  mix.gain.value = 0.9;
-  const filters = [f1, f2, f3].map((frequency, i) => {
+  mix.gain.value = 0.45;
+  // A dry path keeps every note audible; the two formants only colour the vowel.
+  const dry = ctx.createGain();
+  dry.gain.value = 0.55;
+  mix.connect(dry);
+  dry.connect(env);
+  for (const [frequency, q, gainValue] of [[f1, 1.4, 0.55], [f2, 2, 0.3]]) {
     const band = ctx.createBiquadFilter();
     band.type = 'bandpass';
     band.frequency.value = frequency;
-    band.Q.value = [7, 11, 13][i];
+    band.Q.value = q;
     const gain = ctx.createGain();
-    gain.gain.value = [1, 0.55, 0.2][i];
+    gain.gain.value = gainValue;
     mix.connect(band);
     band.connect(gain);
     gain.connect(env);
-    return band;
-  });
-
-  const body = ctx.createBiquadFilter();
-  body.type = 'lowpass';
-  body.frequency.value = 900;
-  const bodyGain = ctx.createGain();
-  bodyGain.gain.value = 0.35;
-  mix.connect(body);
-  body.connect(bodyGain);
-  bodyGain.connect(env);
+  }
 
   const oscs = [];
-  const voices = [
-    { type: 'sawtooth', ratio: 1, gain: 0.55 },
-    { type: 'sawtooth', ratio: 1.004, gain: 0.3 },
-    { type: 'triangle', ratio: 1, gain: 0.22 },
-  ];
-  for (const spec of voices) {
+  for (const [duty, gainValue, detune] of [[0.25, 0.55, 0], [0.125, 0.3, 7], [0.5, 0.2, -6]]) {
     const osc = ctx.createOscillator();
-    osc.type = spec.type;
+    osc.setPeriodicWave(pulse(ctx, duty));
+    osc.detune.value = detune;
     const gain = ctx.createGain();
-    gain.gain.value = spec.gain;
-    osc.frequency.setValueAtTime(hz(m0) * spec.ratio, at);
-    osc.frequency.linearRampToValueAtTime(hz(m1) * spec.ratio, at + dur * 0.5);
-    osc.frequency.linearRampToValueAtTime(hz(m2) * spec.ratio, at + dur);
+    gain.gain.value = gainValue;
+    osc.frequency.setValueAtTime(hz(from), at);
+    osc.frequency.linearRampToValueAtTime(hz(q0), at + Math.min(0.055, dur * 0.35));
+    osc.frequency.linearRampToValueAtTime(hz(m1), at + dur * .5);
+    osc.frequency.linearRampToValueAtTime(hz(m2), at + dur * .9);
     osc.connect(gain);
     gain.connect(mix);
     osc.start(at);
-    osc.stop(at + dur + 0.05);
+    osc.stop(at + dur + 0.04);
     oscs.push(osc);
   }
 
-  const lfo = ctx.createOscillator();
-  lfo.frequency.value = 5.1 + Math.random() * 0.6;
-  const depth = ctx.createGain();
-  depth.gain.setValueAtTime(0, at);
-  depth.gain.linearRampToValueAtTime(stress ? 20 : 11, at + Math.min(0.4, dur * 0.6));
-  lfo.connect(depth);
-  for (const osc of oscs) depth.connect(osc.detune);
-  lfo.start(at);
-  lfo.stop(at + dur + 0.05);
-  oscs.push(lfo);
+  if (dur > 0.32) {
+    const lfo = ctx.createOscillator();
+    lfo.frequency.value = 5.8;
+    const depth = ctx.createGain();
+    depth.gain.setValueAtTime(0, at);
+    depth.gain.setValueAtTime(0, at + 0.18);
+    depth.gain.linearRampToValueAtTime(14, at + 0.34);
+    lfo.connect(depth);
+    for (const osc of oscs) depth.connect(osc.detune);
+    lfo.start(at);
+    lfo.stop(at + dur + 0.04);
+    oscs.push(lfo);
+  }
 
   if (cons !== 'none') {
     const src = ctx.createBufferSource();
     src.buffer = noise(ctx);
     const filter = ctx.createBiquadFilter();
-    const burst = cons === 'fric' ? 0.055 : cons === 'plos' ? 0.028 : 0.035;
-    if (cons === 'fric') { filter.type = 'highpass'; filter.frequency.value = 3600; }
-    else if (cons === 'plos') { filter.type = 'bandpass'; filter.frequency.value = 1500; filter.Q.value = 0.9; }
-    else { filter.type = 'lowpass'; filter.frequency.value = 900; }
+    const burst = cons === 'fric' ? 0.05 : cons === 'plos' ? 0.024 : 0.03;
+    if (cons === 'fric') { filter.type = 'highpass'; filter.frequency.value = 4200; }
+    else if (cons === 'plos') { filter.type = 'bandpass'; filter.frequency.value = 1600; filter.Q.value = 0.9; }
+    else { filter.type = 'lowpass'; filter.frequency.value = 1000; }
     const gain = ctx.createGain();
-    gain.gain.setValueAtTime(cons === 'fric' ? 0.3 : 0.18, at);
+    gain.gain.setValueAtTime(cons === 'fric' ? 0.24 : 0.16, at);
     gain.gain.exponentialRampToValueAtTime(0.0001, at + burst);
-    src.connect(filter); filter.connect(gain); gain.connect(dest);
+    src.connect(filter);
+    filter.connect(gain);
+    gain.connect(dest);
     src.start(at);
     src.stop(at + burst + 0.02);
     oscs.push(src);
@@ -111,6 +124,54 @@ function playSyllable(ctx, dest, ev, at, active) {
   const handle = { env, oscs, end: at + dur + 0.08 };
   active.add(handle);
   return handle;
+}
+
+const workletUrl = new URL('./bitcrush-worklet.js?v=3', import.meta.url);
+
+async function buildOutput(ctx) {
+  const bus = ctx.createGain();
+  bus.gain.value = 0.9;
+  let crusher;
+  try {
+    await ctx.audioWorklet.addModule(workletUrl);
+    crusher = new AudioWorkletNode(ctx, 'bit-crush', { processorOptions: { bits: 2, rate: 9000 } });
+  } catch (error) {
+    crusher = ctx.createWaveShaper();
+    const size = 1024;
+    const curve = new Float32Array(size);
+    for (let i = 0; i < size; i++) curve[i] = ((v) => Math.abs(v) < .025 ? 0 : Math.sign(v) * (Math.abs(v) < .46 ? 1 / 3 : 1))(i / (size - 1) * 2 - 1);
+    crusher.curve = curve;
+  }
+  const tone = ctx.createBiquadFilter();
+  tone.type = 'lowpass';
+  tone.frequency.value = 5200;
+  const level = ctx.createGain();
+  level.gain.value = 3.2;
+  const trim = ctx.createGain();
+  trim.gain.value = 2.1;
+  const comp = ctx.createDynamicsCompressor();
+  comp.threshold.value = -24;
+  comp.knee.value = 18;
+  comp.ratio.value = 6;
+  comp.attack.value = 0.003;
+  comp.release.value = 0.16;
+  const limiter = ctx.createDynamicsCompressor();
+  limiter.threshold.value = -6;
+  limiter.knee.value = 0;
+  limiter.ratio.value = 20;
+  limiter.attack.value = 0.002;
+  limiter.release.value = 0.12;
+  const volume = ctx.createGain();
+  volume.gain.value = 0.7;
+  bus.connect(comp);
+  comp.connect(tone);
+  tone.connect(level);
+  level.connect(crusher);
+  crusher.connect(trim);
+  trim.connect(limiter);
+  limiter.connect(volume);
+  volume.connect(ctx.destination);
+  return { bus, volume };
 }
 
 function kill(ctx, handle) {
@@ -148,16 +209,9 @@ export class GuideVoice {
     if (!Audio) throw new Error('Web Audio is unavailable');
     this.ctx = new Audio({ latencyHint: 'interactive' });
     await this.ctx.resume();
-    this.master = this.ctx.createGain();
-    this.master.gain.value = 0.14;
-    const comp = this.ctx.createDynamicsCompressor();
-    comp.threshold.value = -20;
-    comp.knee.value = 18;
-    comp.ratio.value = 5;
-    comp.attack.value = 0.004;
-    comp.release.value = 0.18;
-    this.master.connect(comp);
-    comp.connect(this.ctx.destination);
+    const output = await buildOutput(this.ctx);
+    this.input = output.bus;
+    this.volume = output.volume;
     this.seek(0);
   }
   tick(audioSec, playing) {
@@ -174,19 +228,18 @@ export class GuideVoice {
     }
     this.lastAudio = audioSec;
     const now = this.ctx.currentTime;
+    for (const handle of this.active) if (handle.end < now) this.active.delete(handle);
     const horizon = audioSec + 0.5;
     while (this.index < this.events.length && this.events[this.index][0] / 1000 <= horizon) {
       const ev = this.events[this.index++];
       if (ev[1] / 1000 <= audioSec) continue;
-      this.active.add(playSyllable(this.ctx, this.master, ev, now + Math.max(0, ev[0] / 1000 - audioSec), this.active));
+      this.active.add(playSyllable(this.ctx, this.input, ev, now + Math.max(0, ev[0] / 1000 - audioSec), this.active));
       this.scheduled++;
       this.lastStart = ev[0];
     }
-    const stale = audioSec - 1;
-    for (const handle of this.active) {
-      if (handle.end < this.ctx.currentTime - 1) this.active.delete(handle);
-    }
-    return stale;
+  }
+  setVolume(value) {
+    if (this.volume) this.volume.gain.value = Math.min(1, Math.max(0, value));
   }
   stopAll() {
     if (!this.ctx) return;
@@ -195,7 +248,7 @@ export class GuideVoice {
   }
   seek(audioSec) {
     this.stopAll();
-    this.index = lowerBound(this.events, audioSec * 1000 - 40);
+    this.index = lowerBound(this.events, audioSec * 1000);
   }
   close() {
     this.stopAll();
@@ -204,16 +257,16 @@ export class GuideVoice {
   }
 }
 
-export async function renderGuide(events, fromMs, lengthMs, sampleRate = 48000) {
+export async function renderGuide(events, fromMs, lengthMs, sampleRate = 48000, volumeLevel = 1) {
   const ctx = new OfflineAudioContext(1, Math.ceil(sampleRate * lengthMs / 1000), sampleRate);
-  const master = ctx.createGain();
-  master.gain.value = 0.2;
-  master.connect(ctx.destination);
+  const output = await buildOutput(ctx);
+  output.volume.gain.value = Math.min(1, Math.max(0, volumeLevel));
+  const bus = output.bus;
   const active = new Set();
   for (const ev of events) {
     if (ev[0] >= fromMs + lengthMs) break;
     if (ev[0] < fromMs || ev[1] <= fromMs) continue;
-    playSyllable(ctx, master, ev, (ev[0] - fromMs) / 1000, active);
+    playSyllable(ctx, bus, ev, (ev[0] - fromMs) / 1000, active);
   }
   return ctx.startRendering();
 }

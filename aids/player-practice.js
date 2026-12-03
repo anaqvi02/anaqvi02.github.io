@@ -1,4 +1,4 @@
-import { GuideVoice } from './guide-voice.js';
+import { GuideVoice } from './guide-voice.js?v=3';
 
 const $ = (id) => document.getElementById(id);
 const audio = $('track');
@@ -14,6 +14,8 @@ const outro = $('outro');
 const showGuide = $('show-guide');
 const guide = $('guide');
 const practice = $('practice-voice');
+const voiceLevel = $('voice-level');
+const voiceVolume = $('voice-volume');
 const reduce = matchMedia('(prefers-reduced-motion: reduce)');
 const durationFallback = 236.344;
 const anticipationMs = 900;
@@ -370,6 +372,13 @@ async function install() {
     document.fonts?.ready.then(refreshGeometry);
     refreshGeometry();
     practice.hidden = false;
+    voiceLevel.hidden = false;
+    voiceVolume.addEventListener('input', () => {
+      const level = Number(voiceVolume.value) / 100;
+      voiceVolume.style.setProperty('--level', `${voiceVolume.value}%`);
+      voice?.setVolume(level);
+    });
+    voiceVolume.style.setProperty('--level', `${voiceVolume.value}%`);
     practice.addEventListener('click', async () => {
       if (voiceOn) {
         voiceOn = false;
@@ -381,7 +390,7 @@ async function install() {
       practice.disabled = true;
       try {
         if (!voiceEvents) {
-          const response = await fetch('./guide-voice.json?v=1');
+          const response = await fetch('./guide-voice.json?v=3');
           if (!response.ok) throw new Error(`Guide voice HTTP ${response.status}`);
           const data = await response.json();
           if (!Array.isArray(data.events) || !data.events.length) throw new Error('Missing guide voice');
@@ -389,6 +398,7 @@ async function install() {
         }
         voice = new GuideVoice(voiceEvents);
         await voice.start();
+        voice.setVolume(Number(voiceVolume.value) / 100);
         voiceOn = true;
         practice.setAttribute('aria-pressed', 'true');
         voice.tick(audio.currentTime, !audio.paused && !audio.ended);
