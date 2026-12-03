@@ -113,10 +113,10 @@ function inKey(m) {
   return scale.includes(((m - root) % 12 + 12) % 12);
 }
 
-const SPEC_LOW = 40, SPEC_HIGH = 76, SPEC_FPS = 160;
+const SPEC_LOW = 40, SPEC_HIGH = 76, SPEC_FPS = 12288 / 236.67;
 const specImage = new Image();
 specImage.onload = () => { state.spec = specImage; draw(); };
-specImage.src = './vocal-spectrogram.jpg?v=2';
+specImage.src = './vocal-spectrogram.jpg?v=3';
 
 function draw() {
   const w = canvas.width, h = canvas.height;
