@@ -80,11 +80,11 @@ function playSyllable(ctx, dest, ev, at, active) {
     const gain = ctx.createGain();
     gain.gain.value = gainValue;
     osc.frequency.setValueAtTime(hz(from), at);
-    // Scoop into the target, then hold the vowel on the note rather than
-    // following every fluctuation in the spoken pitch trace.
+    // Glide in from the previous syllable, then follow the sung contour.
     const glideTime = Math.min(.065, dur * .32);
     if (from !== q0) osc.frequency.exponentialRampToValueAtTime(hz(q0), at + glideTime);
-    osc.frequency.setValueAtTime(hz(q0), at + glideTime);
+    osc.frequency.exponentialRampToValueAtTime(hz(m1), at + dur * .55);
+    osc.frequency.exponentialRampToValueAtTime(hz(m2), at + dur * .9);
     osc.connect(gain);
     gain.connect(mix);
     osc.start(at);
