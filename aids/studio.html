@@ -43,11 +43,20 @@
   </label>
   <label><input id="songon" type="checkbox" checked> Song</label>
   <label>Song vol <input id="songvol" type="range" min="0" max="100" value="85"></label>
+  <label>Range
+    <select id="range">
+      <option value="56,72" selected>Melody (G3–C5)</option>
+      <option value="59,68">Vocal range (B3–G♯4)</option>
+      <option value="43,60">Low (G2–C4)</option>
+      <option value="43,79">Full (G2–G5)</option>
+    </select>
+  </label>
   <label>Zoom
     <select id="zoom">
-      <option value="8">8 s</option>
+      <option value="4">4 s</option>
+      <option value="8" selected>8 s</option>
       <option value="16">16 s</option>
-      <option value="30" selected>30 s</option>
+      <option value="30">30 s</option>
       <option value="60">60 s</option>
     </select>
   </label>
@@ -78,19 +87,19 @@ const canvas = document.getElementById('roll');
 const song = document.getElementById('song');
 const ctx2d = canvas.getContext('2d');
 const $ = id => document.getElementById(id);
-const LOW = 43, HIGH = 79, ROWS = HIGH - LOW + 1;
 const RULER = 26;
 const NAMES = ['C','C♯','D','D♯','E','F','F♯','G','G♯','A','A♯','B'];
-const state = { notes: [], viewStart: 0, viewSec: 30, playing: false, quant: true, bpm: 126.05, key: [8, 'minor'], audio: null, master: null, sources: [], started: 0, offset: 0, raf: 0, drag: null, songOn: true, lyrics: [], lyricIndex: -2, lyricWord: -1 };
+const state = { notes: [], viewStart: 0, viewSec: 8, low: 56, high: 72, playing: false, quant: true, bpm: 126.05, key: [8, 'minor'], audio: null, master: null, sources: [], started: 0, offset: 0, raf: 0, drag: null, songOn: true, lyrics: [], lyricIndex: -2, lyricWord: -1 };
 
 const secPerBeat = () => 60 / state.bpm;
 const gridStep = () => secPerBeat() / 4;
 const snap = t => state.quant ? Math.round(t / gridStep()) * gridStep() : t;
 const xOf = t => (t - state.viewStart) / state.viewSec * canvas.width;
 const tOf = x => state.viewStart + x / canvas.width * state.viewSec;
-const rowHeight = () => (canvas.height - RULER) / ROWS;
-const yOf = m => RULER + (HIGH - m) * rowHeight();
-const mOf = y => HIGH - Math.floor((y - RULER) / rowHeight());
+const rowsOf = () => state.high - state.low + 1;
+const rowHeight = () => (canvas.height - RULER) / rowsOf();
+const yOf = m => RULER + (state.high - m) * rowHeight();
+const mOf = y => state.high - Math.floor((y - RULER) / rowHeight());
 
 function midiHz(m) { return 440 * Math.pow(2, (m - 69) / 12); }
 function inKey(m) {
@@ -114,6 +123,7 @@ function draw() {
     ctx2d.fillStyle = '#c9a8bd'; ctx2d.fillText(String(Math.round(t / barSec) + 1), Math.round(x) + 4, 16);
   }
   const rowH = rowHeight();
+  const ROWS = rowsOf(), LOW = state.low, HIGH = state.high;
   for (let m = HIGH; m >= LOW; m--) {
     const y = yOf(m);
     if (!inKey(m)) { ctx2d.fillStyle = '#0f0a12'; ctx2d.fillRect(0, y, w, rowH); }
@@ -262,6 +272,17 @@ function loopFrame() {
   state.raf = requestAnimationFrame(tick);
 }
 
+function fitRange() {
+  if (!state.notes.length) return;
+  const low = Math.min(...state.notes.map(n => n.midi));
+  const high = Math.max(...state.notes.map(n => n.midi));
+  state.low = Math.max(43, low - 2);
+  state.high = Math.min(79, high + 2);
+  const value = `${state.low},${state.high}`;
+  const select = $('range');
+  if ([...select.options].some(o => o.value === value)) select.value = value;
+}
+
 function save() {
   localStorage.setItem('aiden-studio', JSON.stringify({ notes: state.notes, bpm: state.bpm, key: state.key }));
 }
@@ -311,7 +332,7 @@ canvas.addEventListener('pointermove', e => {
     const len = state.drag.orig.end - state.drag.orig.start;
     n.start = Math.max(0, state.drag.orig.start + dt);
     n.end = n.start + len;
-    n.midi = Math.max(LOW, Math.min(HIGH, m));
+    n.midi = Math.max(state.low, Math.min(state.high, m));
   } else {
     n.end = Math.max(n.start + gridStep() * .5, snap(t));
   }
@@ -349,6 +370,7 @@ $('play').onclick = () => state.playing ? pause() : play();
 $('stop').onclick = () => { pause(); state.offset = 0; song.currentTime = 0; updateLyrics(); draw(); };
 $('quant').onchange = e => { state.quant = e.target.checked; };
 $('zoom').onchange = e => { state.viewSec = Number(e.target.value); draw(); };
+$('range').onchange = e => { const [low, high] = e.target.value.split(',').map(Number); state.low = low; state.high = high; draw(); };
 $('volume').oninput = e => { if (state.master) state.master.gain.value = e.target.value / 100; };
 $('bpm').onchange = e => { state.bpm = Number(e.target.value) || 126.05; };
 $('key').onchange = e => { const [r, m] = e.target.value.split(','); state.key = [Number(r), m]; draw(); };
@@ -362,7 +384,7 @@ $('load').onclick = async () => {
     const data = await res.json();
     state.notes = data.events.map(ev => ({ start: ev[0] / 1000, end: ev[1] / 1000, midi: Math.round(ev[2]) }));
     state.notes.sort((a, b) => a.start - b.start);
-    state.viewStart = 0; save(); draw();
+    state.viewStart = 0; fitRange(); save(); draw();
     $('status').textContent = `Loaded ${state.notes.length} notes from the live guide.`;
   } catch (error) {
     $('status').textContent = 'Could not load the guide (serve this page from /aids).';
@@ -382,7 +404,7 @@ $('file').onchange = async e => {
       : ({ start: (item.start ?? 0) / 1000, end: (item.end ?? 0) / 1000, midi: Math.round(item.midi ?? item.note ?? 60) }))
       .filter(n => n.end > n.start);
     state.notes.sort((a, b) => a.start - b.start);
-    save(); draw();
+    fitRange(); save(); draw();
     $('status').textContent = `Imported ${state.notes.length} notes.`;
   } catch (error) {
     $('status').textContent = 'That file did not parse as notes.';
