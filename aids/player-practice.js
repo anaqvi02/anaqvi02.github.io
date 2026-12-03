@@ -1,4 +1,4 @@
-import { GuideVoice } from './guide-voice.js?v=8';
+import { GuideVoice } from './guide-voice.js?v=9';
 
 const $ = (id) => document.getElementById(id);
 const audio = $('track');
@@ -16,6 +16,10 @@ const guide = $('guide');
 const practice = $('practice-voice');
 const voiceLevel = $('voice-level');
 const voiceVolume = $('voice-volume');
+const melody = $('melody');
+const melodyToggle = $('melody-toggle');
+const backingControl = $('backing-control');
+const playBacking = $('play-backing');
 const reduce = matchMedia('(prefers-reduced-motion: reduce)');
 const durationFallback = 236.344;
 const anticipationMs = 900;
@@ -26,7 +30,7 @@ let cues = [], nodes = [], frame = 0, following = true;
 let shown = new Set(), upcomingIndex = -1, lastPast = -1, dotCount = -1, clockSecond = -1;
 let tops = [], lastScroll = null, timelineUpdate = -Infinity, lastDuration = 0;
 let guideIndex = -2;
-let voice = null, voiceEvents = null, voiceOn = false;
+let voice = null, voiceEvents = null, voiceOn = false, melodyOn = false;
 const dotNodes = [...entry.children];
 const measureCanvas = document.createElement('canvas').getContext('2d');
 const VOWELS = new Set('aeiouy');
@@ -83,6 +87,7 @@ function tick() {
   paint();
   const playing = !audio.paused && !audio.ended;
   voice?.tick(audio.currentTime, playing);
+  if (melodyOn && Math.abs(melody.currentTime - audio.currentTime) > 0.15) melody.currentTime = audio.currentTime;
   if (playing) schedule();
 }
 function playState() {
@@ -343,8 +348,10 @@ async function install() {
     if (['ArrowUp', 'ArrowDown', 'PageUp', 'PageDown', 'Home', 'End'].includes(ev.key)) setFollow(false);
   });
   for (const event of ['play', 'pause', 'ended']) audio.addEventListener(event, () => { playState(); schedule(); });
-  audio.addEventListener('pause', () => voice?.stopAll());
-  audio.addEventListener('seeked', () => voice?.seek(audio.currentTime));
+  audio.addEventListener('pause', () => { voice?.stopAll(); if (melodyOn) melody.pause(); });
+  audio.addEventListener('play', () => { if (melodyOn) { melody.currentTime = audio.currentTime; melody.play().catch(() => {}); } });
+  audio.addEventListener('seeked', () => { voice?.seek(audio.currentTime); if (melodyOn) melody.currentTime = audio.currentTime; });
+  audio.addEventListener('seeking', () => { if (melodyOn) melody.currentTime = audio.currentTime; });
   for (const event of ['loadedmetadata', 'seeking', 'seeked', 'timeupdate']) audio.addEventListener(event, schedule);
   audio.addEventListener('error', () => { status.textContent = 'The backing track could not load.'; });
   reduce.addEventListener('change', () => paint(true));
@@ -373,6 +380,21 @@ async function install() {
     refreshGeometry();
     practice.hidden = false;
     voiceLevel.hidden = false;
+    melodyToggle.hidden = false;
+    backingControl.hidden = false;
+    melodyToggle.addEventListener('click', () => {
+      melodyOn = !melodyOn;
+      melodyToggle.setAttribute('aria-pressed', String(melodyOn));
+      if (melodyOn) {
+        melody.currentTime = audio.currentTime;
+        if (!audio.paused && !audio.ended) melody.play().catch(() => {});
+      } else {
+        melody.pause();
+      }
+    });
+    playBacking.addEventListener('change', () => {
+      audio.volume = playBacking.checked ? 1 : 0;
+    });
     voiceVolume.addEventListener('input', () => {
       const level = Number(voiceVolume.value) / 100;
       voiceVolume.style.setProperty('--level', `${voiceVolume.value}%`);
@@ -390,7 +412,7 @@ async function install() {
       practice.disabled = true;
       try {
         if (!voiceEvents) {
-          const response = await fetch('./guide-voice.json?v=8');
+          const response = await fetch('./guide-voice.json?v=9');
           if (!response.ok) throw new Error(`Guide voice HTTP ${response.status}`);
           const data = await response.json();
           if (!Array.isArray(data.events) || !data.events.length) throw new Error('Missing guide voice');

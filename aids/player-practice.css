@@ -61,3 +61,10 @@
 .voice-volume input::-moz-range-track{height:3px;border-radius:3px;background:#ffffff33}
 .voice-volume input::-moz-range-thumb{width:12px;height:12px;border:0;border-radius:50%;background:#fff}
 @media(max-width:760px){.practice-row{margin-top:.5rem;gap:.4rem}.voice-volume input{width:70px}}
+
+.backing-toggle{display:flex;align-items:center;gap:.4rem;font-size:.75rem;font-weight:650;color:var(--muted);cursor:pointer}
+.backing-toggle input{appearance:none;width:1.9rem;height:1rem;border-radius:99px;background:#ffffff2e;position:relative;transition:background .2s;cursor:pointer}
+.backing-toggle input::after{content:'';position:absolute;top:.12rem;left:.14rem;width:.76rem;height:.76rem;border-radius:50%;background:#fff;transition:transform .2s}
+.backing-toggle input:checked{background:#ffd9ef66}
+.backing-toggle input:checked::after{transform:translateX(.86rem)}
+.backing-toggle input:focus-visible{outline:2px solid #ffe0f4;outline-offset:3px}

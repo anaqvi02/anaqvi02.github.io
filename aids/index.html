@@ -8,8 +8,8 @@
   <title>Aiden STFU · Parody karaoke</title>
   <style>:where(svg[aria-hidden]){width:20px;height:20px;vertical-align:middle} [hidden]{display:none!important} :where(audio){display:block;max-width:100%}</style>
   <link rel="preload" href="./fonts/manrope.woff2" as="font" type="font/woff2" crossorigin>
-  <link id="player-theme" rel="stylesheet" href="./player-practice.css?v=8">
-  <script src="./player-practice.js?v=8" type="module"></script>
+  <link id="player-theme" rel="stylesheet" href="./player-practice.css?v=9">
+  <script src="./player-practice.js?v=9" type="module"></script>
 </head>
 <body>
   <div class="shell">
@@ -25,6 +25,7 @@
         <div class="art" aria-hidden="true"><span class="art-orbit"></span><span class="art-title">AIDEN<br>STFU<span>.</span></span></div>
         <div class="meta"><h1 id="song-title">Aiden STFU</h1><p>Parody karaoke <span>·</span> Instrumental</p></div>
         <audio id="track" controls preload="metadata" src="./backing.m4a" aria-label="Instrumental backing track"></audio>
+        <audio id="melody" preload="none" src="./vocal-melody.m4a" aria-hidden="true"></audio>
         <div class="transport" id="transport" hidden>
           <input id="seek" type="range" min="0" max="236.344" step="0.01" value="0" aria-label="Playback position">
           <div class="timeline" aria-hidden="true"><time id="elapsed">0:00</time><time id="remaining">−3:56</time></div>
@@ -33,7 +34,7 @@
             <button class="play" id="toggle" type="button" aria-label="Play" title="Play"><svg class="play-icon" aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M8.5 4.5a1 1 0 0 0-1.5.87v13.26a1 1 0 0 0 1.5.87l11.3-6.63a1 1 0 0 0 0-1.74z"/></svg><svg class="pause-icon" aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg></button>
             <button class="icon-button" id="forward" type="button" aria-label="Forward 10 seconds" title="Forward 10 seconds"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 0-2.64 6.36M21 6v6h-6"/><path d="M8 10h1v5m3-5h2v5h-2z" stroke-width="1.15"/></svg></button>
           </div>
-          <div class="practice-row"><button id="practice-voice" class="practice" type="button" aria-pressed="false" hidden><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4a3 3 0 0 1 3 3v5a3 3 0 0 1-6 0V7a3 3 0 0 1 3-3Z"/><path d="M6 11a6 6 0 0 0 12 0M12 17v3"/></svg><span>Practice voice</span></button><label class="voice-volume" id="voice-level" hidden><span>Voice</span><input id="voice-volume" type="range" min="0" max="100" value="70" step="1" aria-label="Practice voice volume"></label></div>
+          <div class="practice-row"><button id="practice-voice" class="practice" type="button" aria-pressed="false" hidden><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4a3 3 0 0 1 3 3v5a3 3 0 0 1-6 0V7a3 3 0 0 1 3-3Z"/><path d="M6 11a6 6 0 0 0 12 0M12 17v3"/></svg><span>Practice voice</span></button><button id="melody-toggle" class="practice" type="button" aria-pressed="false" hidden><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V6l10-2v12"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="16.5" cy="16" r="2.5"/></svg><span>Vocal melody</span></button><label class="backing-toggle" id="backing-control" hidden><input id="play-backing" type="checkbox" checked><span>Backing</span></label><label class="voice-volume" id="voice-level" hidden><span>Voice</span><input id="voice-volume" type="range" min="0" max="100" value="70" step="1" aria-label="Practice voice volume"></label></div>
         </div>
         <p id="status" class="status" role="status"></p>
       </section>
