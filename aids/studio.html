@@ -1,0 +1,362 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aiden STFU · Note studio</title>
+<style>
+  :root{color-scheme:dark;font-family:ui-sans-serif,system-ui,-apple-system,sans-serif;background:#140d16;color:#f4e7f0}
+  *{box-sizing:border-box}
+  body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 20% 0%,#3a1b33,transparent 55%),#140d16}
+  header{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;padding:.8rem 1rem;border-bottom:1px solid #ffffff1f}
+  h1{font-size:1rem;margin:0 auto 0 0;letter-spacing:-.02em}
+  button,select,input[type=number]{font:inherit;color:inherit;background:#2a1a2a;border:1px solid #ffffff2b;border-radius:.5rem;padding:.35rem .6rem;cursor:pointer}
+  button:hover{background:#3a2438}
+  button[aria-pressed=true]{background:#5a2f52;border-color:#ffd9ef80}
+  label{display:flex;gap:.35rem;align-items:center;font-size:.78rem;color:#d9bfd1}
+  input[type=number]{width:4.5rem;cursor:text}
+  main{padding:.8rem 1rem 1.2rem;display:grid;gap:.7rem}
+  .wrap{position:relative;border:1px solid #ffffff24;border-radius:.7rem;overflow:hidden;background:#1b121f}
+  canvas{display:block;width:100%;height:auto;touch-action:none;cursor:crosshair}
+  .hint{font-size:.75rem;color:#b898ae;margin:0}
+  .row{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center}
+  .spacer{flex:1}
+  .status{font-size:.78rem;color:#cda9be;min-height:1.2em}
+  kbd{background:#3a2438;border-radius:.3rem;padding:.05rem .3rem;font-size:.7rem}
+</style>
+</head>
+<body>
+<header>
+  <h1>Note studio · Aiden STFU</h1>
+  <label>BPM <input id="bpm" type="number" min="40" max="220" step="0.05" value="126.05"></label>
+  <label>Key
+    <select id="key">
+      <option value="8,minor">G♯ minor</option>
+      <option value="1,minor">C♯ minor</option>
+      <option value="8,major">G♯ major</option>
+      <option value="0,chromatic">Chromatic</option>
+    </select>
+  </label>
+  <label>Zoom
+    <select id="zoom">
+      <option value="8">8 s</option>
+      <option value="16">16 s</option>
+      <option value="30" selected>30 s</option>
+      <option value="60">60 s</option>
+    </select>
+  </label>
+</header>
+<main>
+  <div class="row">
+    <button id="play" aria-pressed="false">▶ Play</button>
+    <button id="stop">■ Stop</button>
+    <label><input id="quant" type="checkbox" checked> Snap 1/16</label>
+    <label><input id="loop" type="checkbox"> Loop window</label>
+    <label>Volume <input id="volume" type="range" min="0" max="100" value="70"></label>
+    <span class="spacer"></span>
+    <button id="load">Load site guide</button>
+    <button id="import">Import…</button>
+    <button id="export">Export JSON</button>
+    <button id="csv">Export CSV</button>
+    <button id="clear">Clear</button>
+    <input id="file" type="file" accept="application/json,.json" hidden>
+  </div>
+  <div class="wrap"><canvas id="roll" width="1600" height="560"></canvas></div>
+  <p class="hint">Click empty space to add a note, drag it to move, drag its right edge to resize, right-click to delete. Scroll to pan, shift-scroll to zoom. <kbd>Space</kbd> plays.</p>
+  <div class="status" id="status">Loading the current guide…</div>
+</main>
+<script>
+const canvas = document.getElementById('roll');
+const ctx2d = canvas.getContext('2d');
+const $ = id => document.getElementById(id);
+const LOW = 43, HIGH = 79, ROWS = HIGH - LOW + 1;
+const NAMES = ['C','C♯','D','D♯','E','F','F♯','G','G♯','A','A♯','B'];
+const state = { notes: [], viewStart: 0, viewSec: 30, playing: false, quant: true, bpm: 126.05, key: [8, 'minor'], audio: null, master: null, sources: [], started: 0, offset: 0, raf: 0, drag: null };
+
+const secPerBeat = () => 60 / state.bpm;
+const gridStep = () => secPerBeat() / 4;
+const snap = t => state.quant ? Math.round(t / gridStep()) * gridStep() : t;
+const xOf = t => (t - state.viewStart) / state.viewSec * canvas.width;
+const tOf = x => state.viewStart + x / canvas.width * state.viewSec;
+const yOf = m => (HIGH - m) * (canvas.height / ROWS);
+const mOf = y => HIGH - Math.floor(y / (canvas.height / ROWS));
+
+function midiHz(m) { return 440 * Math.pow(2, (m - 69) / 12); }
+function inKey(m) {
+  if (state.key[1] === 'chromatic') return true;
+  const root = state.key[0];
+  const scale = state.key[1] === 'major' ? [0,2,4,5,7,9,11] : [0,2,3,5,7,8,10];
+  return scale.includes(((m - root) % 12 + 12) % 12);
+}
+
+function draw() {
+  const w = canvas.width, h = canvas.height;
+  ctx2d.clearRect(0, 0, w, h);
+  ctx2d.fillStyle = '#1b121f'; ctx2d.fillRect(0, 0, w, h);
+  const rowH = h / ROWS;
+  for (let m = HIGH; m >= LOW; m--) {
+    const y = yOf(m);
+    if (!inKey(m)) { ctx2d.fillStyle = '#0f0a12'; ctx2d.fillRect(0, y, w, rowH); }
+    if (m % 12 === 0) { ctx2d.fillStyle = '#ffffff10'; ctx2d.fillRect(0, y, w, 1); }
+    if (m % 12 === 4 || m % 12 === 9) { ctx2d.fillStyle = '#ffffff08'; ctx2d.fillRect(0, y, w, 1); }
+  }
+  const step = secPerBeat() / 4;
+  const first = Math.floor(state.viewStart / step) * step;
+  for (let t = first; t <= state.viewStart + state.viewSec; t += step) {
+    const beat = Math.round(t / secPerBeat());
+    ctx2d.fillStyle = beat % 4 === 0 ? '#ffffff30' : beat % 2 === 0 ? '#ffffff18' : '#ffffff0c';
+    const x = Math.round(xOf(t)) + .5;
+    ctx2d.fillRect(x, 0, 1, h);
+  }
+  for (const n of state.notes) {
+    if (n.end < state.viewStart || n.start > state.viewStart + state.viewSec) continue;
+    const x = xOf(n.start), y = yOf(n.midi), wdt = Math.max(3, xOf(n.end) - x), ht = rowH - 1;
+    ctx2d.fillStyle = n.midi % 2 ? '#ffc7e2' : '#ff9fd0';
+    ctx2d.globalAlpha = .9;
+    ctx2d.fillRect(x, y + .5, wdt, ht);
+    ctx2d.globalAlpha = 1;
+    ctx2d.fillStyle = '#2a0f22';
+    ctx2d.fillRect(x, y + .5, 2, ht);
+    if (wdt > 34) {
+      ctx2d.fillStyle = '#3a1030';
+      ctx2d.font = '11px ui-sans-serif, system-ui, sans-serif';
+      ctx2d.fillText(NAMES[((n.midi % 12) + 12) % 12] + (Math.floor(n.midi / 12) - 1), x + 5, y + rowH - 3);
+    }
+  }
+  if (state.playing) {
+    const t = currentTime();
+    if (t >= state.viewStart && t <= state.viewStart + state.viewSec) {
+      ctx2d.fillStyle = '#fff6fb';
+      ctx2d.fillRect(Math.round(xOf(t)), 0, 2, h);
+    }
+  }
+  ctx2d.fillStyle = '#ffffff0e';
+  for (let m = HIGH; m >= LOW; m--) if (m % 12 === 0) ctx2d.fillRect(0, yOf(m) - .5, 34, 12);
+}
+
+function currentTime() {
+  if (!state.playing || !state.audio) return state.offset;
+  return state.offset + (state.audio.currentTime - state.started);
+}
+
+function ensureAudio() {
+  if (!state.audio) {
+    const AC = window.AudioContext || window.webkitAudioContext;
+    state.audio = new AC();
+    state.master = state.audio.createGain();
+    state.master.gain.value = .7;
+    state.master.connect(state.audio.destination);
+  }
+  return state.audio;
+}
+
+function pulseWave(ac) {
+  if (!ac._pulse) {
+    const n = 10, real = new Float32Array(n), imag = new Float32Array(n);
+    for (let k = 1; k < n; k++) imag[k] = (2 / (k * Math.PI)) * Math.sin(Math.PI * k * .5);
+    ac._pulse = ac.createPeriodicWave(real, imag, { disableNormalization: false });
+  }
+  return ac._pulse;
+}
+
+function schedule(from) {
+  const ac = ensureAudio();
+  stopSources();
+  const now = ac.currentTime + .05;
+  state.offset = from;
+  state.started = ac.currentTime + .05;
+  for (const n of state.notes) {
+    if (n.end <= from) continue;
+    const start = Math.max(from, n.start);
+    const at = now + (start - from);
+    const dur = Math.max(.05, n.end - start);
+    const osc = ac.createOscillator();
+    osc.setPeriodicWave(pulseWave(ac));
+    osc.frequency.value = midiHz(n.midi);
+    const env = ac.createGain();
+    env.gain.setValueAtTime(0, at);
+    env.gain.linearRampToValueAtTime(.5, at + .012);
+    env.gain.setValueAtTime(.5, at + Math.max(.02, dur - .03));
+    env.gain.linearRampToValueAtTime(0, at + dur);
+    osc.connect(env); env.connect(state.master);
+    osc.start(at); osc.stop(at + dur + .02);
+    state.sources.push(osc);
+  }
+}
+
+function stopSources() {
+  for (const s of state.sources) { try { s.stop(); } catch {} }
+  state.sources = [];
+}
+
+function play() {
+  ensureAudio().resume();
+  const from = state.offset >= (state.notes.at(-1)?.end ?? 0) ? 0 : state.offset;
+  schedule(from);
+  state.playing = true;
+  $('play').setAttribute('aria-pressed', 'true');
+  $('play').textContent = '❚❚ Pause';
+  loopFrame();
+}
+
+function pause() {
+  state.offset = currentTime();
+  state.playing = false;
+  stopSources();
+  $('play').setAttribute('aria-pressed', 'false');
+  $('play').textContent = '▶ Play';
+}
+
+function loopFrame() {
+  cancelAnimationFrame(state.raf);
+  const tick = () => {
+    if (!state.playing) { draw(); return; }
+    const t = currentTime();
+    if (t >= state.viewStart + state.viewSec - 1 || t < state.viewStart) state.viewStart = Math.max(0, t - 2);
+    if ($('loop').checked && t > state.viewStart + state.viewSec) { stopSources(); schedule(state.viewStart); }
+    if (t > Math.max(...state.notes.map(n => n.end), 0) + .3) { pause(); state.offset = 0; draw(); return; }
+    draw();
+    state.raf = requestAnimationFrame(tick);
+  };
+  state.raf = requestAnimationFrame(tick);
+}
+
+function save() {
+  localStorage.setItem('aiden-studio', JSON.stringify({ notes: state.notes, bpm: state.bpm, key: state.key }));
+}
+function load() {
+  const raw = localStorage.getItem('aiden-studio');
+  if (!raw) return false;
+  try {
+    const data = JSON.parse(raw);
+    state.notes = data.notes || [];
+    state.bpm = data.bpm || 126.05;
+    state.key = data.key || [8, 'minor'];
+    $('bpm').value = state.bpm;
+    return true;
+  } catch { return false; }
+}
+
+function pointer(e) {
+  const rect = canvas.getBoundingClientRect();
+  return { x: (e.clientX - rect.left) / rect.width * canvas.width, y: (e.clientY - rect.top) / rect.height * canvas.height };
+}
+
+canvas.addEventListener('pointerdown', e => {
+  if (e.button === 2) return;
+  const p = pointer(e), t = tOf(p.x), m = mOf(p.y);
+  const hit = state.notes.findIndex(n => t >= n.start && t <= n.end && n.midi === m);
+  canvas.setPointerCapture(e.pointerId);
+  if (hit >= 0) {
+    const n = state.notes[hit];
+    state.drag = { i: hit, mode: Math.abs(p.x - xOf(n.end)) < 8 ? 'resize' : 'move', startT: t, startM: m, orig: { ...n } };
+  } else {
+    const start = Math.max(0, snap(t));
+    const note = { start, end: start + gridStep(), midi: m };
+    state.notes.push(note);
+    state.notes.sort((a, b) => a.start - b.start);
+    state.drag = { i: state.notes.indexOf(note), mode: 'resize', startT: t, startM: m, orig: { ...note } };
+    save(); draw();
+  }
+});
+canvas.addEventListener('pointermove', e => {
+  if (!state.drag) return;
+  const p = pointer(e), t = tOf(p.x), m = mOf(p.y);
+  const n = state.notes[state.drag.i];
+  if (!n) return;
+  if (state.drag.mode === 'move') {
+    const dt = snap(t - state.drag.startT);
+    const len = state.drag.orig.end - state.drag.orig.start;
+    n.start = Math.max(0, state.drag.orig.start + dt);
+    n.end = n.start + len;
+    n.midi = Math.max(LOW, Math.min(HIGH, m));
+  } else {
+    n.end = Math.max(n.start + gridStep() * .5, snap(t));
+  }
+  draw();
+});
+canvas.addEventListener('pointerup', () => { if (state.drag) { state.drag = null; state.notes.sort((a, b) => a.start - b.start); save(); } });
+canvas.addEventListener('contextmenu', e => {
+  e.preventDefault();
+  const p = pointer(e), t = tOf(p.x), m = mOf(p.y);
+  const before = state.notes.length;
+  state.notes = state.notes.filter(n => !(t >= n.start && t <= n.end && n.midi === m));
+  if (state.notes.length !== before) { save(); draw(); }
+});
+canvas.addEventListener('wheel', e => {
+  e.preventDefault();
+  if (e.shiftKey) {
+    const options = [8, 16, 30, 60];
+    const i = options.indexOf(state.viewSec);
+    state.viewSec = options[Math.max(0, Math.min(options.length - 1, i + (e.deltaY > 0 ? 1 : -1)))];
+    $('zoom').value = String(state.viewSec);
+  } else {
+    state.viewStart = Math.max(0, state.viewStart + (e.deltaY + e.deltaX) * .01 * state.viewSec);
+  }
+  draw();
+}, { passive: false });
+
+$('play').onclick = () => state.playing ? pause() : play();
+$('stop').onclick = () => { pause(); state.offset = 0; draw(); };
+$('quant').onchange = e => { state.quant = e.target.checked; };
+$('zoom').onchange = e => { state.viewSec = Number(e.target.value); draw(); };
+$('volume').oninput = e => { if (state.master) state.master.gain.value = e.target.value / 100; };
+$('bpm').onchange = e => { state.bpm = Number(e.target.value) || 126.05; };
+$('key').onchange = e => { const [r, m] = e.target.value.split(','); state.key = [Number(r), m]; draw(); };
+document.addEventListener('keydown', e => {
+  if (e.code === 'Space' && !['INPUT', 'SELECT', 'BUTTON'].includes(document.activeElement.tagName)) { e.preventDefault(); state.playing ? pause() : play(); }
+});
+
+$('load').onclick = async () => {
+  try {
+    const res = await fetch('./guide-voice.json?v=10');
+    const data = await res.json();
+    state.notes = data.events.map(ev => ({ start: ev[0] / 1000, end: ev[1] / 1000, midi: Math.round(ev[2]) }));
+    state.notes.sort((a, b) => a.start - b.start);
+    state.viewStart = 0; save(); draw();
+    $('status').textContent = `Loaded ${state.notes.length} notes from the live guide.`;
+  } catch (error) {
+    $('status').textContent = 'Could not load the guide (serve this page from /aids).';
+    console.error(error);
+  }
+};
+$('import').onclick = () => $('file').click();
+$('file').onchange = async e => {
+  const file = e.target.files[0];
+  if (!file) return;
+  try {
+    const text = await file.text();
+    const data = JSON.parse(text);
+    const source = Array.isArray(data) ? data : data.notes || data.events || [];
+    state.notes = source.map(item => Array.isArray(item)
+      ? { start: item[0] / 1000, end: item[1] / 1000, midi: Math.round(item[2]) }
+      : ({ start: (item.start ?? 0) / 1000, end: (item.end ?? 0) / 1000, midi: Math.round(item.midi ?? item.note ?? 60) }))
+      .filter(n => n.end > n.start);
+    state.notes.sort((a, b) => a.start - b.start);
+    save(); draw();
+    $('status').textContent = `Imported ${state.notes.length} notes.`;
+  } catch (error) {
+    $('status').textContent = 'That file did not parse as notes.';
+    console.error(error);
+  }
+};
+$('export').onclick = () => download(JSON.stringify({ bpm: state.bpm, key: state.key, notes: state.notes.map(n => [Math.round(n.start * 1000), Math.round(n.end * 1000), n.midi]) }, null, 1), 'notes.json', 'application/json');
+$('csv').onclick = () => download('start_ms,end_ms,midi\n' + state.notes.map(n => `${Math.round(n.start * 1000)},${Math.round(n.end * 1000)},${n.midi}`).join('\n'), 'notes.csv', 'text/csv');
+$('clear').onclick = () => { state.notes = []; save(); draw(); };
+function download(text, name, type) {
+  const blob = new Blob([text], { type });
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob); a.download = name; a.click();
+  setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+}
+
+if (!load()) {
+  $('load').click();
+} else {
+  $('status').textContent = 'Restored your saved notes.';
+  draw();
+}
+draw();
+</script>
+</body>
+</html>
