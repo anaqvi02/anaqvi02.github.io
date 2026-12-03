@@ -113,10 +113,10 @@ function inKey(m) {
   return scale.includes(((m - root) % 12 + 12) % 12);
 }
 
-const SPEC_LOW = 40, SPEC_HIGH = 80, SPEC_SECONDS = 236.344;
+const SPEC_LOW = 40, SPEC_HIGH = 76, SPEC_FPS = 160;
 const specImage = new Image();
 specImage.onload = () => { state.spec = specImage; draw(); };
-specImage.src = './vocal-spectrogram.png?v=1';
+specImage.src = './vocal-spectrogram.jpg?v=2';
 
 function draw() {
   const w = canvas.width, h = canvas.height;
@@ -140,13 +140,13 @@ function draw() {
     if (m % 12 === 4 || m % 12 === 9) { ctx2d.fillStyle = '#ffffff08'; ctx2d.fillRect(0, y, w, 1); }
   }
   if (state.showSpec && state.spec) {
-    const total = SPEC_SECONDS;
     const sy = (SPEC_HIGH - state.high) / (SPEC_HIGH - SPEC_LOW) * state.spec.height;
     const sh = (state.high - state.low) / (SPEC_HIGH - SPEC_LOW) * state.spec.height;
-    const sx = state.viewStart / total * state.spec.width;
-    const sw = state.viewSec / total * state.spec.width;
+    const sx = state.viewStart * SPEC_FPS;
+    const sw = state.viewSec * SPEC_FPS;
     ctx2d.save();
-    ctx2d.globalAlpha = .55;
+    ctx2d.globalAlpha = .6;
+    ctx2d.imageSmoothingEnabled = true;
     ctx2d.drawImage(state.spec, sx, sy, sw, sh, 0, RULER, w, h - RULER);
     ctx2d.restore();
   }
@@ -237,13 +237,6 @@ function schedule(from) {
   const now = ac.currentTime + .05;
   state.offset = from;
   state.started = ac.currentTime + .05;
-  if (state.showWords) {
-    for (const word of state.words) {
-      if (word.t < state.viewStart || word.t > state.viewStart + state.viewSec) continue;
-      ctx2d.fillStyle = word.line ? '#ffffff44' : '#ffffff22';
-      ctx2d.fillRect(Math.round(xOf(word.t)), RULER, word.line ? 2 : 1, h - RULER);
-    }
-  }
   for (const n of state.notes) {
     if (n.end <= from) continue;
     const start = Math.max(from, n.start);
