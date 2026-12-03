@@ -24,7 +24,7 @@ function pulse(ctx, duty) {
   let list = pulseCache.get(ctx);
   if (!list) { list = new Map(); pulseCache.set(ctx, list); }
   if (!list.has(duty)) {
-    const n = 48;
+    const n = 10;
     const real = new Float32Array(n);
     const imag = new Float32Array(n);
     for (let k = 1; k < n; k++) imag[k] = (2 / (k * Math.PI)) * Math.sin(Math.PI * k * duty);
@@ -73,7 +73,7 @@ function playSyllable(ctx, dest, ev, at, active) {
   }
 
   const oscs = [];
-  for (const [duty, gainValue, detune] of [[0.25, 0.55, 0], [0.125, 0.3, 7], [0.5, 0.2, -6]]) {
+  for (const [duty, gainValue, detune] of [[0.5, 0.6, 0], [0.25, 0.25, 0]]) {
     const osc = ctx.createOscillator();
     osc.setPeriodicWave(pulse(ctx, duty));
     osc.detune.value = detune;

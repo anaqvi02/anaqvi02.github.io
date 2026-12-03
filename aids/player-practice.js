@@ -1,4 +1,4 @@
-import { GuideVoice } from './guide-voice.js?v=7';
+import { GuideVoice } from './guide-voice.js?v=8';
 
 const $ = (id) => document.getElementById(id);
 const audio = $('track');
@@ -390,7 +390,7 @@ async function install() {
       practice.disabled = true;
       try {
         if (!voiceEvents) {
-          const response = await fetch('./guide-voice.json?v=7');
+          const response = await fetch('./guide-voice.json?v=8');
           if (!response.ok) throw new Error(`Guide voice HTTP ${response.status}`);
           const data = await response.json();
           if (!Array.isArray(data.events) || !data.events.length) throw new Error('Missing guide voice');
