@@ -271,13 +271,24 @@ let playing = true;
 let autoSpin = true;
 let morphTarget = 1.0;
 let morph = 1.0;
-let pLow = 0.15;
-let pHigh = 1.0;
+const roleNodeP90 = [1.0, 1.0, 1.0, 1.0];
+const roleEdgeLow = [0.1, 0.1, 0.1, 0.1];
+const roleEdgeHigh = [1.0, 1.0, 1.0, 1.0];
+
+const BOX_VERTS = [
+  [-1,-1,-1],[1,-1,-1],[1,1,-1],[-1,1,-1],
+  [-1,-1, 1],[1,-1, 1],[1,1, 1],[-1,1, 1],
+];
+const BOX_EDGES = [
+  [0,1],[1,2],[2,3],[3,0],
+  [4,5],[5,6],[6,7],[7,4],
+  [0,4],[1,5],[2,6],[3,7],
+];
 
 // Camera
 let yaw = 0.40;
 let pitch = 0.22;
-let camDist = 2.95;
+let camDist = 4.15;
 let dragging = false;
 let lastX = 0, lastY = 0;
 
@@ -342,18 +353,33 @@ btnMorph.addEventListener("click", () => {
 });
 
 function calibrateSentence(s) {
-  const samples = [];
-  const step = Math.max(1, Math.floor(edges.length / 400));
+  const nodeBuckets = [[], [], [], []];
+  const edgeBuckets = [[], [], [], []];
   for (let t = 0; t < T_TOTAL; t++) {
     const a = s.acts[t];
-    for (let e = 0; e < edges.length; e += step) {
-      samples.push(Math.abs(edges[e][2] * a[edges[e][0]]));
+    for (let i = 0; i < N; i++) {
+      nodeBuckets[roles[i]].push(Math.abs(a[i]));
+    }
+    for (let e = 0; e < edges.length; e++) {
+      const src = edges[e][0];
+      edgeBuckets[roles[src]].push(Math.abs(edges[e][2] * a[src]));
     }
   }
-  samples.sort((x, y) => x - y);
-  pLow = samples[Math.floor(samples.length * 0.65)] || 0.12;
-  pHigh = samples[Math.floor(samples.length * 0.98)] || (pLow + 0.5);
-  if (pHigh <= pLow + 1e-4) pHigh = pLow + 0.5;
+  for (let r = 0; r < 4; r++) {
+    const nb = nodeBuckets[r];
+    if (nb.length) {
+      nb.sort((x, y) => x - y);
+      roleNodeP90[r] = Math.max(0.15, nb[Math.floor(nb.length * 0.90)] || 0.5);
+    }
+    const eb = edgeBuckets[r];
+    if (eb.length) {
+      eb.sort((x, y) => x - y);
+      const lo = eb[Math.floor(eb.length * 0.60)] || 0.05;
+      const hi = eb[Math.floor(eb.length * 0.97)] || (lo + 0.2);
+      roleEdgeLow[r] = lo;
+      roleEdgeHigh[r] = Math.max(lo + 0.05, hi);
+    }
+  }
 }
 
 let emitEvents = [];
@@ -493,7 +519,7 @@ function frame(now) {
 
   const cosY = Math.cos(yaw), sinY = Math.sin(yaw);
   const cosP = Math.cos(pitch), sinP = Math.sin(pitch);
-  const fov = Math.min(W, H) * 0.96;
+  const fov = Math.min(W, H) * 0.86;
 
   for (let i = 0; i < N; i++) {
     const x = initPos[i][0] + (finalPos[i][0] - initPos[i][0]) * morph;
@@ -502,8 +528,20 @@ function frame(now) {
     projNodes[i] = project(x, y, z, cosY, sinY, cosP, sinP, fov);
   }
 
-  // Draw ONLY active short-range synapses (mag > pLow) with normal source-over blending
-  const invSpan = 1.0 / (pHigh - pLow);
+  // Subtle 3D bounding cube [-1, 1]^3
+  const pBox = BOX_VERTS.map(([x, y, z]) => project(x, y, z, cosY, sinY, cosP, sinP, fov));
+  ctx.strokeStyle = "rgba(255, 255, 255, 0.14)";
+  ctx.lineWidth = 1;
+  ctx.beginPath();
+  for (const [a, b] of BOX_EDGES) {
+    if (pBox[a] && pBox[b]) {
+      ctx.moveTo(pBox[a].sx, pBox[a].sy);
+      ctx.lineTo(pBox[b].sx, pBox[b].sy);
+    }
+  }
+  ctx.stroke();
+
+  // Draw ONLY active short-range synapses (per-zone calibrated) with normal source-over blending
   const pulses = [];
 
   for (let e = 0; e < edges.length; e++) {
@@ -512,12 +550,15 @@ function frame(now) {
     const p2 = projNodes[dst];
     if (!p1 || !p2) continue;
 
+    const srcRole = roles[src];
+    const pLow = roleEdgeLow[srcRole];
+    const pHigh = roleEdgeHigh[srcRole];
     const sent = w * curAct[src];
     const mag = Math.abs(sent);
     if (mag <= pLow) continue; // inactive synapses are completely transparent
 
-    const k = Math.min(1.0, (mag - pLow) * invSpan);
-    const alpha = 0.04 + k * 0.58; // capped at 0.62 so overlaps stay crisp, never white-out
+    const k = Math.min(1.0, (mag - pLow) / (pHigh - pLow));
+    const alpha = 0.05 + k * 0.55; // capped at 0.60 so overlaps stay crisp, never white-out
 
     let r, g, b;
     if (sent >= 0) {
@@ -567,11 +608,12 @@ function frame(now) {
     const p = projNodes[i];
     if (!p) continue;
 
+    const role = roles[i];
     const av = Math.abs(curAct[i]);
-    const actNorm = Math.min(1.0, av / 1.5);
-    const alpha = av < 0.35 ? 0.18 : (0.22 + actNorm * 0.68);
+    const actNorm = Math.min(1.0, av / roleNodeP90[role]);
+    const alpha = actNorm < 0.22 ? 0.16 : (0.20 + actNorm * 0.70);
     const radius = (1.4 + 2.0 * actNorm) * (p.scale / 280);
-    const [r, g, b] = ROLE_RGB[roles[i]];
+    const [r, g, b] = ROLE_RGB[role];
 
     ctx.fillStyle = `rgba(${r},${g},${b},${alpha.toFixed(3)})`;
     ctx.beginPath();
